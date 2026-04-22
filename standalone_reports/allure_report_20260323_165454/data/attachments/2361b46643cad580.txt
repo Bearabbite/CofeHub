@@ -1,0 +1,37 @@
+2026-03-23 16:56:27 | INFO     | 🧹 清空应用数据: ke.fu
+2026-03-23 16:56:27 | SUCCESS  | ✅ 已清空应用数据: ke.fu
+2026-03-23 16:56:27 | INFO     | 🚀 启动应用...
+2026-03-23 16:56:28 | SUCCESS  | ✅ 应用启动成功: ke.fu
+2026-03-23 16:56:33 | INFO     | 🧪 开始执行邮箱登录失败测试
+2026-03-23 16:56:38 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:38 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:39 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-03-23 16:56:39 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-03-23 16:56:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:41 | DEBUG    | ✅ 定位元素: login_page.close_email_anniu
+2026-03-23 16:56:42 | DEBUG    | ✅ 点击元素: login_page.close_email_anniu
+2026-03-23 16:56:45 | INFO     | 执行登录操作: username=bearabbite0411@163.com
+2026-03-23 16:56:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:45 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-03-23 16:56:48 | DEBUG    | ✅ 输入文本: bearabbite0411@163.com 到元素 login_page.username_input
+2026-03-23 16:56:48 | INFO     | 输入用户名: bearabbite0411@163.com
+2026-03-23 16:56:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:49 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-03-23 16:56:53 | DEBUG    | ✅ 输入文本: mm7777mm 到元素 login_page.password_input
+2026-03-23 16:56:53 | INFO     | 输入密码: ********
+2026-03-23 16:56:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:54 | DEBUG    | ✅ 定位元素: login_page.email_yinsi_anniu
+2026-03-23 16:56:54 | DEBUG    | ✅ 点击元素: login_page.email_yinsi_anniu
+2026-03-23 16:56:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:56 | DEBUG    | ✅ 定位元素: login_page.email_denglu_anniu
+2026-03-23 16:56:56 | DEBUG    | ✅ 点击元素: login_page.email_denglu_anniu
+2026-03-23 16:56:58 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:58 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:58 | DEBUG    | ✅ 定位元素: login_page.error_message
+2026-03-23 16:56:58 | DEBUG    | ✅ 文本断言成功: '密码输入错误' == '密码输入错误'
+2026-03-23 16:56:58 | SUCCESS  | ✅ 邮箱登录失败测试通过
+2026-03-23 16:56:58 | INFO     | 🛑 自动停止应用...
+2026-03-23 16:56:58 | INFO     | 🧹 正在清理设备连接...
+2026-03-23 16:57:00 | SUCCESS  | ✅ 设备清理完成

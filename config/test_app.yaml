@@ -1,0 +1,240 @@
+# config/test_app.yaml
+
+#登录界面元素
+login_page:
+  #账号输入
+  username_input: 
+    type: XPATH
+    value: "//android.widget.EditText"
+  #密码输入
+  password_input: 
+    type: XPATH
+    value: '(//android.widget.EditText)[2]'
+  #登录按钮
+  denglu_anniu:
+    type: XPATH
+    value: '(//*[@text="登录"])[2]'
+    #邮箱登录按钮
+  email_denglu_anniu:
+    type: XPATH
+    value: '//*[@text="邮箱登录"]'
+  #隐私按钮
+  yinsi_anniu:
+    type: XPATH
+    value: '//*[@text=""]'
+
+  #首次启动，弹窗确认按钮
+  pass_anniu:
+    type: XPATH
+    value: '//android.widget.Button'
+
+  #切换邮箱
+  close_email_anniu:
+    type: XPATH
+    value: '//*[@text="邮箱登录"]'
+
+assert_page:
+  #登录界面断言元素toast
+  login_success_toast: # 登录成功Toast
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  #登录失败toast
+  error_message: # 错误提示
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  # 登录成功后的页面元素，首页title
+  login_success_element:
+    type: XPATH
+    value: '(//android.widget.TextView)[3]'
+  #我的界面断言元素toast
+  #昵称输入成功toast
+  input_Nickname_success_toast:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  input_Nickname_text:
+    type: XPATH
+    value: '(//android.widget.TextView)[29]'
+  #跳过按钮
+  mine_skip:
+    type: XPATH
+    value: '//*[@text="跳过"]'
+  change_gender_text:
+    type: XPATH
+    value: '(//android.widget.TextView)[33]'
+  poc_alert:
+    type: XPATH
+    value: '(//android.widget.TextView)[7]'
+
+#设备界面元素
+poc_page:
+  #跳过按钮
+  poc_skip:
+    type: XPATH
+    value: '//*[@text="跳过"]'
+  device_add:
+    type: XPATH
+    value: '//*[@text=""]'
+  device_add_device:
+    type: XPATH
+    value: '(//*[@text=""])[2]'
+  #加
+  poc_plus: {"x":530,"y":528}
+
+  #加
+  poc_plus2: {"x":528,"y":576}
+
+  #减
+  poc_minus: {"x":229,"y":514}
+
+  #减
+  poc_minus2: {"x":225,"y":587}
+
+  #sos
+  poc_sos:
+    type: XPATH
+    value: '//*[@text="SOS"]'
+  #语音
+  poc_voice:
+    type: XPATH
+    value: '//*[@text="报警" or @text="语音"]'
+
+
+#报告界面元素
+report_page:
+  #报告按钮
+  mine_report:
+    type: XPATH
+    value: '(//*[@resource-id="ke.fu:id/tabIV"])[2]'
+
+
+#我的界面元素
+mine_page:
+  #跳过按钮
+  mine_skip:
+    type: XPATH
+    value: '//*[@text="跳过"]'
+  #设备按钮
+  mine_device:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/tabIV"]'
+  #添加设备按钮
+  mine_Add_device:
+    type: XPATH
+    value: '(//android.view.View)[17]'
+  #添加设备按钮"加号+"
+  mine_Plus_sign:
+    type: XPATH
+    value: '(//android.view.View)[8]'
+  #音乐播放器按钮
+  mine_music:
+    type: XPATH
+    value: '(//android.view.View)[19]'
+  #我的按钮
+  mine_my:
+    type: XPATH
+    value: '(//*[@resource-id="ke.fu:id/tabIV"])[4]'
+  #个人资料按钮
+  mine_Profile:
+    type: XPATH
+    value: '(//android.view.View)[21]'
+
+  #个人昵称控件
+  mine_Nickname:
+    type: XPATH
+    value: '//*[@text="昵称"]'
+  #个人昵称输入框
+  mine_Nickname_input:
+    type: XPATH
+    value: '(//android.view.View)[9]'
+  #个人昵称输入框确认按钮
+  mine_Nickname_input_Confirm:
+    type: XPATH
+    value: '//*[@text="确定"]'
+  #个人昵称输入框取消按钮
+  mine_Nickname_input_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
+  #个人性别控件
+  mine_Gender:
+    type: XPATH
+    value: '(//android.view.View)[83]'
+  mine_Gender_man:
+    type: XPATH
+    value: '(//android.view.View)[122]'
+  mine_Gender_gilr:
+    type: XPATH
+    value: '(//android.widget.TextView)[60]'
+  mine_Gender_Confirm:
+    type: XPATH
+    value: '(//android.widget.TextView)[56]'
+  mine_Gender_Cancel:
+    type: XPATH
+    value: '(//android.widget.TextView)[55]'
+
+#个人出生日期控件
+  mine_Birth:
+    type: XPATH
+    value: '(//android.view.View)[49]'
+
+
+
+
+  #个人身高控件
+  mine_Height:
+    type: XPATH
+    value: '(//android.view.View)[52]'
+  #个人体重控件
+  mine_Weight:
+    type: XPATH
+    value: '(//android.view.View)[55]'
+  #个人疾病类型控件
+  mine_Condition:
+    type: XPATH
+    value: '(//android.view.View)[58]'
+  #个人手机号控件
+  mine_Mobile_phone:
+    type: XPATH
+    value: '//*[@text="手机号"]'
+  #个人地址控件
+  mine_Address:
+    type: XPATH
+    value: '(//android.view.View)[61]'
+  #修改密码控件
+  mine_Change_Password:
+    type: XPATH
+    value: '(//android.view.View)[65]'
+  #注销账号控件
+  mine_Deactivate_Account:
+    type: XPATH
+    value: '(//android.view.View)[69]'
+  #退出登录控件
+  mine_Log_Out:
+    type: XPATH
+    value: '//*[@resource-id="u-wave-btn"]'
+
+
+  #系统消息按钮
+  mine_Notifications:
+    type: XPATH
+    value: '(//android.view.View)[29]'
+  #被关注人控件
+  mine_Following:
+    type: XPATH
+    value: '(//android.view.View)[62]'
+  #系统设置控件
+  mine_Settings:
+    type: XPATH
+    value: '(//android.view.View)[70]'
+  #使用帮助控件
+  mine_Help:
+    type: XPATH
+    value: '(//android.view.View)[78]'
+  #视频指导控件
+  mine_Video:
+    type: XPATH
+    value: '(//android.view.View)[86]'
+  #关于控件
+  mine_About:
+    type: XPATH
+    value: '(//android.view.View)[102]'

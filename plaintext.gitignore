@@ -1,0 +1,20 @@
+# Python 自动生成文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志、缓存
+*.log
+.DS_Store
