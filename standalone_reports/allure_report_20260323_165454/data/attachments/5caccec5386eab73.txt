@@ -1,0 +1,43 @@
+2026-03-23 16:55:54 | INFO     | 🧹 清空应用数据: ke.fu
+2026-03-23 16:55:54 | SUCCESS  | ✅ 已清空应用数据: ke.fu
+2026-03-23 16:55:54 | INFO     | 🚀 启动应用...
+2026-03-23 16:55:54 | SUCCESS  | ✅ 应用启动成功: ke.fu
+2026-03-23 16:55:59 | INFO     | 🧪 开始执行邮箱登录成功测试
+2026-03-23 16:56:04 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:04 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:04 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:04 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:05 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-03-23 16:56:06 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-03-23 16:56:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:08 | DEBUG    | ✅ 定位元素: login_page.close_email_anniu
+2026-03-23 16:56:08 | DEBUG    | ✅ 点击元素: login_page.close_email_anniu
+2026-03-23 16:56:11 | INFO     | 执行登录操作: username=bearabbite0411@163.com
+2026-03-23 16:56:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:11 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-03-23 16:56:15 | DEBUG    | ✅ 输入文本: bearabbite0411@163.com 到元素 login_page.username_input
+2026-03-23 16:56:15 | INFO     | 输入用户名: bearabbite0411@163.com
+2026-03-23 16:56:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:16 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-03-23 16:56:20 | DEBUG    | ✅ 输入文本: mm7777mmmm 到元素 login_page.password_input
+2026-03-23 16:56:20 | INFO     | 输入密码: **********
+2026-03-23 16:56:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:21 | DEBUG    | ✅ 定位元素: login_page.email_yinsi_anniu
+2026-03-23 16:56:21 | DEBUG    | ✅ 点击元素: login_page.email_yinsi_anniu
+2026-03-23 16:56:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:23 | DEBUG    | ✅ 定位元素: login_page.email_denglu_anniu
+2026-03-23 16:56:23 | DEBUG    | ✅ 点击元素: login_page.email_denglu_anniu
+2026-03-23 16:56:24 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:24 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:24 | DEBUG    | ✅ 定位元素: login_page.login_success_toast
+2026-03-23 16:56:25 | DEBUG    | ✅ 文本断言成功: '登录成功' == '登录成功'
+2026-03-23 16:56:27 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-03-23 16:56:27 | DEBUG    | BasePage初始化完成
+2026-03-23 16:56:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-03-23 16:56:27 | DEBUG    | ✅ 定位元素: login_page.login_success_element
+2026-03-23 16:56:27 | DEBUG    | ✅ 文本断言成功: '选择您的设备' == '选择您的设备'
+2026-03-23 16:56:27 | SUCCESS  | ✅ 邮箱登录成功测试通过
+2026-03-23 16:56:27 | INFO     | 🛑 自动停止应用...
+2026-03-23 16:56:27 | SUCCESS  | ✅ 应用已停止
