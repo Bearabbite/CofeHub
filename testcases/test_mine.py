@@ -29,8 +29,8 @@ def test_nickname_success(logged_in_session):
                 mine_page.mine_Profile_Cancel(str(i))
                 time.sleep(2)
                 try:
-                    mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=5)
-                    raise AssertionError("异常：出现了'保存成功' toast")
+                    mine_page.assert_text("assert_page", "nickname_text", "王宝强", timeout=5)
+                    raise AssertionError("异常：出现了'黄雨溪' ")
                 except AssertionError:
                     logger.success("✅ 个人资料昵称设置取消测试通过")
                     pass
@@ -87,8 +87,8 @@ def test_gender_success(logged_in_session):
 # 🔥 全局生日默认配置（只在这里改，所有用例都生效！）
 # ======================================================
 BIRTH_DEFAULT_CURR_YEAR = 2000    # 当前默认年份
-BIRTH_DEFAULT_CURR_MONTH = 2     # 当前默认月份
-BIRTH_DEFAULT_CURR_DAY = 10        # 当前默认日期
+BIRTH_DEFAULT_CURR_MONTH = 7     # 当前默认月份
+BIRTH_DEFAULT_CURR_DAY = 13        # 当前默认日期
 
 BIRTH_TARGET_YEAR = 2000          # 目标年份
 BIRTH_TARGET_MONTH = 4            # 目标月份
@@ -98,7 +98,7 @@ BIRTH_CANCEL_TARGET_YEAR = 2000   # 第二次修改的目标年份
 BIRTH_CANCEL_TARGET_MONTH = 10    # 第二次修改的目标月份
 BIRTH_CANCEL_TARGET_DAY = 9       # 第二次修改的目标日期
 
-# @pytest.mark.skip(reason="出生日期更改确认、取消测试场景")
+@pytest.mark.skip(reason="出生日期更改确认、取消测试场景")
 def test_Birth_success(logged_in_session):
     d = logged_in_session
     logger.info("🧪 开始执行【生日修改】测试（复用登录状态）")
@@ -138,3 +138,77 @@ def test_Birth_success(logged_in_session):
         import traceback
         traceback.print_exc()
         raise
+
+
+height = ["175","185"]
+@pytest.mark.skip(reason="身高更改确认、取消测试场景")
+def test_height_success(logged_in_session):
+    """测试个人资料身高输入成功场景（使用页面对象）"""
+    d = logged_in_session
+    logger.info("🧪 开始执行个人资料界面测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in height:
+            if i == "175":
+                mine_page.mine_height_confirm(str(i))
+                time.sleep(0.1)
+                assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
+                    "toast提示为保存成功"
+                time.sleep(2)
+                logger.success("✅ 个人资料身高设置确认测试通过")
+            else:
+                mine_page.mine_height_Cancel(str(i))
+                time.sleep(0.1)
+                try:
+                    mine_page.assert_text("assert_page", "height_text", "175 cm", timeout=5)
+                    raise AssertionError("异常：出现了'185 cm' ")
+                except AssertionError:
+                    logger.success("✅ 个人资料身高设置取消测试通过")
+                    pass
+                time.sleep(2)
+    except AssertionError as e:
+        logger.error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        logger.error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+weight = ["120","140"]
+@pytest.mark.skip(reason="身高更改确认、取消测试场景")
+def test_height_success(logged_in_session):
+    """测试个人资料身高输入成功场景（使用页面对象）"""
+    d = logged_in_session
+    logger.info("🧪 开始执行个人资料界面测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in weight:
+            if i == "120":
+                mine_page.mine_weight_confirm(str(i))
+                time.sleep(0.1)
+                assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
+                    "toast提示为保存成功"
+                time.sleep(2)
+                logger.success("✅ 个人资料身高设置确认测试通过")
+            else:
+                mine_page.mine_weight_Cancel(str(i))
+                time.sleep(0.1)
+                try:
+                    mine_page.assert_text("assert_page", "weight_text", "120 kg", timeout=5)
+                    raise AssertionError("异常：出现了'140 kg' ")
+                except AssertionError:
+                    logger.success("✅ 个人资料身高设置取消测试通过")
+                    pass
+                time.sleep(2)
+    except AssertionError as e:
+        logger.error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        logger.error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+

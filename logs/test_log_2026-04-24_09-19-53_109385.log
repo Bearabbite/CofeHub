@@ -1,0 +1,16 @@
+2026-04-24 09:19:53 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-24 09:19:53 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-24 09:19:55 | INFO     | ✅ 设备已就绪
+2026-04-24 09:19:55 | INFO     | 🔐 执行会话级登录...
+2026-04-24 09:20:05 | INFO     | 执行登录操作: username=15675196053
+2026-04-24 09:20:09 | INFO     | 输入用户名: 15675196053
+2026-04-24 09:20:16 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-24 09:20:16 | INFO     | 🔄 重试输入一次...
+2026-04-24 09:20:20 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-24 09:20:20 | INFO     | 输入密码: **********
+2026-04-24 09:20:27 | SUCCESS  | ✅ 会话登录完成
+2026-04-24 09:20:27 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-24 09:20:45 | INFO     | 执行输入昵称操作: username=175
+2026-04-24 09:21:05 | ERROR    | ❌ 测试执行失败: #(XPath('/hierarchy/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.webkit.WebView[1]/android.webkit.WebView[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.view.View[1]/android.widget.EditText[1]'))
+2026-04-24 09:21:05 | INFO     | 🧹 正在清理设备连接...
+2026-04-24 09:21:07 | SUCCESS  | ✅ 设备清理完成

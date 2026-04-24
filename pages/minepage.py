@@ -8,6 +8,10 @@ class MinePage(BasePage):
         super().__init__(driver)
         self.page_name = "mine_page"
 
+    # ======================================================
+    # 🔥 封装单个操作，以便后续集成操作调用
+    # ======================================================
+
     def click_skip_button(self):
         """点击跳过按钮"""
         return self.click(self.page_name, "mine_skip")
@@ -16,11 +20,13 @@ class MinePage(BasePage):
         """点击我的按钮"""
         return self.click(self.page_name, "mine_my")
 
-#个人资料界面元素操作
+    #个人资料界面元素操作
     def click_Profile_button(self):
         """点击个人资料按钮"""
         return self.click_by_coordinate(self.page_name, "mine_Profile")
 
+
+    # 个人资料页面昵称类
     def click_Nickname_button(self):
         """点击个人昵称控件"""
         return self.click(self.page_name, "mine_Nickname")
@@ -38,6 +44,7 @@ class MinePage(BasePage):
         """点击个人昵称取消按钮"""
         return self.click(self.page_name, "mine_Nickname_input_Cancel")
 
+    # 个人资料页面性别类
     def click_Gender_button(self):
         """点击性别按钮"""
         return self.click_by_coordinate(self.page_name, "mine_Gender")
@@ -56,7 +63,7 @@ class MinePage(BasePage):
         """点击性别取消按钮"""
         return self.click_by_coordinate(self.page_name, "mine_Gender_Cancel")
 
-
+    # 个人资料页面生日类
     def click_mine_Birth(self):
         """点击出生日期按钮"""
         return self.click_by_coordinate(self.page_name, "mine_Birth")
@@ -104,7 +111,41 @@ class MinePage(BasePage):
         """点击生日取消按钮"""
         return self.click_by_coordinate(self.page_name, "birthday_Cancel")
 
+    #个人资料页面身高类
+    def click_mine_height(self):
+        """点击身高控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Height")
 
+    def input_height(self, height):
+        self.set_text(self.page_name, "mine_Height_input", height)
+        logger.info(f"输入身高: {height}")
+        return self
+
+    def click_mine_height_confirm(self):
+        """确认修改身高"""
+        return self.click(self.page_name, "Height_confirm")
+
+    def click_mine_height_Cancel(self):
+        """取消修改身高"""
+        return self.click(self.page_name, "Height_Cancel")
+
+    # 个人资料页面体重类
+    def click_mine_weight(self):
+        """点击体重控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Weight")
+
+    def input_weight(self, weight):
+        self.set_text(self.page_name, "mine_Weight_input", weight)
+        logger.info(f"输入体重: {weight}")
+        return self
+
+    def click_mine_weight_confirm(self):
+        """确认修改体重"""
+        return self.click(self.page_name, "Weight_confirm")
+
+    def click_mine_weight_Cancel(self):
+        """取消修改体重"""
+        return self.click(self.page_name, "Weight_Cancel")
 
 
 
@@ -137,6 +178,11 @@ class MinePage(BasePage):
         """点击关于控件"""
         return self.click(self.page_name, "mine_About")
 
+
+
+    # ======================================================
+    # 🔥 封装集成操作，方便调用整体页面操作流程
+    # ======================================================
     #修改昵称成功
     def mine_Profile(self, nickname):
         time.sleep(1)
@@ -155,19 +201,26 @@ class MinePage(BasePage):
         self.Confirm_input_Nickname()
         return self
 
-    # 修改昵称失败
+    # 修改昵称取消
     def mine_Profile_Cancel(self, nickname):
         self.click_Nickname_button()
         time.sleep(1)
         logger.info(f"执行输入昵称操作: username={nickname}")
         self.input_Nickname(nickname)
         time.sleep(1)
-        logger.info(f"执行确认输入昵称操作: username={nickname}")
+        logger.info(f"执行取消输入昵称操作: username={nickname}")
         self.Cancel_input_Nickname()
         return self
 
     #修改性别男
     def change_gender_man(self):
+        time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(1)
         time.sleep(1)
         self.click_Gender_button()
         time.sleep(2)
@@ -217,4 +270,64 @@ class MinePage(BasePage):
         self.set_birthday(curr_year, target_year, curr_month, target_month, curr_day, target_day)
         time.sleep(1)
         self.click_birth_cancel()
+        return self
+
+    # 修改身高成功
+    def mine_height_confirm(self, height):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        time.sleep(2)
+        self.click_mine_height()
+        time.sleep(2)
+        logger.info(f"执行输入身高操作: username={height}")
+        self.input_height(height)
+        time.sleep(2)
+        logger.info(f"执行确认输入身高操作: username={height}")
+        self.click_mine_height_confirm()
+        return self
+
+    # 修改身高取消
+    def mine_height_Cancel(self, height):
+        time.sleep(2)
+        self.click_mine_height()
+        time.sleep(2)
+        logger.info(f"执行输入身高操作: username={height}")
+        self.input_height(height)
+        time.sleep(2)
+        logger.info(f"执行取消输入身高操作: username={height}")
+        self.click_mine_height_Cancel()
+        return self
+
+    # 修改身高成功
+    def mine_weight_confirm(self, weight):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(2)
+        self.click_mine_weight()
+        time.sleep(2)
+        logger.info(f"执行输入身高操作: username={weight}")
+        self.input_weight(weight)
+        time.sleep(2)
+        logger.info(f"执行确认输入身高操作: username={weight}")
+        self.click_mine_weight_confirm()
+        return self
+
+    # 修改身高取消
+    def mine_weight_Cancel(self, weight):
+        time.sleep(1)
+        self.click_mine_weight()
+        time.sleep(2)
+        logger.info(f"执行输入身高操作: username={weight}")
+        self.input_weight(weight)
+        time.sleep(2)
+        logger.info(f"执行确认输入身高操作: username={weight}")
+        self.click_mine_weight_Cancel()
         return self

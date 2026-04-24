@@ -157,13 +157,35 @@ mine_page:
 
 
   #个人身高控件
-  mine_Height:
+  mine_Height: {"x":260,"y":598}
+
+  mine_Height_input:
     type: XPATH
-    value: '(//android.view.View)[52]'
+    value: '//android.widget.EditText'
+  Height_confirm:
+    type: XPATH
+    value: '//*[@text="确定"]'
+  Height_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
+
+
+
   #个人体重控件
-  mine_Weight:
+  mine_Weight: {"x":253,"y":677}
+
+  mine_Weight_input:
     type: XPATH
-    value: '(//android.view.View)[55]'
+    value: "//android.widget.EditText[@bounds='[132,750][560,820]']"
+  Weight_confirm:
+    type: XPATH
+    value: '//*[@text="确定"]'
+  Weight_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
+
   #个人疾病类型控件
   mine_Condition:
     type: XPATH
@@ -242,10 +264,26 @@ assert_page:
     value: '//*[@text="跳过"]'
   change_gender_text:
     type: XPATH
-    value: '(//android.widget.TextView)[33]'
+    value: "//android.widget.TextView[@bounds='[198,426][646,460]']"
+  brith_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,504][646,538]']"
+  height_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,584][646,618]']"
+  nickname_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,346][646,380]']"
+  weight_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,662][646,696]']"
+  #制氧机断言
   poc_alert:
     type: XPATH
     value: '(//android.widget.TextView)[7]'
-  brith_text:
-    type: XPATH
-    value: '/hierarchy/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.widget.FrameLayout[2]/android.widget.LinearLayout[1]/android.webkit.WebView[1]/android.webkit.WebView[1]/android.view.View[1]/android.view.View[1]/android.view.View[4]/android.widget.TextView[2]'
+
+
+
+
+
+
