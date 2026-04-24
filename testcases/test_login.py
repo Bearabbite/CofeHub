@@ -3,13 +3,13 @@ import pytest
 import time
 from pages.login_page import LoginPage
 from loguru import logger
-
+from common.log_utils import print_info, print_success, print_error, print_debug
 
 @pytest.mark.skip(reason="跳过测试登录成功场景")
 def test_login_success(start_app):
     """测试登录成功场景（使用页面对象）"""
     d = start_app
-    logger.info("🧪 开始执行登录成功测试")
+    print_info("🧪 开始执行登录成功测试")
 
     time.sleep(5)
 
@@ -32,22 +32,22 @@ def test_login_success(start_app):
             "页面标题是“选择您的设备”"
 
 
-        logger.success("✅ 登录成功测试通过")
+        print_success("✅ 登录成功测试通过")
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
 
     finally:
-        logger.info("🛑 自动停止应用...")
+        print_info("🛑 自动停止应用...")
         try:
             d.app_stop("ke.fu")
-            logger.success("✅ 应用已停止")
+            print_success("✅ 应用已停止")
         except:
             pass
 
@@ -66,7 +66,7 @@ WRONG_PHONE_CREDENTIALS = [
 def test_login_failed(start_app, phone, password, expected_error):
     """测试登录失败场景"""
     d = start_app
-    logger.info("🧪 开始执行登录失败测试")
+    print_info("🧪 开始执行登录失败测试")
 
     time.sleep(5)
 
@@ -82,17 +82,17 @@ def test_login_failed(start_app, phone, password, expected_error):
         assert login_page.assert_text("assert_page", "error_message", expected_error, timeout=10), \
             f"期望错误信息 '{expected_error}' 未出现"
 
-        logger.success("✅ 登录失败测试通过")
+        print_success("✅ 登录失败测试通过")
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         raise
 
     finally:
-        logger.info("🛑 自动停止应用...")
+        print_info("🛑 自动停止应用...")
         try:
             d.app_stop("ke.fu")
         except:
@@ -103,7 +103,7 @@ def test_login_failed(start_app, phone, password, expected_error):
 def test_email_login_success(start_app):
     """测试邮箱登录成功场景（使用页面对象）"""
     d = start_app
-    logger.info("🧪 开始执行邮箱登录成功测试")
+    print_info("🧪 开始执行邮箱登录成功测试")
 
     time.sleep(5)
 
@@ -126,22 +126,22 @@ def test_email_login_success(start_app):
             "页面标题是“选择您的设备”"
 
 
-        logger.success("✅ 邮箱登录成功测试通过")
+        print_success("✅ 邮箱登录成功测试通过")
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
 
     finally:
-        logger.info("🛑 自动停止应用...")
+        print_info("🛑 自动停止应用...")
         try:
             d.app_stop("ke.fu")
-            logger.success("✅ 应用已停止")
+            print_success("✅ 应用已停止")
         except:
             pass
 
@@ -162,7 +162,7 @@ WRONG_EMAIL_CREDENTIALS = [
 def test_email_login_failed(start_app, email, password1, expected_error1):
     """测试邮箱登录失败场景"""
     d = start_app
-    logger.info(f"🧪 开始执行邮箱登录失败测试: {email}")
+    print_info(f"🧪 开始执行邮箱登录失败测试: {email}")
 
     time.sleep(5)
 
@@ -178,16 +178,16 @@ def test_email_login_failed(start_app, email, password1, expected_error1):
         assert login_page.assert_text("assert_page", "error_message", expected_error1, timeout=10), \
             f"期望错误信息 '{expected_error1}' 未出现"
 
-        logger.success(f"✅ 邮箱登录失败测试通过: {email}")
+        print_success(f"✅ 邮箱登录失败测试通过: {email}")
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         raise
     finally:
-        logger.info("🛑 自动停止应用...")
+        print_info("🛑 自动停止应用...")
         try:
             d.app_stop("ke.fu")
         except:

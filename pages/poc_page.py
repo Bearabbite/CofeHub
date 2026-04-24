@@ -1,7 +1,7 @@
 import time
 from common.basepage import BasePage
 from loguru import logger
-
+from common.log_utils import print_info, print_success, print_error, print_debug
 
 class PocPage(BasePage):
     def __init__(self, driver):
@@ -45,16 +45,16 @@ class PocPage(BasePage):
         self.click_device_add_device_button()
 
         # ===================== 在这里暂停 =====================
-        print("\n" + "=" * 50)
-        print("🔴 程序已暂停！请你现在 **手动连接蓝牙设备**")
-        print("🟢 蓝牙连接成功后，请在控制台输入 **开始** 并按回车")
-        print("=" * 50 + "\n")
+        print_info("\n" + "=" * 50)
+        print_info("🔴 程序已暂停！请你现在 **手动连接蓝牙设备**")
+        print_info("🟢 蓝牙连接成功后，请在控制台输入 **开始** 并按回车")
+        print_info("=" * 50 + "\n")
 
         # 等待输入 开始
         while True:
             user_input = input("请输入：")
             if user_input.strip() == "开始":
-                print("✅ 输入正确，继续执行后续代码...\n")
+                print_info("✅ 输入正确，继续执行后续代码...\n")
                 break
 
         # ======================================================
@@ -76,7 +76,7 @@ class PocPage(BasePage):
         while True:
             # 手动停止信号
             if self.stop_loop:
-                print("\n🛑 加减循环已手动停止")
+                print_info("\n🛑 加减循环已手动停止")
                 break
 
 

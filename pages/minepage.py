@@ -2,7 +2,7 @@ import time
 from common.basepage import BasePage
 from loguru import logger
 
-
+from common.log_utils import print_info, print_success, print_error, print_debug
 class MinePage(BasePage):
     def __init__(self, driver):
         super().__init__(driver)
@@ -33,7 +33,7 @@ class MinePage(BasePage):
 
     def input_Nickname(self, nickname):
         self.set_text(self.page_name, "mine_Nickname_input", nickname)
-        logger.info(f"输入昵称: {nickname}")
+        print_info(f"输入昵称: {nickname}")
         return self
 
     def Confirm_input_Nickname(self):
@@ -74,14 +74,14 @@ class MinePage(BasePage):
         设置生日：年-月-日
         示例：set_birthday(2011, 2025, 4, 12, 5, 25)
         """
-        logger.info(f"🎂 开始设置生日：{target_year}年{target_month}月{target_day}日")
+        print_info(f"🎂 开始设置生日：{target_year}年{target_month}月{target_day}日")
 
         # 滑动年、月、日（固定次数滑动，你真机可用）
         self.scroll_picker_fixed("year", current_year, target_year)
         self.scroll_picker_fixed("month", current_month, target_month)
         self.scroll_picker_fixed("day", current_day, target_day)
 
-        logger.success(f"✅ 生日设置完成：{target_year}-{target_month}-{target_day}")
+        print_success(f"✅ 生日设置完成：{target_year}-{target_month}-{target_day}")
         return self
 
     def get_birthday_text(self):
@@ -118,7 +118,7 @@ class MinePage(BasePage):
 
     def input_height(self, height):
         self.set_text(self.page_name, "mine_Height_input", height)
-        logger.info(f"输入身高: {height}")
+        print_info(f"输入身高: {height}")
         return self
 
     def click_mine_height_confirm(self):
@@ -136,7 +136,7 @@ class MinePage(BasePage):
 
     def input_weight(self, weight):
         self.set_text(self.page_name, "mine_Weight_input", weight)
-        logger.info(f"输入体重: {weight}")
+        print_info(f"输入体重: {weight}")
         return self
 
     def click_mine_weight_confirm(self):
@@ -147,9 +147,56 @@ class MinePage(BasePage):
         """取消修改体重"""
         return self.click(self.page_name, "Weight_Cancel")
 
+    # ======================================================
+    # 🔥 新增：疾病类型滚轮操作（单个操作）
+    # ======================================================
+    def click_mine_disease(self):
+        """点击疾病类型控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Condition")
 
+    def get_disease_text(self):
+        """获取疾病类型控件的文本（从YAML读取坐标）"""
+        text = self.get_text_by_yaml_coordinate(self.page_name, "mine_Disease_text_area")
+        if text:
+            return text
+        # 兜底：XPath补充
+        try:
+            element = self.driver.xpath(
+                "//android.widget.TextView[contains(@text, '综合症') or contains(@text, 'COPD')]")
+            return element.get_text().strip() if element.exists else ""
+        except:
+            logger.warning("⚠️ 未获取到疾病类型文本")
+            return ""
 
+    def set_disease(self, current_disease, target_disease):
+        """
+        设置疾病类型（适配疾病滚轮重置特性，不影响其他滚轮）
+        """
+        print_info(f"🩺 开始设置疾病类型 | 页面当前值={current_disease} → 目标值={target_disease}")
+        logger.warning(f"⚠️ 疾病滚轮特性：打开后会重置为默认值【睡眠呼吸暂停综合症】")
 
+        yaml_data = self.file_loader.load_yaml("test_app.yaml")
+        disease_config = yaml_data[self.page_name]["mine_Disease"]
+
+        # 核心：仅给疾病滚轮传is_reset_initial=True，其他滚轮不传（默认False）
+        self.scroll_general_picker(
+            pick_type="disease",
+            pick_config=disease_config,
+            current_text=current_disease,
+            target_text=target_disease,
+            is_reset_initial=True  # 仅疾病滚轮需要这个参数
+        )
+
+        print_success(f"✅ 疾病滚轮滑动完成 | 目标值={target_disease}")
+        return self
+
+    def click_disease_confirm(self):
+        """点击疾病类型确认按钮"""
+        return self.click_by_coordinate(self.page_name, "disease_confirm")
+
+    def click_disease_cancel(self):
+        """点击疾病类型取消按钮"""
+        return self.click_by_coordinate(self.page_name, "disease_cancel")
 
 
 
@@ -194,10 +241,10 @@ class MinePage(BasePage):
         time.sleep(1)
         self.click_Nickname_button()
         time.sleep(1)
-        logger.info(f"执行输入昵称操作: username={nickname}")
+        print_info(f"执行输入昵称操作: username={nickname}")
         self.input_Nickname(nickname)
         time.sleep(1)
-        logger.info(f"执行确认输入昵称操作: username={nickname}")
+        print_info(f"执行确认输入昵称操作: username={nickname}")
         self.Confirm_input_Nickname()
         return self
 
@@ -205,10 +252,10 @@ class MinePage(BasePage):
     def mine_Profile_Cancel(self, nickname):
         self.click_Nickname_button()
         time.sleep(1)
-        logger.info(f"执行输入昵称操作: username={nickname}")
+        print_info(f"执行输入昵称操作: username={nickname}")
         self.input_Nickname(nickname)
         time.sleep(1)
-        logger.info(f"执行取消输入昵称操作: username={nickname}")
+        print_info(f"执行取消输入昵称操作: username={nickname}")
         self.Cancel_input_Nickname()
         return self
 
@@ -283,10 +330,10 @@ class MinePage(BasePage):
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
-        logger.info(f"执行输入身高操作: username={height}")
+        print_info(f"执行输入身高操作: username={height}")
         self.input_height(height)
         time.sleep(2)
-        logger.info(f"执行确认输入身高操作: username={height}")
+        print_info(f"执行确认输入身高操作: username={height}")
         self.click_mine_height_confirm()
         return self
 
@@ -295,28 +342,28 @@ class MinePage(BasePage):
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
-        logger.info(f"执行输入身高操作: username={height}")
+        print_info(f"执行输入身高操作: username={height}")
         self.input_height(height)
         time.sleep(2)
-        logger.info(f"执行取消输入身高操作: username={height}")
+        print_info(f"执行取消输入身高操作: username={height}")
         self.click_mine_height_Cancel()
         return self
 
     # 修改身高成功
     def mine_weight_confirm(self, weight):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
-        time.sleep(2)
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(2)
         self.click_mine_weight()
         time.sleep(2)
-        logger.info(f"执行输入身高操作: username={weight}")
+        print_info(f"执行输入身高操作: username={weight}")
         self.input_weight(weight)
         time.sleep(2)
-        logger.info(f"执行确认输入身高操作: username={weight}")
+        print_info(f"执行确认输入身高操作: username={weight}")
         self.click_mine_weight_confirm()
         return self
 
@@ -325,9 +372,41 @@ class MinePage(BasePage):
         time.sleep(1)
         self.click_mine_weight()
         time.sleep(2)
-        logger.info(f"执行输入身高操作: username={weight}")
+        print_info(f"执行输入身高操作: username={weight}")
         self.input_weight(weight)
         time.sleep(2)
-        logger.info(f"执行确认输入身高操作: username={weight}")
+        print_info(f"执行确认输入身高操作: username={weight}")
         self.click_mine_weight_Cancel()
+        return self
+
+    # ======================================================
+    # 🔥 新增：疾病类型集成操作
+    # ======================================================
+    def change_disease_success(self, current_disease, target_disease):
+        """完整流程：修改疾病类型（成功）"""
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(2)
+        time.sleep(1)
+        self.click_mine_disease()
+        time.sleep(1)
+        self.set_disease(current_disease, target_disease)
+        time.sleep(1)
+        self.click_disease_confirm()
+        print_success(f"✅ 疾病类型修改成功：{target_disease}")
+        return self
+
+    def change_disease_cancel(self, current_disease, target_disease):
+        """完整流程：修改疾病类型（取消）"""
+        time.sleep(1)
+        self.click_mine_disease()
+        time.sleep(1)
+        self.set_disease(current_disease, target_disease)
+        time.sleep(1)
+        self.click_disease_cancel()
+        print_success(f"✅ 取消修改疾病类型：{current_disease}")
         return self

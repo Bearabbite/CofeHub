@@ -1,4 +1,5 @@
-# run.py
+
+from common.log_utils import print_info, print_success, print_error, print_debug
 import os
 import datetime
 import json
@@ -6,19 +7,91 @@ import sys
 import pytest
 import subprocess
 import webbrowser
+import platform
+import ctypes
+from loguru import logger
 
+# ==================== 第一步：配置彩色日志（全局生效） ====================
+# Windows 系统强制启用 ANSI 颜色支持（兼容PyCharm）
+if platform.system() == "Windows":
+    # 方案1：修改注册表（永久生效）
+    try:
+        import winreg
+        key = winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Console", 0, winreg.KEY_WRITE)
+        winreg.SetValueEx(key, "VirtualTerminalLevel", 0, winreg.REG_DWORD, 1)
+        winreg.CloseKey(key)
+    except:
+        pass
+    # 方案2：修改控制台模式（临时生效）
+    try:
+        kernel32 = ctypes.WinDLL('kernel32', use_last_error=True)
+        hConsole = kernel32.GetStdHandle(-11)  # STD_OUTPUT_HANDLE
+        mode = ctypes.c_uint32()
+        kernel32.GetConsoleMode(hConsole, ctypes.byref(mode))
+        mode.value |= 0x0004  # ENABLE_VIRTUAL_TERMINAL_PROCESSING
+        kernel32.SetConsoleMode(hConsole, mode)
+    except Exception as e:
+        print(f"[WARNING] 启用终端颜色失败: {e}")
 
-# ==================== 配置 ====================
-def print_info(msg):
-    """简单打印"""
-    print(f"[INFO] {msg}")
+# 移除默认日志处理器
+logger.remove()
 
+# 自定义日志格式 + 强制指定颜色（适配PyCharm）
+LOG_FORMAT = (
+    "<white>{time:YYYY-MM-DD HH:mm:ss}</white> | "
+    "<level>{level: <8}</level> | "
+    "<white>{message}</white>"
+)
 
-def print_error(msg):
-    """打印错误"""
-    print(f"[ERROR] {msg}")
+# 自定义日志级别颜色（覆盖默认，确保PyCharm识别）
+logger.level("INFO", color="<cyan>")       # 青色
+logger.level("SUCCESS", color="<green>")   # 绿色
+logger.level("WARNING", color="<yellow>")  # 黄色
+logger.level("ERROR", color="<red>")       # 红色
+logger.level("DEBUG", color="<magenta>")   # 紫色
 
+# 添加彩色控制台输出（强制开启colorize）
+logger.add(
+    sys.stdout,
+    format=LOG_FORMAT,
+    level="DEBUG",
+    colorize=True,          # 强制开启颜色
+    enqueue=True,
+    backtrace=False,
+    diagnose=False
+)
 
+# 可选：文件日志（无颜色）
+log_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")
+os.makedirs(log_dir, exist_ok=True)
+logger.add(
+    os.path.join(log_dir, "app_{time:YYYY-MM-DD}.log"),
+    format="{time:YYYY-MM-DD HH:mm:ss} | {level:<8} | {message}",
+    level="DEBUG",
+    rotation="1 day",
+    retention="7 days"
+)
+
+# ==================== 以下原有函数（print_info/print_error等）保持不变 ====================
+# def print_info(msg):
+#     """彩色打印INFO信息（青色）"""
+#     print_info(msg)
+#
+# def print_error(msg):
+#     """彩色打印ERROR信息（红色）"""
+#     print_error(msg)
+#
+# def print_success(msg):
+#     """彩色打印SUCCESS信息（绿色）"""
+#     print_success(msg)
+#
+# def print_warning(msg):
+#     """彩色打印WARNING信息（黄色）"""
+#     logger.warning(msg)
+
+# 其余代码（setup_directories/run_tests等）完全不变...
+
+# ==================== 原有配置逻辑（无修改） ====================
 def setup_directories():
     """创建报告目录结构"""
     current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -38,8 +111,7 @@ def setup_directories():
 
     return current_dir, html_report_dir, json_report_dir, simple_report_dir, timestamp
 
-
-# ==================== 核心功能 ====================
+# ==================== 核心功能（仅替换部分打印为彩色） ====================
 def run_tests(json_report_dir):
     """执行测试 - 无论成功失败都继续"""
     print_info("开始执行测试...")
@@ -54,20 +126,19 @@ def run_tests(json_report_dir):
         ])
 
         if exit_code == 0:
-            print_info("✅ 所有测试通过！")
+            print_success("✅ 所有测试通过！")  # 绿色
         elif exit_code == 1:
-            print_info("⚠️ 部分测试失败 - 测试报告会显示失败详情")
+            print_warning("⚠️ 部分测试失败 - 测试报告会显示失败详情")  # 黄色
         elif exit_code == 5:
-            print_info("⚠️ 未发现测试用例")
+            print_warning("⚠️ 未发现测试用例")  # 黄色
         else:
             print_info(f"测试执行结果码: {exit_code}")
 
         return exit_code, True
 
     except Exception as e:
-        print_error(f"测试执行异常: {str(e)}")
+        print_error(f"测试执行异常: {str(e)}")  # 红色
         return 1, False
-
 
 def generate_allure_report(json_report_dir, html_report_dir):
     """生成 Allure HTML 报告"""
@@ -76,7 +147,7 @@ def generate_allure_report(json_report_dir, html_report_dir):
     allure_cmd_path = r"C:\Users\Lenovo\scoop\shims\allure.cmd"
 
     if not os.path.exists(allure_cmd_path):
-        print_error(f"Allure 命令未找到: {allure_cmd_path}")
+        print_error(f"Allure 命令未找到: {allure_cmd_path}")  # 红色
         return False, None
 
     try:
@@ -90,19 +161,18 @@ def generate_allure_report(json_report_dir, html_report_dir):
         ], capture_output=True, text=True, timeout=60)
 
         if result.returncode != 0:
-            print_error(f"Allure 报告生成失败: {result.stderr}")
+            print_error(f"Allure 报告生成失败: {result.stderr}")  # 红色
             return False, allure_cmd_path
 
-        print_info("✅ Allure 报告生成成功！")
+        print_success("✅ Allure 报告生成成功！")  # 绿色
         return True, allure_cmd_path
 
     except subprocess.TimeoutExpired:
-        print_error("❌ Allure 报告生成超时")
+        print_error("❌ Allure 报告生成超时")  # 红色
         return False, allure_cmd_path
     except Exception as e:
-        print_error(f"❌ 报告生成异常: {str(e)}")
+        print_error(f"❌ 报告生成异常: {str(e)}")  # 红色
         return False, allure_cmd_path
-
 
 def generate_beautiful_html_report(json_report_dir, simple_report_dir, timestamp):
     """生成带颜色、分组、错误信息的美观 HTML 报告"""
@@ -124,10 +194,10 @@ def generate_beautiful_html_report(json_report_dir, simple_report_dir, timestamp
                 data = json.load(f)
                 test_cases.append(data)
         except Exception as e:
-            print_error(f"读取文件 {file} 失败: {e}")
+            print_error(f"读取文件 {file} 失败: {e}")  # 红色
 
     if not test_cases:
-        print_error("❌ 未找到测试数据")
+        print_error("❌ 未找到测试数据")  # 红色
         return None
 
     # 按模块分组
@@ -153,14 +223,13 @@ def generate_beautiful_html_report(json_report_dir, simple_report_dir, timestamp
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write(html_content)
 
-    print_info(f"✅ 美观 HTML 报告已生成: {output_file}")
+    print_success(f"✅ 美观 HTML 报告已生成: {output_file}")  # 绿色
     print_info(f"📁 文件大小: {os.path.getsize(output_file) / 1024:.1f} KB")
 
     return output_file
 
-
 def generate_html_content(grouped, total, passed, failed, broken, skipped, timestamp):
-    """生成 HTML 内容"""
+    """生成 HTML 内容（原有逻辑无修改）"""
     # 生成模块分组内容
     module_sections = ""
 
@@ -725,23 +794,21 @@ def generate_html_content(grouped, total, passed, failed, broken, skipped, times
 
     return html
 
-
 def open_report(html_report_path):
     """打开报告文件"""
     if not os.path.exists(html_report_path):
-        print_error(f"报告文件不存在: {html_report_path}")
+        print_error(f"报告文件不存在: {html_report_path}")  # 红色
         return False
 
     try:
         webbrowser.open(f"file:///{html_report_path}")
-        print_info(f"✅ 已打开 HTML 报告: {html_report_path}")
+        print_success(f"✅ 已打开 HTML 报告: {html_report_path}")  # 绿色
         return True
     except Exception as e:
-        print_error(f"打开报告失败: {e}")
+        print_error(f"打开报告失败: {e}")  # 红色
         return False
 
-
-# ==================== 主程序 ====================
+# ==================== 主程序（仅替换部分打印为彩色） ====================
 def main():
     """主程序"""
     print("=" * 50)
@@ -760,7 +827,7 @@ def main():
         json_files = [f for f in os.listdir(json_report_dir) if f.endswith('.json')]
 
     if not json_files:
-        print_error("❌ 没有生成 JSON 报告文件，无法生成 HTML 报告")
+        print_error("❌ 没有生成 JSON 报告文件，无法生成 HTML 报告")  # 红色
         sys.exit(1)
 
     print_info(f"📁 生成的 JSON 文件数: {len(json_files)}")
@@ -769,7 +836,7 @@ def main():
     report_success, allure_cmd_path = generate_allure_report(json_report_dir, html_report_dir)
 
     if not report_success:
-        print_error("❌ Allure HTML 报告生成失败")
+        print_error("❌ Allure HTML 报告生成失败")  # 红色
         # 继续生成简单报告
 
     # 5. 生成美观 HTML 报告
@@ -785,23 +852,22 @@ def main():
     # 7. 显示最终结果
     print("\n" + "=" * 50)
     if test_exit_code == 0:
-        print("🎉 测试执行完成 - 全部通过！")
+        print_success("🎉 测试执行完成 - 全部通过！")  # 绿色
     elif test_exit_code == 1:
-        print("⚠️ 测试执行完成 - 有失败的用例")
-        print("💡 请查看报告中的失败详情")
+        logger.warning("⚠️ 测试执行完成 - 有失败的用例")  # 黄色
+        print_info("💡 请查看报告中的失败详情")
     else:
-        print(f"测试执行完成 - 状态码: {test_exit_code}")
+        print_info(f"测试执行完成 - 状态码: {test_exit_code}")
 
     if beautiful_report:
-        print(f"📄 美观 HTML 报告: {beautiful_report}")
-        print("💡 双击此文件即可查看，无需任何依赖")
+        print_info(f"📄 美观 HTML 报告: {beautiful_report}")
+        print_info("💡 双击此文件即可查看，无需任何依赖")
 
     if report_success:
-        print(f"📁 Allure 报告目录: {html_report_dir}")
+        print_info(f"📁 Allure 报告目录: {html_report_dir}")
 
     print("=" * 50)
     return test_exit_code
-
 
 if __name__ == "__main__":
     exit_code = main()

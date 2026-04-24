@@ -187,9 +187,13 @@ mine_page:
 
 
   #个人疾病类型控件
-  mine_Condition:
-    type: XPATH
-    value: '(//android.view.View)[58]'
+  mine_Condition: {"x":266,"y":758}
+  mine_Disease: { "x": 351 }  # 疾病类型滚轮X坐标
+  mine_Disease_text_area: { "left_x": 222, "top_y": 1354, "right_x": 500, "bottom_y": 1390 }  # 疾病文本区域
+  disease_confirm: {"x":640,"y":1091}  # 疾病确认按钮坐标
+  disease_cancel: {"x":93,"y":1099}  # 疾病取消按钮坐标
+
+
   #个人手机号控件
   mine_Mobile_phone:
     type: XPATH
@@ -237,6 +241,14 @@ mine_page:
     type: XPATH
     value: '(//android.view.View)[102]'
 
+
+# 新增：通用滚轮选项列表
+picker_options:
+  disease: ["睡眠呼吸暂停综合症", "COPD", "神经肌肉疾病", "肥胖低通气", "心功能不全", "其他"]
+
+
+
+
 assert_page:
   #登录界面断言元素toast
   login_success_toast: # 登录成功Toast
@@ -277,6 +289,10 @@ assert_page:
   weight_text:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[198,662][646,696]']"
+  disease_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,742][646,776]']"
+
   #制氧机断言
   poc_alert:
     type: XPATH

@@ -5,7 +5,7 @@ from common.basepage import BasePage
 from loguru import logger
 
 from pages.minepage import MinePage
-
+from common.log_utils import print_info, print_success, print_error, print_debug
 
 nickname = ["王宝强","黄雨溪"]
 
@@ -13,7 +13,7 @@ nickname = ["王宝强","黄雨溪"]
 def test_nickname_success(logged_in_session):
     """测试个人资料昵称输入成功场景（使用页面对象）"""
     d = logged_in_session
-    logger.info("🧪 开始执行个人资料界面测试")
+    print_info("🧪 开始执行个人资料界面测试")
     mine_page = MinePage(d)
     time.sleep(5)
     try:
@@ -24,7 +24,7 @@ def test_nickname_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                logger.success("✅ 个人资料昵称设置确认测试通过")
+                print_success("✅ 个人资料昵称设置确认测试通过")
             else:
                 mine_page.mine_Profile_Cancel(str(i))
                 time.sleep(2)
@@ -32,14 +32,14 @@ def test_nickname_success(logged_in_session):
                     mine_page.assert_text("assert_page", "nickname_text", "王宝强", timeout=5)
                     raise AssertionError("异常：出现了'黄雨溪' ")
                 except AssertionError:
-                    logger.success("✅ 个人资料昵称设置取消测试通过")
+                    print_success("✅ 个人资料昵称设置取消测试通过")
                     pass
                 time.sleep(2)
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
@@ -47,7 +47,7 @@ def test_nickname_success(logged_in_session):
 @pytest.mark.skip(reason="性别更改确认、取消测试场景")
 def test_gender_success(logged_in_session):
     d = logged_in_session
-    logger.info("🧪 接着执行性别修改测试（复用已登录状态）")
+    print_info("🧪 接着执行性别修改测试（复用已登录状态）")
     try:
         for i in range(3):
             if i == 0:
@@ -57,7 +57,7 @@ def test_gender_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                logger.success("✅ 个人性别男切换测试通过")
+                print_success("✅ 个人性别男切换测试通过")
             elif i == 1:
                 mine_page = MinePage(d)
                 mine_page.change_gender_gril()
@@ -65,20 +65,20 @@ def test_gender_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                logger.success("✅ 个人性别女切换测试通过")
+                print_success("✅ 个人性别女切换测试通过")
             else:
                 mine_page = MinePage(d)
                 mine_page.change_gender_Cancel()
                 assert mine_page.assert_text("assert_page", "change_gender_text", "女", timeout=10), \
                     "昵称未更换，点击取消成功，断言成功"
                 time.sleep(2)
-                logger.success("✅ 个人资料昵称设置取消测试通过")
+                print_success("✅ 个人资料昵称设置取消测试通过")
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
@@ -101,7 +101,7 @@ BIRTH_CANCEL_TARGET_DAY = 9       # 第二次修改的目标日期
 @pytest.mark.skip(reason="出生日期更改确认、取消测试场景")
 def test_Birth_success(logged_in_session):
     d = logged_in_session
-    logger.info("🧪 开始执行【生日修改】测试（复用登录状态）")
+    print_info("🧪 开始执行【生日修改】测试（复用登录状态）")
     try:
         mine_page = MinePage(d)
 
@@ -114,7 +114,7 @@ def test_Birth_success(logged_in_session):
         time.sleep(0.1)
         assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
             "生日修改成功断言成功"
-        logger.success("✅ 生日修改【成功】测试通过")
+        print_success("✅ 生日修改【成功】测试通过")
 
         time.sleep(2)
 
@@ -127,14 +127,14 @@ def test_Birth_success(logged_in_session):
         final_birthday = mine_page.get_birthday_text()
         assert mine_page.assert_text("assert_page", "brith_text", "2000-04-11", timeout=10), \
             "生日修改成功断言成功"
-        logger.success("✅ 生日修改【取消】测试通过")
+        print_success("✅ 生日修改【取消】测试通过")
 
 
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
@@ -145,7 +145,7 @@ height = ["175","185"]
 def test_height_success(logged_in_session):
     """测试个人资料身高输入成功场景（使用页面对象）"""
     d = logged_in_session
-    logger.info("🧪 开始执行个人资料界面测试")
+    print_info("🧪 开始执行个人资料界面测试")
     mine_page = MinePage(d)
     time.sleep(5)
     try:
@@ -156,7 +156,7 @@ def test_height_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                logger.success("✅ 个人资料身高设置确认测试通过")
+                print_success("✅ 个人资料身高设置确认测试通过")
             else:
                 mine_page.mine_height_Cancel(str(i))
                 time.sleep(0.1)
@@ -164,14 +164,14 @@ def test_height_success(logged_in_session):
                     mine_page.assert_text("assert_page", "height_text", "175 cm", timeout=5)
                     raise AssertionError("异常：出现了'185 cm' ")
                 except AssertionError:
-                    logger.success("✅ 个人资料身高设置取消测试通过")
+                    print_success("✅ 个人资料身高设置取消测试通过")
                     pass
                 time.sleep(2)
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
@@ -181,7 +181,7 @@ weight = ["120","140"]
 def test_height_success(logged_in_session):
     """测试个人资料身高输入成功场景（使用页面对象）"""
     d = logged_in_session
-    logger.info("🧪 开始执行个人资料界面测试")
+    print_info("🧪 开始执行个人资料界面测试")
     mine_page = MinePage(d)
     time.sleep(5)
     try:
@@ -192,7 +192,7 @@ def test_height_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                logger.success("✅ 个人资料身高设置确认测试通过")
+                print_success("✅ 个人资料身高设置确认测试通过")
             else:
                 mine_page.mine_weight_Cancel(str(i))
                 time.sleep(0.1)
@@ -200,15 +200,71 @@ def test_height_success(logged_in_session):
                     mine_page.assert_text("assert_page", "weight_text", "120 kg", timeout=5)
                     raise AssertionError("异常：出现了'140 kg' ")
                 except AssertionError:
-                    logger.success("✅ 个人资料身高设置取消测试通过")
+                    print_success("✅ 个人资料身高设置取消测试通过")
                     pass
                 time.sleep(2)
     except AssertionError as e:
-        logger.error(f"❌ 断言失败: {e}")
+        print_error(f"❌ 断言失败: {e}")
         raise
     except Exception as e:
-        logger.error(f"❌ 测试执行失败: {e}")
+        print_error(f"❌ 测试执行失败: {e}")
         import traceback
         traceback.print_exc()
         raise
 
+
+# ======================================================
+# 🔥 全局疾病默认配置（只在这里改，所有用例都生效！）
+# ======================================================
+DEFAULT_CURR_DISEASE = "其他"    # 当前默认的内容
+
+DEFAULT_TARGET_DISEASE = "心功能不全"          # 目标修改的内容
+
+DEFAULT_CANCEL_DISEASE = "神经肌肉疾病"  #第二次修改的内容
+
+# 测试用例中调用
+@pytest.mark.skip(reason="疾病类型更改确认、取消测试场景")
+def test_disease_change(logged_in_session,
+                        curr_disease=DEFAULT_CURR_DISEASE,
+                        target_disease=DEFAULT_TARGET_DISEASE,
+                        cancel_disease=DEFAULT_CANCEL_DISEASE):
+    d = logged_in_session
+    print_info(f"🧪 开始执行个人资料界面疾病类型选择测试 | 初始={curr_disease} | 目标={target_disease} | 取消目标={cancel_disease}")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in range(2):
+            if i == 0:
+                # 传外部参数替代硬编码
+                mine_page.change_disease_success(curr_disease, target_disease)
+                time.sleep(0.1)
+                assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
+                    "toast提示为保存成功"
+                time.sleep(1)
+                try:
+                    mine_page.assert_text("assert_page", "disease_text", target_disease, timeout=5)
+                    raise AssertionError(f"异常：没有准确保存'{target_disease}' ")
+                except AssertionError:
+                    print_success(f"✅ 个人疾病资料设置取消测试通过 | 保留{target_disease}，未修改为{cancel_disease}")
+                    pass
+                time.sleep(2)
+                print_success(f"✅ 个人疾病资料设置确认测试通过 | {curr_disease} → {target_disease}")
+            else:
+                # 传外部参数替代硬编码
+                mine_page.change_disease_cancel(target_disease, cancel_disease)
+                time.sleep(0.1)
+                try:
+                    mine_page.assert_text("assert_page", "disease_text", target_disease, timeout=5)
+                    raise AssertionError(f"异常：疾病类型变成了'{cancel_disease}' ")
+                except AssertionError:
+                    print_success(f"✅ 个人疾病资料设置取消测试通过 | 保留{target_disease}，未修改为{cancel_disease}")
+                    pass
+                time.sleep(2)
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise

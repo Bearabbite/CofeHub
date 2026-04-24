@@ -4,7 +4,7 @@ from time import sleep
 
 from common.basepage import BasePage
 from loguru import logger
-
+from common.log_utils import print_info, print_success, print_error, print_debug
 
 class LoginPage(BasePage):
     def __init__(self, driver):
@@ -17,12 +17,12 @@ class LoginPage(BasePage):
 
     def input_username(self, username):
         self.set_text(self.page_name, "username_input", username)
-        logger.info(f"输入用户名: {username}")
+        print_info(f"输入用户名: {username}")
         return self
 
     def input_password(self, password):
         self.set_text(self.page_name, "password_input", password)
-        logger.info(f"输入密码: {'*' * len(password)}")
+        print_info(f"输入密码: {'*' * len(password)}")
         return self
 
     def click_privacy_button(self):
@@ -49,7 +49,7 @@ class LoginPage(BasePage):
         time.sleep(1)
         self.click_pass_button()
         time.sleep(2)
-        logger.info(f"执行登录操作: username={username}")
+        print_info(f"执行登录操作: username={username}")
         self.input_username(username)
         time.sleep(2)
         self.input_password(password)
@@ -68,7 +68,7 @@ class LoginPage(BasePage):
         time.sleep(1)
         self.click_qiehuan_button()
         time.sleep(2)
-        logger.info(f"执行登录操作: username={username}")
+        print_info(f"执行登录操作: username={username}")
         self.input_username(username)
         time.sleep(1)
         self.input_password(password)
