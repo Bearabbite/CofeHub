@@ -1,0 +1,27 @@
+2026-04-23 10:20:21 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-23 10:20:21 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-23 10:20:23 | INFO     | ✅ 设备已就绪
+2026-04-23 10:20:23 | INFO     | 🔐 执行会话级登录...
+2026-04-23 10:20:32 | INFO     | 执行登录操作: username=15675196053
+2026-04-23 10:20:37 | INFO     | 输入用户名: 15675196053
+2026-04-23 10:20:44 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-23 10:20:44 | INFO     | 🔄 重试输入一次...
+2026-04-23 10:20:47 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-23 10:20:47 | INFO     | 输入密码: **********
+2026-04-23 10:20:55 | SUCCESS  | ✅ 会话登录完成
+2026-04-23 10:20:55 | INFO     | 🧪 开始执行【生日修改】测试（复用登录状态）
+2026-04-23 10:21:05 | INFO     | 🎂 开始设置生日：1995年5月20日
+2026-04-23 10:21:05 | INFO     | 🎂 精准设置日期：1995
+2026-04-23 10:21:08 | SUCCESS  | ✅ 日期设置完成：1995
+2026-04-23 10:21:08 | INFO     | 🎂 精准设置日期：5
+2026-04-23 10:21:09 | SUCCESS  | ✅ 日期设置完成：5
+2026-04-23 10:21:09 | INFO     | 🎂 精准设置日期：20
+2026-04-23 10:21:16 | SUCCESS  | ✅ 日期设置完成：20
+2026-04-23 10:21:16 | SUCCESS  | ✅ 生日设置完成：1995-5-20
+2026-04-23 10:21:30 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-04-23 10:21:30 | ERROR    | ❌ 断言失败: 生日修改成功断言成功
+assert False
+ +  where False = <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000022FF7EEB770>>('assert_page', 'input_Nickname_success_toast', '保存成功', timeout=10)
+ +    where <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000022FF7EEB770>> = <pages.minepage.MinePage object at 0x0000022FF7EEB770>.assert_text
+2026-04-23 10:21:30 | INFO     | 🧹 正在清理设备连接...
+2026-04-23 10:21:32 | SUCCESS  | ✅ 设备清理完成

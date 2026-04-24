@@ -33,37 +33,7 @@ login_page:
     type: XPATH
     value: '//*[@text="邮箱登录"]'
 
-assert_page:
-  #登录界面断言元素toast
-  login_success_toast: # 登录成功Toast
-    type: XPATH
-    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
-  #登录失败toast
-  error_message: # 错误提示
-    type: XPATH
-    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
-  # 登录成功后的页面元素，首页title
-  login_success_element:
-    type: XPATH
-    value: '(//android.widget.TextView)[3]'
-  #我的界面断言元素toast
-  #昵称输入成功toast
-  input_Nickname_success_toast:
-    type: XPATH
-    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
-  input_Nickname_text:
-    type: XPATH
-    value: '(//android.widget.TextView)[29]'
-  #跳过按钮
-  mine_skip:
-    type: XPATH
-    value: '//*[@text="跳过"]'
-  change_gender_text:
-    type: XPATH
-    value: '(//android.widget.TextView)[33]'
-  poc_alert:
-    type: XPATH
-    value: '(//android.widget.TextView)[7]'
+
 
 #设备界面元素
 poc_page:
@@ -134,9 +104,7 @@ mine_page:
     type: XPATH
     value: '(//*[@resource-id="ke.fu:id/tabIV"])[4]'
   #个人资料按钮
-  mine_Profile:
-    type: XPATH
-    value: '(//android.view.View)[21]'
+  mine_Profile: {"x":283,"y":233}
 
   #个人昵称控件
   mine_Nickname:
@@ -156,26 +124,34 @@ mine_page:
     value: '//*[@text="取消"]'
 
   #个人性别控件
-  mine_Gender:
-    type: XPATH
-    value: '(//android.view.View)[83]'
-  mine_Gender_man:
-    type: XPATH
-    value: '(//android.view.View)[122]'
-  mine_Gender_gilr:
-    type: XPATH
-    value: '(//android.widget.TextView)[60]'
-  mine_Gender_Confirm:
-    type: XPATH
-    value: '(//android.widget.TextView)[56]'
-  mine_Gender_Cancel:
-    type: XPATH
-    value: '(//android.widget.TextView)[55]'
+  mine_Gender: {"x":368,"y":438}
+  #男
+  mine_Gender_man: {"x":355,"y":1307}
+  #女
+  mine_Gender_gilr: {"x":363,"y":1442}
+  #确认
+  mine_Gender_Confirm: {"x":640,"y":1105}
+  #取消
+  mine_Gender_Cancel: {"x":75,"y":1099}
+
+
+
 
 #个人出生日期控件
-  mine_Birth:
-    type: XPATH
-    value: '(//android.view.View)[49]'
+  mine_Birth: {"x":283,"y":509}
+  birth_year_picker:
+    type: "XPATH"
+    value: "//android.widget.NumberPicker[1]"
+  birth_month_picker:
+    type: "XPATH"
+    value: "//android.widget.NumberPicker[2]"
+  birth_day_picker:
+    type: "XPATH"
+    value: "//android.widget.NumberPicker[3]"
+  birthday_confirm: { "x": 640,"y": 1093 }
+  birthday_Cancel: { "x": 71,"y": 1091 }
+  mine_Birth_text: {"x":272,"y":523}
+
 
 
 
@@ -238,3 +214,38 @@ mine_page:
   mine_About:
     type: XPATH
     value: '(//android.view.View)[102]'
+
+assert_page:
+  #登录界面断言元素toast
+  login_success_toast: # 登录成功Toast
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  #登录失败toast
+  error_message: # 错误提示
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  # 登录成功后的页面元素，首页title
+  login_success_element:
+    type: XPATH
+    value: '(//android.widget.TextView)[3]'
+  #我的界面断言元素toast
+  #昵称输入成功toast
+  input_Nickname_success_toast:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  input_Nickname_text:
+    type: XPATH
+    value: '(//android.widget.TextView)[29]'
+  #跳过按钮
+  mine_skip:
+    type: XPATH
+    value: '//*[@text="跳过"]'
+  change_gender_text:
+    type: XPATH
+    value: '(//android.widget.TextView)[33]'
+  poc_alert:
+    type: XPATH
+    value: '(//android.widget.TextView)[7]'
+  brith_text:
+    type: XPATH
+    value: '/hierarchy/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.LinearLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.widget.FrameLayout[1]/android.view.ViewGroup[1]/android.widget.FrameLayout[2]/android.widget.LinearLayout[1]/android.webkit.WebView[1]/android.webkit.WebView[1]/android.view.View[1]/android.view.View[1]/android.view.View[4]/android.widget.TextView[2]'

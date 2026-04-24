@@ -1,4 +1,3 @@
-# common/basepage.py
 import time
 from loguru import logger
 from uiautomator2.exceptions import AdbBroadcastError
@@ -43,37 +42,108 @@ class BasePage:
         直接读取 YAML 坐标并点击（纯坐标，不走元素定位）
         你的 YAML 格式：poc_plus: {"x":506,"y":508}
         """
-        # 直接用你框架里已有的 FileLoad 读取坐标（完全兼容你的项目）
         yaml_data = self.file_loader.load_yaml(filename)
         location = yaml_data[page_name][element_key]
 
         x = location["x"]
         y = location["y"]
 
-        # 执行坐标点击
         self.driver.click(x, y)
         logger.debug(f"✅ 坐标点击: {page_name}.{element_key} → ({x}, {y})")
         time.sleep(0.5)
         return self
 
+    # ==========================
+    # 生日滚轮滑动（纯次数滑动，适配 UNIAPP H5 滚轮）
+    # 支持：year / month / day
+    # ==========================
+    def scroll_picker_fixed(self, pick_type, current_value, target_value):
+        """
+        纯次数滑动选择 年/月/日
+        不读取文字、不查找元素、100%稳定
+        pick_type: year / month / day
+        current_value: 当前屏幕显示的值
+        target_value: 要设置的目标值
+        """
+        PICKER_CONFIG = {
+            "year": {"x": 120},
+            "month": {"x": 360},
+            "day": {"x": 600},
+        }
+
+        TOP_Y = 1290
+        BOTTOM_Y = 1410
+
+        cfg = PICKER_CONFIG[pick_type]
+        x = cfg["x"]
+
+        target_num = int(target_value)
+        current_num = int(current_value)
+        diff = abs(target_num - current_num)
+
+        if target_num > current_num:
+            direction = "up"
+            logger.info(f"🧭 方向：向上滑动 | {current_num} → {target_num}")
+        else:
+            direction = "down"
+            logger.info(f"🧭 方向：向下滑动 | {current_num} → {target_num}")
+
+        logger.info(f"🎯 {pick_type}：需要滑动 {diff} 次")
+
+        for i in range(diff):
+            if direction == "up":
+                self.driver.swipe(x, BOTTOM_Y, x, TOP_Y+30, 0.2)
+            else:
+                self.driver.swipe(x, TOP_Y, x, BOTTOM_Y-30, 0.2)
+
+            logger.info(f"▶ 第 {i + 1}/{diff} 次滑动")
+            time.sleep(0.25)
+
+        logger.success(f"✅ {pick_type} 选择完成：{target_num}")
+        time.sleep(0.5)
+
+    def get_text_by_yaml_coordinate(self, page_name, element_key, filename="test_app.yaml") -> str:
+        """
+        🔥 从YAML读取坐标，获取控件文本（核心方法，适配你的项目框架）
+        :param page_name: 页面名（如 mine_page）
+        :param element_key: YAML中的key（如 mine_Birth_text）
+        :return: 控件文本
+        """
+        try:
+            # 1. 读取YAML中的坐标配置
+            yaml_data = self.file_loader.load_yaml(filename)
+            coord = yaml_data[page_name][element_key]
+
+            # 2. 分两种情况：单点坐标 / 完整区域坐标
+            if "left_x" in coord and "top_y" in coord and "right_x" in coord and "bottom_y" in coord:
+                # 完整区域坐标（推荐，更精准）
+                text = self.get_text_by_coordinate_area(
+                    left_x=coord["left_x"],
+                    top_y=coord["top_y"],
+                    right_x=coord["right_x"],
+                    bottom_y=coord["bottom_y"]
+                )
+            else:
+                # 单点坐标（自动扩大小区域）
+                text = self.get_text_by_single_coordinate(x=coord["x"], y=coord["y"])
+
+            return text
+        except Exception as e:
+            logger.error(f"❌ 从YAML读取坐标获取文本失败：{str(e)}")
+            return ""
+
     def set_text(self, page_name, element_key, text, filename="test_app.yaml"):
         """输入文本，并断言输入内容是否正确"""
         element = self.get_element(page_name, element_key, filename)
 
-        # 1. 点击获取焦点
         element.click()
         time.sleep(0.5)
-
-        # 2. 清空
         element.set_text("")
         time.sleep(0.3)
-
-        # 3. 输入新文本
         expect_text = str(text)
         element.set_text(expect_text)
-        time.sleep(0.8)  # 等 UI 更新，尤其 vivo 动画多
+        time.sleep(0.8)
 
-        # 4. 读取实际文本用于断言
         actual = element.text.strip() if element.text else ""
         success = actual == expect_text
         if success:
@@ -81,7 +151,6 @@ class BasePage:
         else:
             logger.warning(f"⚠️ 输入内容可能未生效: 期望『{expect_text}』≠ 实际『{actual}』")
 
-        # 5. 可选：失败时重试一次（很多 vivo 机型需要）
         if not success:
             logger.info("🔄 重试输入一次...")
             element.set_text("")
@@ -94,65 +163,43 @@ class BasePage:
                 logger.debug(f"✅ 重试后输入校验成功: 『{expect_text}』")
             else:
                 logger.error(f"❌ 重试仍不一致: 期望『{expect_text}』≠ 重试后『{actual_retry}』")
-            success = success_retry  # 以最后一次为准
+            success = success_retry
 
-        return self  # 保持链式调用
+        return self
 
     def get_text(self, page_name, element_key, filename="test_app.yaml"):
-        """
-        获取元素的文本内容
-
-        Args:
-            page_name: 页面名称
-            element_key: 元素键名
-            filename: 配置文件名称
-
-        Returns:
-            str: 元素的文本内容
-        """
         try:
-            # 获取元素
             element = self.get_element(page_name, element_key, filename)
-
-            # 获取文本
             text = element.get_text()
             logger.debug(f"✅ 获取文本成功: {page_name}.{element_key} = '{text}'")
-
             return text.strip() if isinstance(text, str) else str(text)
-
         except Exception as e:
             logger.error(f"❌ 获取文本失败: {page_name}.{element_key}, 错误: {str(e)}")
             raise
 
+
     def wait(self, seconds=1):
-        """强制等待"""
         time.sleep(seconds)
         logger.debug(f"等待 {seconds} 秒")
         return self
 
-
     #断言方法
     def assert_exists(self, page_name, element_key, filename="test_app.yaml", timeout=10):
-        """断言元素存在"""
         from common.assert_utils import AssertUtils
         assert_utils = AssertUtils(self.driver)
         return assert_utils.assert_element_exists(page_name, element_key, filename, timeout)
 
     def assert_not_exists(self, page_name, element_key, filename="test_app.yaml", timeout=5):
-        """断言元素不存在"""
         from common.assert_utils import AssertUtils
         assert_utils = AssertUtils(self.driver)
         return assert_utils.assert_element_not_exists(page_name, element_key, filename, timeout)
 
     def assert_text(self, page_name, element_key, expected_text, filename="test_app.yaml", timeout=10):
-        """断言元素文本"""
         from common.assert_utils import AssertUtils
         assert_utils = AssertUtils(self.driver)
         return assert_utils.assert_element_text(page_name, element_key, expected_text, filename, timeout)
 
     def assert_contains_text(self, page_name, element_key, expected_text, filename="test_app.yaml", timeout=10):
-        """断言元素包含文本"""
         from common.assert_utils import AssertUtils
         assert_utils = AssertUtils(self.driver)
         return assert_utils.assert_element_contains_text(page_name, element_key, expected_text, filename, timeout)
-

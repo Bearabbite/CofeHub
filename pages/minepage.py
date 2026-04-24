@@ -19,7 +19,7 @@ class MinePage(BasePage):
 #个人资料界面元素操作
     def click_Profile_button(self):
         """点击个人资料按钮"""
-        return self.click(self.page_name, "mine_Profile")
+        return self.click_by_coordinate(self.page_name, "mine_Profile")
 
     def click_Nickname_button(self):
         """点击个人昵称控件"""
@@ -40,26 +40,75 @@ class MinePage(BasePage):
 
     def click_Gender_button(self):
         """点击性别按钮"""
-        return self.click(self.page_name, "mine_Gender")
+        return self.click_by_coordinate(self.page_name, "mine_Gender")
 
     def click_Gender_man_button(self):
         """点击性别男按钮"""
-        return self.click(self.page_name, "mine_Gender_man")
+        return self.click_by_coordinate(self.page_name, "mine_Gender_man")
     def click_Gender_gril_button(self):
         """点击性别女按钮"""
-        return self.click(self.page_name, "mine_Gender_gilr")
+        return self.click_by_coordinate(self.page_name, "mine_Gender_gilr")
 
     def click_Gender_Confirm_button(self):
         """点击性别确认按钮"""
-        return self.click(self.page_name, "mine_Gender_Confirm")
+        return self.click_by_coordinate(self.page_name, "mine_Gender_Confirm")
     def click_Gender_Cancel_button(self):
         """点击性别取消按钮"""
-        return self.click(self.page_name, "mine_Gender_Cancel")
+        return self.click_by_coordinate(self.page_name, "mine_Gender_Cancel")
 
 
     def click_mine_Birth(self):
         """点击出生日期按钮"""
-        return self.click(self.page_name, "mine_Birth")
+        return self.click_by_coordinate(self.page_name, "mine_Birth")
+
+    # ====================== 出生日期设置（滑动滚轮）======================
+    def set_birthday(self, current_year: int, target_year: int, current_month: int, target_month: int, current_day: int, target_day: int):
+        """
+        设置生日：年-月-日
+        示例：set_birthday(2011, 2025, 4, 12, 5, 25)
+        """
+        logger.info(f"🎂 开始设置生日：{target_year}年{target_month}月{target_day}日")
+
+        # 滑动年、月、日（固定次数滑动，你真机可用）
+        self.scroll_picker_fixed("year", current_year, target_year)
+        self.scroll_picker_fixed("month", current_month, target_month)
+        self.scroll_picker_fixed("day", current_day, target_day)
+
+        logger.success(f"✅ 生日设置完成：{target_year}-{target_month}-{target_day}")
+        return self
+
+    def get_birthday_text(self):
+        """获取出生日期控件的文本（从YAML读取坐标，统一管理）"""
+        # 方式1：用单点坐标（对应YAML中的 mine_Birth_text）
+        text = self.get_text_by_yaml_coordinate(self.page_name, "mine_Birth_text")
+
+        # 方式2：用完整区域坐标（更精准，对应YAML中的 mine_Birth_text_area）
+        # text = self.get_text_by_yaml_coordinate(self.page_name, "mine_Birth_text_area")
+
+        if text:
+            return text
+        # 兜底：用XPath补充（防止坐标失效）
+        try:
+            element = self.driver.xpath("//android.widget.TextView[matches(@text, '\\d{4}-\\d{2}-\\d{2}')]")
+            if element.exists:
+                return element.get_text().strip()
+        except:
+            logger.warning("⚠️ 坐标和XPath都未获取到出生日期文本")
+            return ""
+
+    def click_birth_confirm(self):
+        """点击生日确定按钮"""
+        return self.click_by_coordinate(self.page_name, "birthday_confirm")
+
+    def click_birth_cancel(self):
+        """点击生日取消按钮"""
+        return self.click_by_coordinate(self.page_name, "birthday_Cancel")
+
+
+
+
+
+
 
 
 
@@ -120,12 +169,6 @@ class MinePage(BasePage):
     #修改性别男
     def change_gender_man(self):
         time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
-        time.sleep(1)
         self.click_Gender_button()
         time.sleep(2)
         self.click_Gender_man_button()
@@ -141,7 +184,6 @@ class MinePage(BasePage):
         time.sleep(2)
         self.click_Gender_Confirm_button()
 
-
     # 修改性别男并取消
     def change_gender_Cancel(self):
         time.sleep(1)
@@ -150,3 +192,29 @@ class MinePage(BasePage):
         self.click_Gender_man_button()
         time.sleep(2)
         self.click_Gender_Cancel_button()
+
+    # 完整业务流程：修改生日（成功）
+    def change_birth_success(self, curr_year, target_year, curr_month, target_month, curr_day, target_day):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(1)
+        self.click_mine_Birth()
+        time.sleep(1)
+        self.set_birthday(curr_year, target_year, curr_month, target_month, curr_day, target_day)
+        time.sleep(1)
+        self.click_birth_confirm()
+        return self
+
+    # 完整业务流程：修改生日（取消）
+    def change_birth_cancel(self, curr_year, target_year, curr_month, target_month, curr_day, target_day):
+        time.sleep(1)
+        self.click_mine_Birth()
+        time.sleep(1)
+        self.set_birthday(curr_year, target_year, curr_month, target_month, curr_day, target_day)
+        time.sleep(1)
+        self.click_birth_cancel()
+        return self
