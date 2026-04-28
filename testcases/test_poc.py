@@ -6,8 +6,6 @@ from common.basepage import BasePage
 from loguru import logger
 from pages.poc_page import PocPage
 
-nickname = ["王宝强","黄雨溪"]
-
 @pytest.mark.skip(reason="测试场景")
 def test_nickname_success(logged_in_session):
     """测试连续点击制氧机加减挡位场景"""

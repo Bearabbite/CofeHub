@@ -30,9 +30,9 @@ def test_nickname_success(logged_in_session):
                 time.sleep(2)
                 try:
                     mine_page.assert_text("assert_page", "nickname_text", "王宝强", timeout=5)
-                    raise AssertionError("异常：出现了'黄雨溪' ")
-                except AssertionError:
-                    print_success("✅ 个人资料昵称设置取消测试通过")
+                    print_success("✅ 个人资料昵称设置取消测试失败")
+                except AssertionError as e:
+                    print_error(f"✅ 个人资料昵称设置取消测试失败: {e}")
                     pass
                 time.sleep(2)
     except AssertionError as e:
@@ -162,9 +162,9 @@ def test_height_success(logged_in_session):
                 time.sleep(0.1)
                 try:
                     mine_page.assert_text("assert_page", "height_text", "175 cm", timeout=5)
-                    raise AssertionError("异常：出现了'185 cm' ")
-                except AssertionError:
                     print_success("✅ 个人资料身高设置取消测试通过")
+                except AssertionError as e:
+                    print_error(f"✅ 个人资料身高设置取消测试失败: {e}")
                     pass
                 time.sleep(2)
     except AssertionError as e:
@@ -177,7 +177,7 @@ def test_height_success(logged_in_session):
         raise
 
 weight = ["120","140"]
-@pytest.mark.skip(reason="身高更改确认、取消测试场景")
+@pytest.mark.skip(reason="体重更改确认、取消测试场景")
 def test_height_success(logged_in_session):
     """测试个人资料身高输入成功场景（使用页面对象）"""
     d = logged_in_session
@@ -192,15 +192,15 @@ def test_height_success(logged_in_session):
                 assert mine_page.assert_text("assert_page", "input_Nickname_success_toast", "保存成功", timeout=10), \
                     "toast提示为保存成功"
                 time.sleep(2)
-                print_success("✅ 个人资料身高设置确认测试通过")
+                print_success("✅ 个人资料体重设置确认测试通过")
             else:
                 mine_page.mine_weight_Cancel(str(i))
                 time.sleep(0.1)
                 try:
                     mine_page.assert_text("assert_page", "weight_text", "120 kg", timeout=5)
-                    raise AssertionError("异常：出现了'140 kg' ")
-                except AssertionError:
-                    print_success("✅ 个人资料身高设置取消测试通过")
+                    print_success(f"✅ 个人资料体重设置取消测试通过")
+                except AssertionError as e:
+                    print_error(f"✅ 个人资料体重设置取消测试失败： {e}")
                     pass
                 time.sleep(2)
     except AssertionError as e:
@@ -211,6 +211,8 @@ def test_height_success(logged_in_session):
         import traceback
         traceback.print_exc()
         raise
+
+
 
 
 # ======================================================
@@ -245,7 +247,7 @@ def test_disease_change(logged_in_session,
                     mine_page.assert_text("assert_page", "disease_text", target_disease, timeout=5)
                     raise AssertionError(f"异常：没有准确保存'{target_disease}' ")
                 except AssertionError:
-                    print_success(f"✅ 个人疾病资料设置取消测试通过 | 保留{target_disease}，未修改为{cancel_disease}")
+                    print_error(f"❌ 个人资料地址设置取消测试失败")(f"✅ 个人疾病资料设置取消测试失败 | 保留{target_disease}，未修改为{cancel_disease}")
                     pass
                 time.sleep(2)
                 print_success(f"✅ 个人疾病资料设置确认测试通过 | {curr_disease} → {target_disease}")
@@ -255,9 +257,46 @@ def test_disease_change(logged_in_session,
                 time.sleep(0.1)
                 try:
                     mine_page.assert_text("assert_page", "disease_text", target_disease, timeout=5)
-                    raise AssertionError(f"异常：疾病类型变成了'{cancel_disease}' ")
-                except AssertionError:
-                    print_success(f"✅ 个人疾病资料设置取消测试通过 | 保留{target_disease}，未修改为{cancel_disease}")
+                    print_success("✅ 个人资料地址设置取消测试通过")(f"异常：疾病类型变成了'{cancel_disease}' ")
+                except AssertionError as e:
+                    print_error(f"✅ 个人疾病资料设置取消测试失败 | 保留{target_disease}，未修改为{cancel_disease}：{e}")
+                    pass
+                time.sleep(2)
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+
+address = ["友兴家园","恒大国际"]
+# @pytest.mark.skip(reason="地址更改确认、取消测试场景")
+def test_address_success(logged_in_session):
+    """测试个人资料昵称输入成功场景（使用页面对象）"""
+    d = logged_in_session
+    print_info("🧪 开始执行个人资料界面测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in address:
+            if i == "友兴家园":
+                mine_page.mine_Address_Confirm(str(i))
+                time.sleep(0.2)
+                assert mine_page.assert_text("assert_page", "address_text_toast", "保存成功", timeout=10), \
+                    "toast提示为保存成功"
+                time.sleep(2)
+                print_success("✅ 个人资料地址设置确认测试通过")
+            else:
+                mine_page.mine_Address_Cancel(str(i))
+                time.sleep(2)
+                try:
+                    mine_page.assert_text("assert_page", "address_text", "友兴家园", timeout=5)
+                    print_success("✅ 个人资料地址设置取消测试通过")
+                except AssertionError as e:
+                    print_error(f"❌ 个人资料地址设置取消测试失败: {e}")
                     pass
                 time.sleep(2)
     except AssertionError as e:

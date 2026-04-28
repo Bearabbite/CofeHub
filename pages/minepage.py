@@ -199,6 +199,21 @@ class MinePage(BasePage):
         return self.click_by_coordinate(self.page_name, "disease_cancel")
 
 
+    def click_mine_address(self):
+        """点击个人资料地址控件按钮"""
+        return self.click_by_coordinate(self.page_name, "mine_Address")
+
+    def input_address(self,address):
+        self.set_text(self.page_name, "mine_Address_input", address)
+        print_info(f"输入地址: {address}")
+        return self
+
+    def click_mine_address_confirm(self):
+        return self.click(self.page_name, "mine_Address_input_Confirm")
+
+    def click_mine_address_Cancel(self):
+        return self.click(self.page_name, "mine_Address_input_Cancel")
+
 
     #系统消息界面元素操作
     def click_Notifications_button(self):
@@ -384,13 +399,13 @@ class MinePage(BasePage):
     # ======================================================
     def change_disease_success(self, current_disease, target_disease):
         """完整流程：修改疾病类型（成功）"""
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
-        time.sleep(2)
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(2)
         time.sleep(1)
         self.click_mine_disease()
         time.sleep(1)
@@ -409,4 +424,34 @@ class MinePage(BasePage):
         time.sleep(1)
         self.click_disease_cancel()
         print_success(f"✅ 取消修改疾病类型：{current_disease}")
+        return self
+
+    # 修改地址成功
+    def mine_Address_Confirm(self, address):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
+        self.click_mine_address()
+        time.sleep(1)
+        print_info(f"执行输入地址操作: username={address}")
+        self.input_address(address)
+        time.sleep(1)
+        print_info(f"执行确认输入地址操作: username={address}")
+        self.click_mine_address_confirm()
+        return self
+
+    # 修改地址取消
+    def mine_Address_Cancel(self, address):
+        time.sleep(1)
+        self.click_mine_address()
+        time.sleep(1)
+        print_info(f"执行输入地址操作: username={address}")
+        self.input_address(address)
+        time.sleep(1)
+        print_info(f"执行确认输入地址操作: username={address}")
+        self.click_mine_address_Cancel()
         return self

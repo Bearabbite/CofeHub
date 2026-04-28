@@ -1,0 +1,530 @@
+2026-04-28 11:45:26 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_114525
+2026-04-28 11:45:26 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_114525
+2026-04-28 11:45:26 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_114525
+2026-04-28 11:45:26 | INFO     | 开始执行测试...
+2026-04-28 11:45:28 | SUCCESS  | ✅ 所有测试通过！
+2026-04-28 11:45:28 | INFO     | 📁 生成的 JSON 文件数: 19
+2026-04-28 11:45:28 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 11:45:31 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 11:45:31 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 11:45:31 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_114525\测试报告_20260428_114525.html
+2026-04-28 11:45:31 | INFO     | 📁 文件大小: 28.9 KB
+2026-04-28 11:45:31 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114525\测试报告_20260428_114525.html
+2026-04-28 11:45:31 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-28 11:45:31 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114525\测试报告_20260428_114525.html
+2026-04-28 11:45:31 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 11:45:31 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_114525
+2026-04-28 11:45:54 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_114554
+2026-04-28 11:45:54 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_114554
+2026-04-28 11:45:54 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_114554
+2026-04-28 11:45:54 | INFO     | 开始执行测试...
+2026-04-28 11:45:54 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 11:45:55 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 11:45:57 | INFO     | ✅ 设备已就绪
+2026-04-28 11:45:57 | INFO     | 🔐 执行会话级登录...
+2026-04-28 11:46:03 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:46:03 | DEBUG    | BasePage初始化完成
+2026-04-28 11:46:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:04 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 11:46:04 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 11:46:07 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 11:46:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:07 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 11:46:12 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 11:46:12 | INFO     | 输入用户名: 15675196053
+2026-04-28 11:46:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:14 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 11:46:19 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 11:46:19 | INFO     | 🔄 重试输入一次...
+2026-04-28 11:46:22 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 11:46:22 | INFO     | 输入密码: **********
+2026-04-28 11:46:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:25 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 11:46:25 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 11:46:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:27 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 11:46:27 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 11:46:30 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 11:46:30 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 11:46:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:46:30 | DEBUG    | BasePage初始化完成
+2026-04-28 11:46:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:36 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 11:46:37 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 11:46:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:40 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 11:46:40 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 11:46:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:42 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 11:46:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:44 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 11:46:45 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 11:46:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:45 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 11:46:51 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 11:46:51 | INFO     | 输入地址: 友兴家园
+2026-04-28 11:46:52 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 11:46:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:46:52 | ERROR    | ❌ 未找到元素: mine_page.mine_address_confirm
+2026-04-28 11:46:52 | ERROR    | ❌ 定位元素失败: mine_page.mine_address_confirm, 错误: 'mine_address_confirm'
+2026-04-28 11:46:52 | ERROR    | ❌ 测试执行失败: 'mine_address_confirm'
+2026-04-28 11:46:52 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 11:46:54 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 11:46:54 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-04-28 11:46:54 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 11:46:54 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 11:46:56 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 11:46:56 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 11:46:56 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_114554\测试报告_20260428_114554.html
+2026-04-28 11:46:56 | INFO     | 📁 文件大小: 29.2 KB
+2026-04-28 11:46:56 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114554\测试报告_20260428_114554.html
+2026-04-28 11:46:56 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-04-28 11:46:56 | INFO     | 💡 请查看报告中的失败详情
+2026-04-28 11:46:56 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114554\测试报告_20260428_114554.html
+2026-04-28 11:46:56 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 11:46:56 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_114554
+2026-04-28 11:48:51 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_114851
+2026-04-28 11:48:51 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_114851
+2026-04-28 11:48:51 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_114851
+2026-04-28 11:48:51 | INFO     | 开始执行测试...
+2026-04-28 11:48:51 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 11:48:52 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 11:48:54 | INFO     | ✅ 设备已就绪
+2026-04-28 11:48:54 | INFO     | 🔐 执行会话级登录...
+2026-04-28 11:48:59 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:48:59 | DEBUG    | BasePage初始化完成
+2026-04-28 11:49:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:00 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 11:49:00 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 11:49:03 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 11:49:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:03 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 11:49:08 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 11:49:08 | INFO     | 输入用户名: 15675196053
+2026-04-28 11:49:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:10 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 11:49:14 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 11:49:14 | INFO     | 🔄 重试输入一次...
+2026-04-28 11:49:18 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 11:49:18 | INFO     | 输入密码: **********
+2026-04-28 11:49:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:20 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 11:49:21 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 11:49:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:23 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 11:49:23 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 11:49:26 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 11:49:26 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 11:49:26 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:49:26 | DEBUG    | BasePage初始化完成
+2026-04-28 11:49:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:32 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 11:49:32 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 11:49:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:35 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 11:49:36 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 11:49:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:38 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 11:49:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:40 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 11:49:41 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 11:49:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:41 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 11:49:47 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 11:49:47 | INFO     | 输入地址: 友兴家园
+2026-04-28 11:49:48 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 11:49:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:48 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Confirm
+2026-04-28 11:49:48 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Confirm
+2026-04-28 11:49:49 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:49:49 | DEBUG    | BasePage初始化完成
+2026-04-28 11:49:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:49 | DEBUG    | ✅ 定位元素: assert_page.input_Nickname_success_toast
+2026-04-28 11:49:50 | DEBUG    | ✅ 文本断言成功: '保存成功' == '保存成功'
+2026-04-28 11:49:52 | SUCCESS  | ✅ 个人资料地址设置确认测试通过
+2026-04-28 11:49:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:53 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 11:49:55 | INFO     | 执行输入地址操作: username=恒大国际
+2026-04-28 11:49:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:49:55 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 11:50:00 | DEBUG    | ✅ 输入并校验成功: 期望『恒大国际』= 实际『恒大国际』
+2026-04-28 11:50:00 | INFO     | 输入地址: 恒大国际
+2026-04-28 11:50:01 | INFO     | 执行确认输入地址操作: username=恒大国际
+2026-04-28 11:50:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:50:01 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Cancel
+2026-04-28 11:50:01 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Cancel
+2026-04-28 11:50:04 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 11:50:04 | DEBUG    | BasePage初始化完成
+2026-04-28 11:50:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 11:50:04 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 11:50:05 | DEBUG    | ✅ 文本断言成功: '友兴家园' == '友兴家园'
+2026-04-28 11:50:05 | ERROR    | ❌ 个人资料地址设置取消测试失败
+2026-04-28 11:50:07 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 11:50:09 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 11:50:09 | SUCCESS  | ✅ 所有测试通过！
+2026-04-28 11:50:09 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 11:50:09 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 11:50:11 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 11:50:11 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 11:50:11 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_114851\测试报告_20260428_114851.html
+2026-04-28 11:50:11 | INFO     | 📁 文件大小: 28.5 KB
+2026-04-28 11:50:11 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114851\测试报告_20260428_114851.html
+2026-04-28 11:50:11 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-28 11:50:11 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_114851\测试报告_20260428_114851.html
+2026-04-28 11:50:11 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 11:50:11 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_114851
+2026-04-28 15:57:37 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_155737
+2026-04-28 15:57:37 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_155737
+2026-04-28 15:57:37 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_155737
+2026-04-28 15:57:37 | INFO     | 开始执行测试...
+2026-04-28 15:57:38 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 15:57:41 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 15:57:43 | INFO     | ✅ 设备已就绪
+2026-04-28 15:57:43 | INFO     | 🔐 执行会话级登录...
+2026-04-28 15:57:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 15:57:48 | DEBUG    | BasePage初始化完成
+2026-04-28 15:57:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:57:49 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 15:57:50 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 15:57:53 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 15:57:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:57:53 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 15:57:57 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 15:57:57 | INFO     | 输入用户名: 15675196053
+2026-04-28 15:57:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:57:59 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 15:58:04 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 15:58:04 | INFO     | 🔄 重试输入一次...
+2026-04-28 15:58:07 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 15:58:07 | INFO     | 输入密码: **********
+2026-04-28 15:58:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:09 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 15:58:10 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 15:58:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:12 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 15:58:12 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 15:58:15 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 15:58:15 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 15:58:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 15:58:15 | DEBUG    | BasePage初始化完成
+2026-04-28 15:58:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:21 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 15:58:21 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 15:58:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:24 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 15:58:25 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 15:58:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:27 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 15:58:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:29 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 15:58:30 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 15:58:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:30 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 15:58:36 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 15:58:36 | INFO     | 输入地址: 友兴家园
+2026-04-28 15:58:37 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 15:58:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:37 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Confirm
+2026-04-28 15:58:38 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Confirm
+2026-04-28 15:58:39 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 15:58:39 | DEBUG    | BasePage初始化完成
+2026-04-28 15:58:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 15:58:39 | DEBUG    | ✅ 定位元素: assert_page.input_Nickname_success_toast
+2026-04-28 15:58:59 | DEBUG    | 获取文本异常: #(XPath('//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'))
+2026-04-28 15:59:00 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-04-28 15:59:00 | ERROR    | ❌ 断言失败: toast提示为保存成功
+assert False
+ +  where False = <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x00000261800F3E00>>('assert_page', 'input_Nickname_success_toast', '保存成功', timeout=10)
+ +    where <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x00000261800F3E00>> = <pages.minepage.MinePage object at 0x00000261800F3E00>.assert_text
+2026-04-28 15:59:00 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 15:59:02 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 15:59:02 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-04-28 15:59:02 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 15:59:02 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 15:59:15 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 15:59:15 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 15:59:15 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_155737\测试报告_20260428_155737.html
+2026-04-28 15:59:15 | INFO     | 📁 文件大小: 29.4 KB
+2026-04-28 15:59:16 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_155737\测试报告_20260428_155737.html
+2026-04-28 15:59:16 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-04-28 15:59:16 | INFO     | 💡 请查看报告中的失败详情
+2026-04-28 15:59:16 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_155737\测试报告_20260428_155737.html
+2026-04-28 15:59:16 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 15:59:16 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_155737
+2026-04-28 16:01:19 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_160119
+2026-04-28 16:01:19 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_160119
+2026-04-28 16:01:19 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_160119
+2026-04-28 16:01:19 | INFO     | 开始执行测试...
+2026-04-28 16:01:19 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 16:01:20 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 16:01:22 | INFO     | ✅ 设备已就绪
+2026-04-28 16:01:22 | INFO     | 🔐 执行会话级登录...
+2026-04-28 16:01:27 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:01:27 | DEBUG    | BasePage初始化完成
+2026-04-28 16:01:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:01:28 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 16:01:28 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 16:01:31 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 16:01:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:01:31 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 16:01:36 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 16:01:36 | INFO     | 输入用户名: 15675196053
+2026-04-28 16:01:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:01:38 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 16:01:42 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 16:01:42 | INFO     | 🔄 重试输入一次...
+2026-04-28 16:01:46 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 16:01:46 | INFO     | 输入密码: **********
+2026-04-28 16:01:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:01:48 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 16:01:49 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 16:01:51 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:01:51 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 16:01:51 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 16:01:54 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 16:01:54 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 16:01:54 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:01:54 | DEBUG    | BasePage初始化完成
+2026-04-28 16:02:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:00 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 16:02:00 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 16:02:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:03 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 16:02:04 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 16:02:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:06 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 16:02:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:08 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:02:09 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 16:02:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:09 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:02:15 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 16:02:15 | INFO     | 输入地址: 友兴家园
+2026-04-28 16:02:16 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 16:02:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:16 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:02:16 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:02:17 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:02:17 | DEBUG    | BasePage初始化完成
+2026-04-28 16:02:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:17 | DEBUG    | ✅ 定位元素: assert_page.address_text_toast
+2026-04-28 16:02:18 | DEBUG    | ✅ 文本断言成功: '保存成功' == '保存成功'
+2026-04-28 16:02:20 | SUCCESS  | ✅ 个人资料地址设置确认测试通过
+2026-04-28 16:02:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:21 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:02:23 | INFO     | 执行输入地址操作: username=恒大国际
+2026-04-28 16:02:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:23 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:02:28 | DEBUG    | ✅ 输入并校验成功: 期望『恒大国际』= 实际『恒大国际』
+2026-04-28 16:02:28 | INFO     | 输入地址: 恒大国际
+2026-04-28 16:02:29 | INFO     | 执行确认输入地址操作: username=恒大国际
+2026-04-28 16:02:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:29 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:02:30 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:02:33 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:02:33 | DEBUG    | BasePage初始化完成
+2026-04-28 16:02:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:02:33 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 16:02:33 | DEBUG    | ✅ 文本断言成功: '友兴家园' == '友兴家园'
+2026-04-28 16:02:33 | ERROR    | ❌ 个人资料地址设置取消测试失败
+2026-04-28 16:02:35 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 16:02:37 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 16:02:37 | SUCCESS  | ✅ 所有测试通过！
+2026-04-28 16:02:37 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 16:02:37 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 16:02:49 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 16:02:49 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 16:02:49 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_160119\测试报告_20260428_160119.html
+2026-04-28 16:02:49 | INFO     | 📁 文件大小: 28.5 KB
+2026-04-28 16:02:49 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_160119\测试报告_20260428_160119.html
+2026-04-28 16:02:49 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-28 16:02:49 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_160119\测试报告_20260428_160119.html
+2026-04-28 16:02:49 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 16:02:49 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_160119
+2026-04-28 16:08:00 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_160800
+2026-04-28 16:08:00 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_160800
+2026-04-28 16:08:00 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_160800
+2026-04-28 16:08:00 | INFO     | 开始执行测试...
+2026-04-28 16:08:01 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 16:08:01 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 16:08:03 | INFO     | ✅ 设备已就绪
+2026-04-28 16:08:03 | INFO     | 🔐 执行会话级登录...
+2026-04-28 16:08:08 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:08:08 | DEBUG    | BasePage初始化完成
+2026-04-28 16:08:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:09 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 16:08:09 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 16:08:12 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 16:08:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:12 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 16:08:17 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 16:08:17 | INFO     | 输入用户名: 15675196053
+2026-04-28 16:08:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:19 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 16:08:24 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 16:08:24 | INFO     | 🔄 重试输入一次...
+2026-04-28 16:08:27 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 16:08:27 | INFO     | 输入密码: **********
+2026-04-28 16:08:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:29 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 16:08:30 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 16:08:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:32 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 16:08:32 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 16:08:35 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 16:08:35 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 16:08:35 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:08:35 | DEBUG    | BasePage初始化完成
+2026-04-28 16:08:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:41 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 16:08:42 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 16:08:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:45 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 16:08:45 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 16:08:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:47 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 16:08:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:49 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:08:50 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 16:08:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:50 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:08:56 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 16:08:56 | INFO     | 输入地址: 友兴家园
+2026-04-28 16:08:57 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 16:08:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:57 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:08:58 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:08:59 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:08:59 | DEBUG    | BasePage初始化完成
+2026-04-28 16:08:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:08:59 | DEBUG    | ✅ 定位元素: assert_page.address_text_toast
+2026-04-28 16:09:00 | DEBUG    | ✅ 文本断言成功: '保存成功' == '保存成功'
+2026-04-28 16:09:02 | SUCCESS  | ✅ 个人资料地址设置确认测试通过
+2026-04-28 16:09:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:03 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:09:04 | INFO     | 执行输入地址操作: username=恒大国际
+2026-04-28 16:09:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:04 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:09:10 | DEBUG    | ✅ 输入并校验成功: 期望『恒大国际』= 实际『恒大国际』
+2026-04-28 16:09:10 | INFO     | 输入地址: 恒大国际
+2026-04-28 16:09:11 | INFO     | 执行确认输入地址操作: username=恒大国际
+2026-04-28 16:09:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:11 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:09:11 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:09:14 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:09:14 | DEBUG    | BasePage初始化完成
+2026-04-28 16:09:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:14 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 16:09:15 | DEBUG    | 文本不匹配: '友兴家园' != '恒大国际'，继续等待...
+2026-04-28 16:09:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:16 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 16:09:17 | DEBUG    | 文本不匹配: '友兴家园' != '恒大国际'，继续等待...
+2026-04-28 16:09:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:09:18 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 16:09:18 | DEBUG    | 文本不匹配: '友兴家园' != '恒大国际'，继续等待...
+2026-04-28 16:09:19 | ERROR    | ❌ 文本断言失败: 期望 '恒大国际'，实际 '友兴家园'
+2026-04-28 16:09:19 | SUCCESS  | ❌ 个人资料地址设置取消测试通过
+2026-04-28 16:09:21 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 16:09:23 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 16:09:23 | SUCCESS  | ✅ 所有测试通过！
+2026-04-28 16:09:23 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 16:09:23 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 16:09:35 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 16:09:35 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 16:09:35 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_160800\测试报告_20260428_160800.html
+2026-04-28 16:09:35 | INFO     | 📁 文件大小: 28.5 KB
+2026-04-28 16:09:35 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_160800\测试报告_20260428_160800.html
+2026-04-28 16:09:35 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-28 16:09:35 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_160800\测试报告_20260428_160800.html
+2026-04-28 16:09:35 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 16:09:35 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_160800
+2026-04-28 16:16:31 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260428_161631
+2026-04-28 16:16:31 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260428_161631
+2026-04-28 16:16:31 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260428_161631
+2026-04-28 16:16:31 | INFO     | 开始执行测试...
+2026-04-28 16:16:32 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-28 16:16:32 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-28 16:16:34 | INFO     | ✅ 设备已就绪
+2026-04-28 16:16:34 | INFO     | 🔐 执行会话级登录...
+2026-04-28 16:16:39 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:16:39 | DEBUG    | BasePage初始化完成
+2026-04-28 16:16:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:16:40 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-28 16:16:41 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-28 16:16:44 | INFO     | 执行登录操作: username=15675196053
+2026-04-28 16:16:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:16:44 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-28 16:16:48 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-28 16:16:48 | INFO     | 输入用户名: 15675196053
+2026-04-28 16:16:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:16:50 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-28 16:16:55 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-28 16:16:55 | INFO     | 🔄 重试输入一次...
+2026-04-28 16:16:59 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-28 16:16:59 | INFO     | 输入密码: **********
+2026-04-28 16:17:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:01 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-28 16:17:01 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-28 16:17:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:03 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-28 16:17:03 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-28 16:17:06 | SUCCESS  | ✅ 会话登录完成
+2026-04-28 16:17:06 | INFO     | 🧪 开始执行个人资料界面测试
+2026-04-28 16:17:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:17:06 | DEBUG    | BasePage初始化完成
+2026-04-28 16:17:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:12 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-28 16:17:13 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-28 16:17:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:16 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-28 16:17:16 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-28 16:17:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:18 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-28 16:17:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:20 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:17:22 | INFO     | 执行输入地址操作: username=友兴家园
+2026-04-28 16:17:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:22 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:17:27 | DEBUG    | ✅ 输入并校验成功: 期望『友兴家园』= 实际『友兴家园』
+2026-04-28 16:17:27 | INFO     | 输入地址: 友兴家园
+2026-04-28 16:17:28 | INFO     | 执行确认输入地址操作: username=友兴家园
+2026-04-28 16:17:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:28 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:17:29 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Confirm
+2026-04-28 16:17:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:17:30 | DEBUG    | BasePage初始化完成
+2026-04-28 16:17:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:30 | DEBUG    | ✅ 定位元素: assert_page.address_text_toast
+2026-04-28 16:17:31 | DEBUG    | ✅ 文本断言成功: '保存成功' == '保存成功'
+2026-04-28 16:17:33 | SUCCESS  | ✅ 个人资料地址设置确认测试通过
+2026-04-28 16:17:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:34 | DEBUG    | ✅ 坐标点击: mine_page.mine_Address → (264, 918)
+2026-04-28 16:17:35 | INFO     | 执行输入地址操作: username=恒大国际
+2026-04-28 16:17:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:35 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input
+2026-04-28 16:17:41 | DEBUG    | ✅ 输入并校验成功: 期望『恒大国际』= 实际『恒大国际』
+2026-04-28 16:17:41 | INFO     | 输入地址: 恒大国际
+2026-04-28 16:17:42 | INFO     | 执行确认输入地址操作: username=恒大国际
+2026-04-28 16:17:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:42 | DEBUG    | ✅ 定位元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:17:42 | DEBUG    | ✅ 点击元素: mine_page.mine_Address_input_Cancel
+2026-04-28 16:17:45 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-28 16:17:45 | DEBUG    | BasePage初始化完成
+2026-04-28 16:17:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-28 16:17:45 | DEBUG    | ✅ 定位元素: assert_page.address_text
+2026-04-28 16:17:46 | DEBUG    | ✅ 文本断言成功: '友兴家园' == '友兴家园'
+2026-04-28 16:17:46 | SUCCESS  | ✅ 个人资料地址设置取消测试通过
+2026-04-28 16:17:48 | INFO     | 🧹 正在清理设备连接...
+2026-04-28 16:17:50 | SUCCESS  | ✅ 设备清理完成
+2026-04-28 16:17:50 | SUCCESS  | ✅ 所有测试通过！
+2026-04-28 16:17:50 | INFO     | 📁 生成的 JSON 文件数: 22
+2026-04-28 16:17:50 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-28 16:18:02 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-28 16:18:02 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-28 16:18:02 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260428_161631\测试报告_20260428_161631.html
+2026-04-28 16:18:02 | INFO     | 📁 文件大小: 28.5 KB
+2026-04-28 16:18:02 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_161631\测试报告_20260428_161631.html
+2026-04-28 16:18:02 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-28 16:18:02 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260428_161631\测试报告_20260428_161631.html
+2026-04-28 16:18:02 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-28 16:18:02 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260428_161631

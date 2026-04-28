@@ -193,15 +193,31 @@ mine_page:
   disease_confirm: {"x":640,"y":1091}  # 疾病确认按钮坐标
   disease_cancel: {"x":93,"y":1099}  # 疾病取消按钮坐标
 
+  #个人地址类控件
+  #个人地址控件
+  mine_Address: {"x":264,"y":918}
+
+  #个人地址输入框
+  mine_Address_input:
+    type: XPATH
+    value: "//android.widget.EditText[@bounds='[132,736][590,834]']"
+
+  #个人地址输入框确认按钮
+  mine_Address_input_Confirm:
+    type: XPATH
+    value: '//*[@text="确定"]'
+  #个人地址输入框取消按钮
+  mine_Address_input_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
+
 
   #个人手机号控件
   mine_Mobile_phone:
     type: XPATH
     value: '//*[@text="手机号"]'
-  #个人地址控件
-  mine_Address:
-    type: XPATH
-    value: '(//android.view.View)[61]'
+
   #修改密码控件
   mine_Change_Password:
     type: XPATH
@@ -292,6 +308,12 @@ assert_page:
   disease_text:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[198,742][646,776]']"
+  address_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[198,900][308,934]']"
+  address_text_toast:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
 
   #制氧机断言
   poc_alert:
