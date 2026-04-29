@@ -95,3 +95,25 @@ def logged_in_session(device, device_config):
     print_success("✅ 会话登录完成")
 
     yield device
+
+@pytest.fixture(scope="session")
+def logged_in_session_password(device, device_config):
+    """
+    会话级已登录设备
+    整个测试会话共享同一个登录状态
+    """
+    print_info("🔐 执行会话级登录...")
+
+    # 清空并启动
+    device.app_clear(device_config['app_package'])
+    device.app_start(device_config['app_package'], wait=True)
+    time.sleep(3)
+
+    # 登录
+    login_page = LoginPage(device)
+    login_page.login("15675196053", "m7777mmmm")
+
+    time.sleep(2)
+    print_success("✅ 会话登录完成")
+
+    yield device

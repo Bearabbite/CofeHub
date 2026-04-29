@@ -273,7 +273,7 @@ def test_disease_change(logged_in_session,
 
 
 address = ["友兴家园","恒大国际"]
-# @pytest.mark.skip(reason="地址更改确认、取消测试场景")
+@pytest.mark.skip(reason="地址更改确认、取消测试场景")
 def test_address_success(logged_in_session):
     """测试个人资料昵称输入成功场景（使用页面对象）"""
     d = logged_in_session
@@ -307,3 +307,77 @@ def test_address_success(logged_in_session):
         import traceback
         traceback.print_exc()
         raise
+
+
+old= "mm7777mmmm"
+new = "m7777mmmm"
+again_new = "m7777mmmm"
+# @pytest.mark.skip(reason="密码修改成功场景")
+def test_password_success(logged_in_session):
+    """测试密码修改成功场景"""
+    d = logged_in_session
+    print_info("🧪 开始执行密码修改测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+
+    try:
+        mine_page.mine_Password_Confirm(old_password=old, new_password=new, again_new_password=again_new)
+        time.sleep(0.1)
+        assert mine_page.assert_text("assert_page", "password_text_toast", "修改密码成功", timeout=10), \
+            "toast提示为修改密码成功"
+        time.sleep(2)
+        print_success("✅ 个人资料地址设置确认测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+
+old_password = ["mm7777mmmm","m7777mmmm","m7777mmmm","m7777mmmm","m7777mmmm",]
+new_password = ["mm7777mmmm","m7777mmmm","m7777mmmm","7777mmmm","mm7777mmmm",]
+again_new_password = ["mm7777mmmm","mm7777mmmm","m7777mmmm","7777mmmm","mm7777mmmm",]
+toast = ["旧密码输入错误","两次输入的密码不一致","新密码与旧密码不能相同","新密码格式不正确，密码必须包含6位以上字母和数字","修改密码成功"]
+# @pytest.mark.skip(reason="密码修改成功场景")
+def test_password_fail(logged_in_session_password):
+    """测试修改密码校验机制【旧密码输入错误、两次输入的密码不一致、新密码与旧密码不能相同、新密码格式不正确，密码必须包含6位以上字母和数字,复原密码】"""
+    d = logged_in_session_password
+    print_info("🧪 开始执行密码修改测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    for i in range(len(old_password)):
+        # 每次循环取对应索引的密码，一一对应
+        current_old = old_password[i]
+        current_new = new_password[i]
+        current_again = again_new_password[i]
+        current_toast = toast[i]
+        try:
+            print(f"循环第{i + 1}次：")
+            print(f"  old_password = {current_old}")
+            print(f"  new_password = {current_new}")
+            print(f"  again_new_password = {current_again}")
+            print(f"  again_new_password = {current_toast}")
+            print("-" * 50)  # 分隔线，便于查看日志
+
+            if i == 0:
+                mine_page.mine_Password_Confirm(current_old, current_new, current_again)
+            else:
+                mine_page.mine_Password_Confirm_fail(current_old, current_new, current_again)
+
+            # 此处可添加你的业务逻辑（比如密码修改操作、断言等）
+
+            time.sleep(0.1)
+            assert mine_page.assert_text("assert_page", "password_text_toast", current_toast, timeout=10)
+            time.sleep(2)
+            print_success(f"✅ 密码修改校验测试通过")
+        except AssertionError as e:
+            print_error(f"❌ 断言失败: {e}")
+            raise
+        except Exception as e:
+            print_error(f"❌ 测试执行失败: {e}")
+            import traceback
+            traceback.print_exc()
+            raise

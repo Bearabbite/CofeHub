@@ -219,9 +219,29 @@ mine_page:
     value: '//*[@text="手机号"]'
 
   #修改密码控件
-  mine_Change_Password:
+  mine_Change_Password: {"x":266,"y":1074}
+
+  #输入原密码
+  mine_old_Password_input:
     type: XPATH
-    value: '(//android.view.View)[65]'
+    value: "//android.widget.EditText[@bounds='[94,326][586,412]']"
+  #输入新密码
+  mine_new_Password_input:
+    type: XPATH
+    value: "//android.widget.EditText[@bounds='[94,440][586,526]']"
+  #再次输入新密码
+  mine_again_new_Password_input:
+    type: XPATH
+    value: "//android.widget.EditText[@bounds='[94,552][586,640]']"
+  #确认按钮
+  mine_Password_Confirm:
+    type: XPATH
+    value: '//*[@text="确认"]'
+
+
+
+
+
   #注销账号控件
   mine_Deactivate_Account:
     type: XPATH
@@ -312,6 +332,9 @@ assert_page:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[198,900][308,934]']"
   address_text_toast:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  password_text_toast:
     type: XPATH
     value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
 

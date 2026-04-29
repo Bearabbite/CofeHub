@@ -1,0 +1,644 @@
+2026-04-29 15:14:44 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260429_151444
+2026-04-29 15:14:44 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260429_151444
+2026-04-29 15:14:44 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260429_151444
+2026-04-29 15:14:44 | INFO     | 开始执行测试...
+2026-04-29 15:14:45 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-29 15:14:48 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-29 15:14:50 | INFO     | ✅ 设备已就绪
+2026-04-29 15:14:50 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:14:55 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:14:55 | DEBUG    | BasePage初始化完成
+2026-04-29 15:14:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:14:56 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:14:57 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:15:00 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:15:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:00 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:15:05 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:15:05 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:15:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:07 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:15:12 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:15:12 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:15:15 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:15:15 | INFO     | 输入密码: **********
+2026-04-29 15:15:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:17 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:15:18 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:15:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:20 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:15:20 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:15:23 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:15:23 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:15:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:15:23 | DEBUG    | BasePage初始化完成
+2026-04-29 15:15:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:29 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:15:30 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:15:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:33 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:15:33 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:15:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:35 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:15:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:37 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:15:38 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:15:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:38 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:15:44 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:15:44 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:15:48 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:15:48 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:15:49 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:15:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:49 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:15:53 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:15:53 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:15:57 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:15:57 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:15:58 | INFO     | 执行二次输入新密码操作: twicepassword=m7777mmmm
+2026-04-29 15:15:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:15:58 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:16:03 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:16:03 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:16:07 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:16:07 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:16:08 | INFO     | 执行确认操作
+2026-04-29 15:16:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:08 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:16:09 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:16:10 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:16:10 | DEBUG    | BasePage初始化完成
+2026-04-29 15:16:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:10 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:16:30 | DEBUG    | 获取文本异常: #(XPath('//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'))
+2026-04-29 15:16:31 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-04-29 15:16:31 | ERROR    | ❌ 断言失败: toast提示为修改密码成功
+assert False
+ +  where False = <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x000001F878633770>>('assert_page', 'password_text_toast', '修改密码成功', timeout=10)
+ +    where <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x000001F878633770>> = <pages.minepage.MinePage object at 0x000001F878633770>.assert_text
+2026-04-29 15:16:31 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:16:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:16:36 | DEBUG    | BasePage初始化完成
+2026-04-29 15:16:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:37 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:16:38 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:16:41 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:16:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:41 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:16:45 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:16:45 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:16:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:47 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:16:52 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:16:52 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:16:56 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:16:56 | INFO     | 输入密码: *********
+2026-04-29 15:16:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:16:58 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:16:58 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:17:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:00 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:17:00 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:17:03 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:17:03 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:17:03 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:17:03 | DEBUG    | BasePage初始化完成
+2026-04-29 15:17:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:09 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:17:10 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:17:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:13 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:17:13 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:17:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:15 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:17:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:17 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:17:18 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:17:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:18 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:17:23 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:17:23 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:17:27 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:17:27 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:17:28 | INFO     | 执行输入新密码操作: newpassword=mm7777mmmm
+2026-04-29 15:17:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:28 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:17:33 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:17:33 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:17:37 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:17:37 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:17:38 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:17:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:38 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:17:43 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:17:43 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:17:46 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:17:46 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:17:47 | INFO     | 执行确认操作
+2026-04-29 15:17:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:47 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:17:48 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:17:49 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:17:49 | DEBUG    | BasePage初始化完成
+2026-04-29 15:17:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:49 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:17:50 | DEBUG    | ✅ 文本断言成功: '旧密码输入错误' == '旧密码输入错误'
+2026-04-29 15:17:52 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:17:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:17:53 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:18:13 | ERROR    | ❌ 测试执行失败: #(XPath('//*[@text="跳过"]'))
+2026-04-29 15:18:13 | INFO     | 🧹 正在清理设备连接...
+2026-04-29 15:18:15 | SUCCESS  | ✅ 设备清理完成
+2026-04-29 15:18:15 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-04-29 15:18:15 | INFO     | 📁 生成的 JSON 文件数: 25
+2026-04-29 15:18:15 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-29 15:18:19 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-29 15:18:19 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-29 15:18:19 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260429_151444\测试报告_20260429_151444.html
+2026-04-29 15:18:19 | INFO     | 📁 文件大小: 31.5 KB
+2026-04-29 15:18:19 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_151444\测试报告_20260429_151444.html
+2026-04-29 15:18:19 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-04-29 15:18:19 | INFO     | 💡 请查看报告中的失败详情
+2026-04-29 15:18:19 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_151444\测试报告_20260429_151444.html
+2026-04-29 15:18:19 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-29 15:18:19 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260429_151444
+2026-04-29 15:20:39 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260429_152039
+2026-04-29 15:20:39 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260429_152039
+2026-04-29 15:20:39 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260429_152039
+2026-04-29 15:20:39 | INFO     | 开始执行测试...
+2026-04-29 15:20:39 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-29 15:20:40 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-29 15:20:42 | INFO     | ✅ 设备已就绪
+2026-04-29 15:20:42 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:20:47 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:20:47 | DEBUG    | BasePage初始化完成
+2026-04-29 15:20:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:20:48 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:20:49 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:20:52 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:20:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:20:52 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:20:57 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:20:57 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:20:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:20:59 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:21:04 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:21:04 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:21:07 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:21:07 | INFO     | 输入密码: **********
+2026-04-29 15:21:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:09 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:21:10 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:21:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:12 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:21:12 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:21:15 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:21:15 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:21:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:21:15 | DEBUG    | BasePage初始化完成
+2026-04-29 15:21:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:21 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:21:22 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:21:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:25 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:21:25 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:21:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:27 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:21:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:29 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:21:30 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:21:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:30 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:21:35 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:21:35 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:21:39 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:21:39 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:21:40 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:21:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:40 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:21:45 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:21:45 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:21:49 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:21:49 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:21:50 | INFO     | 执行二次输入新密码操作: twicepassword=m7777mmmm
+2026-04-29 15:21:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:21:50 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:21:55 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:21:55 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:21:59 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:21:59 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:22:00 | INFO     | 执行确认操作
+2026-04-29 15:22:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:00 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:22:00 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:22:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:22:02 | DEBUG    | BasePage初始化完成
+2026-04-29 15:22:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:02 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:22:22 | DEBUG    | 获取文本异常: #(XPath('//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'))
+2026-04-29 15:22:23 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-04-29 15:22:23 | ERROR    | ❌ 断言失败: toast提示为修改密码成功
+assert False
+ +  where False = <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000025C1B682A50>>('assert_page', 'password_text_toast', '修改密码成功', timeout=10)
+ +    where <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000025C1B682A50>> = <pages.minepage.MinePage object at 0x0000025C1B682A50>.assert_text
+2026-04-29 15:22:23 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:22:28 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:22:28 | DEBUG    | BasePage初始化完成
+2026-04-29 15:22:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:29 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:22:29 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:22:32 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:22:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:32 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:22:37 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:22:37 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:22:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:39 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:22:44 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:22:44 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:22:47 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:22:47 | INFO     | 输入密码: *********
+2026-04-29 15:22:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:49 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:22:50 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:22:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:22:52 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:22:52 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:22:55 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:22:55 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:22:55 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:22:55 | DEBUG    | BasePage初始化完成
+2026-04-29 15:23:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:01 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:23:01 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:23:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:04 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:23:05 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:23:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:07 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:23:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:09 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:23:10 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:23:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:10 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:23:15 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:23:15 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:23:18 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:23:18 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:23:19 | INFO     | 执行输入新密码操作: newpassword=mm7777mmmm
+2026-04-29 15:23:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:19 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:23:23 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:23:23 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:23:27 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:23:27 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:23:28 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:23:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:28 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:23:33 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:23:33 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:23:37 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:23:37 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:23:38 | INFO     | 执行确认操作
+2026-04-29 15:23:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:38 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:23:38 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:23:39 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:23:39 | DEBUG    | BasePage初始化完成
+2026-04-29 15:23:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:39 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:23:40 | DEBUG    | ✅ 文本断言成功: '旧密码输入错误' == '旧密码输入错误'
+2026-04-29 15:23:42 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:23:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:42 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:23:43 | INFO     | 执行输入旧密码操作: oldpassword=m7777mmmm
+2026-04-29 15:23:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:43 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:23:48 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:23:48 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:23:52 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:23:52 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:23:53 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:23:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:23:53 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:23:57 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:23:57 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:24:01 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:24:01 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:24:02 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:24:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:24:02 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:24:06 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:24:06 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:24:10 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:24:10 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:24:11 | INFO     | 执行确认操作
+2026-04-29 15:24:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:24:11 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:24:11 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:24:12 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:24:12 | DEBUG    | BasePage初始化完成
+2026-04-29 15:24:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:24:12 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:24:32 | DEBUG    | 获取文本异常: #(XPath('//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'))
+2026-04-29 15:24:33 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-04-29 15:24:33 | ERROR    | ❌ 断言失败: assert False
+ +  where False = <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000025C1B6E0410>>('assert_page', 'password_text_toast', '两次输入的密码不一致', timeout=10)
+ +    where <bound method BasePage.assert_text of <pages.minepage.MinePage object at 0x0000025C1B6E0410>> = <pages.minepage.MinePage object at 0x0000025C1B6E0410>.assert_text
+2026-04-29 15:24:33 | INFO     | 🧹 正在清理设备连接...
+2026-04-29 15:24:35 | SUCCESS  | ✅ 设备清理完成
+2026-04-29 15:24:35 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-04-29 15:24:35 | INFO     | 📁 生成的 JSON 文件数: 25
+2026-04-29 15:24:35 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-29 15:24:38 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-29 15:24:38 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-29 15:24:38 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260429_152039\测试报告_20260429_152039.html
+2026-04-29 15:24:38 | INFO     | 📁 文件大小: 31.6 KB
+2026-04-29 15:24:38 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_152039\测试报告_20260429_152039.html
+2026-04-29 15:24:38 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-04-29 15:24:38 | INFO     | 💡 请查看报告中的失败详情
+2026-04-29 15:24:38 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_152039\测试报告_20260429_152039.html
+2026-04-29 15:24:38 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-29 15:24:38 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260429_152039
+2026-04-29 15:26:30 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260429_152630
+2026-04-29 15:26:30 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260429_152630
+2026-04-29 15:26:30 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260429_152630
+2026-04-29 15:26:30 | INFO     | 开始执行测试...
+2026-04-29 15:26:31 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-04-29 15:26:33 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-04-29 15:26:35 | INFO     | ✅ 设备已就绪
+2026-04-29 15:26:35 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:26:40 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:26:40 | DEBUG    | BasePage初始化完成
+2026-04-29 15:26:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:26:41 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:26:41 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:26:44 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:26:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:26:44 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:26:49 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:26:49 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:26:51 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:26:51 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:26:56 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:26:56 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:27:00 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:27:00 | INFO     | 输入密码: **********
+2026-04-29 15:27:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:02 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:27:02 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:27:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:04 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:27:04 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:27:07 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:27:07 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:27:07 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:27:07 | DEBUG    | BasePage初始化完成
+2026-04-29 15:27:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:14 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:27:14 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:27:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:17 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:27:17 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:27:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:19 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:27:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:21 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:27:23 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:27:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:23 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:27:28 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:27:28 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:27:32 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:27:32 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:27:33 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:27:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:33 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:27:38 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:27:38 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:27:42 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:27:42 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:27:43 | INFO     | 执行二次输入新密码操作: twicepassword=m7777mmmm
+2026-04-29 15:27:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:43 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:27:48 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:27:48 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:27:52 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:27:52 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:27:53 | INFO     | 执行确认操作
+2026-04-29 15:27:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:53 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:27:53 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:27:54 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:27:54 | DEBUG    | BasePage初始化完成
+2026-04-29 15:27:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:27:54 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:27:55 | DEBUG    | ✅ 文本断言成功: '修改密码成功' == '修改密码成功'
+2026-04-29 15:27:57 | SUCCESS  | ✅ 个人资料地址设置确认测试通过
+2026-04-29 15:27:57 | INFO     | 🔐 执行会话级登录...
+2026-04-29 15:28:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:28:02 | DEBUG    | BasePage初始化完成
+2026-04-29 15:28:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:03 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-04-29 15:28:03 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-04-29 15:28:06 | INFO     | 执行登录操作: username=15675196053
+2026-04-29 15:28:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:06 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-04-29 15:28:11 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-04-29 15:28:11 | INFO     | 输入用户名: 15675196053
+2026-04-29 15:28:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:13 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-04-29 15:28:17 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:28:17 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:28:21 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:28:21 | INFO     | 输入密码: *********
+2026-04-29 15:28:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:23 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-04-29 15:28:23 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-04-29 15:28:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:25 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-04-29 15:28:26 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-04-29 15:28:29 | SUCCESS  | ✅ 会话登录完成
+2026-04-29 15:28:29 | INFO     | 🧪 开始执行密码修改测试
+2026-04-29 15:28:29 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:28:29 | DEBUG    | BasePage初始化完成
+2026-04-29 15:28:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:35 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-04-29 15:28:35 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-04-29 15:28:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:38 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-04-29 15:28:38 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-04-29 15:28:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:41 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-04-29 15:28:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:42 | DEBUG    | ✅ 坐标点击: mine_page.mine_Change_Password → (266, 1074)
+2026-04-29 15:28:44 | INFO     | 执行输入旧密码操作: oldpassword=mm7777mmmm
+2026-04-29 15:28:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:44 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:28:48 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:28:48 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:28:52 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:28:52 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:28:53 | INFO     | 执行输入新密码操作: newpassword=mm7777mmmm
+2026-04-29 15:28:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:28:53 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:28:58 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:28:58 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:01 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:29:01 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:29:02 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:29:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:02 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:29:07 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:29:07 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:10 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:29:10 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:29:11 | INFO     | 执行确认操作
+2026-04-29 15:29:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:11 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:29:12 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:29:13 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:29:13 | DEBUG    | BasePage初始化完成
+2026-04-29 15:29:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:13 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:29:13 | DEBUG    | ✅ 文本断言成功: '旧密码输入错误' == '旧密码输入错误'
+2026-04-29 15:29:15 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:29:15 | INFO     | 执行输入旧密码操作: oldpassword=m7777mmmm
+2026-04-29 15:29:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:15 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:29:19 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:29:19 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:23 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:29:23 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:29:24 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:29:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:24 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:29:29 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:29:29 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:32 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:29:32 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:29:33 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:29:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:33 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:29:38 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:29:38 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:42 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:29:42 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:29:43 | INFO     | 执行确认操作
+2026-04-29 15:29:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:43 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:29:43 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:29:44 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:29:44 | DEBUG    | BasePage初始化完成
+2026-04-29 15:29:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:44 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:29:44 | DEBUG    | ✅ 文本断言成功: '两次输入的密码不一致' == '两次输入的密码不一致'
+2026-04-29 15:29:46 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:29:46 | INFO     | 执行输入旧密码操作: oldpassword=m7777mmmm
+2026-04-29 15:29:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:46 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:29:51 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:29:51 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:29:55 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:29:55 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:29:56 | INFO     | 执行输入新密码操作: newpassword=m7777mmmm
+2026-04-29 15:29:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:29:56 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:30:00 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:30:00 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:04 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:30:04 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:30:05 | INFO     | 执行二次输入新密码操作: twicepassword=m7777mmmm
+2026-04-29 15:30:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:05 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:30:09 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:30:09 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:13 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:30:13 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:30:14 | INFO     | 执行确认操作
+2026-04-29 15:30:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:14 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:30:14 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:30:16 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:30:16 | DEBUG    | BasePage初始化完成
+2026-04-29 15:30:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:16 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:30:16 | DEBUG    | ✅ 文本断言成功: '新密码与旧密码不能相同' == '新密码与旧密码不能相同'
+2026-04-29 15:30:18 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:30:18 | INFO     | 执行输入旧密码操作: oldpassword=m7777mmmm
+2026-04-29 15:30:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:18 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:30:22 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:30:22 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:26 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:30:26 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:30:27 | INFO     | 执行输入新密码操作: newpassword=7777mmmm
+2026-04-29 15:30:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:27 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:30:32 | WARNING  | ⚠️ 输入内容可能未生效: 期望『7777mmmm』≠ 实际『••••••••』
+2026-04-29 15:30:32 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:35 | ERROR    | ❌ 重试仍不一致: 期望『7777mmmm』≠ 重试后『••••••••』
+2026-04-29 15:30:35 | INFO     | 输入密码: 7777mmmm
+2026-04-29 15:30:36 | INFO     | 执行二次输入新密码操作: twicepassword=7777mmmm
+2026-04-29 15:30:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:36 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:30:41 | WARNING  | ⚠️ 输入内容可能未生效: 期望『7777mmmm』≠ 实际『••••••••』
+2026-04-29 15:30:41 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:44 | ERROR    | ❌ 重试仍不一致: 期望『7777mmmm』≠ 重试后『••••••••』
+2026-04-29 15:30:44 | INFO     | 输入密码: 7777mmmm
+2026-04-29 15:30:45 | INFO     | 执行确认操作
+2026-04-29 15:30:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:45 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:30:46 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:30:47 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:30:47 | DEBUG    | BasePage初始化完成
+2026-04-29 15:30:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:47 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:30:47 | DEBUG    | ✅ 文本断言成功: '新密码格式不正确，密码必须包含6位以上字母和数字' == '新密码格式不正确，密码必须包含6位以上字母和数字'
+2026-04-29 15:30:49 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:30:49 | INFO     | 执行输入旧密码操作: oldpassword=m7777mmmm
+2026-04-29 15:30:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:49 | DEBUG    | ✅ 定位元素: mine_page.mine_old_Password_input
+2026-04-29 15:30:54 | WARNING  | ⚠️ 输入内容可能未生效: 期望『m7777mmmm』≠ 实际『•••••••••』
+2026-04-29 15:30:54 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:30:58 | ERROR    | ❌ 重试仍不一致: 期望『m7777mmmm』≠ 重试后『•••••••••』
+2026-04-29 15:30:58 | INFO     | 输入密码: m7777mmmm
+2026-04-29 15:30:59 | INFO     | 执行输入新密码操作: newpassword=mm7777mmmm
+2026-04-29 15:30:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:30:59 | DEBUG    | ✅ 定位元素: mine_page.mine_new_Password_input
+2026-04-29 15:31:03 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:31:03 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:31:07 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:31:07 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:31:08 | INFO     | 执行二次输入新密码操作: twicepassword=mm7777mmmm
+2026-04-29 15:31:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:31:08 | DEBUG    | ✅ 定位元素: mine_page.mine_again_new_Password_input
+2026-04-29 15:31:12 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-04-29 15:31:12 | INFO     | 🔄 重试输入一次...
+2026-04-29 15:31:16 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-04-29 15:31:16 | INFO     | 输入密码: mm7777mmmm
+2026-04-29 15:31:17 | INFO     | 执行确认操作
+2026-04-29 15:31:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:31:17 | DEBUG    | ✅ 定位元素: mine_page.mine_Password_Confirm
+2026-04-29 15:31:17 | DEBUG    | ✅ 点击元素: mine_page.mine_Password_Confirm
+2026-04-29 15:31:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-04-29 15:31:18 | DEBUG    | BasePage初始化完成
+2026-04-29 15:31:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-04-29 15:31:18 | DEBUG    | ✅ 定位元素: assert_page.password_text_toast
+2026-04-29 15:31:19 | DEBUG    | ✅ 文本断言成功: '修改密码成功' == '修改密码成功'
+2026-04-29 15:31:21 | SUCCESS  | ✅ 密码修改校验测试通过
+2026-04-29 15:31:21 | INFO     | 🧹 正在清理设备连接...
+2026-04-29 15:31:23 | SUCCESS  | ✅ 设备清理完成
+2026-04-29 15:31:23 | SUCCESS  | ✅ 所有测试通过！
+2026-04-29 15:31:23 | INFO     | 📁 生成的 JSON 文件数: 25
+2026-04-29 15:31:23 | INFO     | 开始生成 Allure HTML 报告...
+2026-04-29 15:31:35 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-04-29 15:31:35 | INFO     | 📦 生成美观 HTML 报告...
+2026-04-29 15:31:35 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260429_152630\测试报告_20260429_152630.html
+2026-04-29 15:31:35 | INFO     | 📁 文件大小: 29.6 KB
+2026-04-29 15:31:35 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_152630\测试报告_20260429_152630.html
+2026-04-29 15:31:35 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-04-29 15:31:35 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260429_152630\测试报告_20260429_152630.html
+2026-04-29 15:31:35 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-04-29 15:31:35 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260429_152630

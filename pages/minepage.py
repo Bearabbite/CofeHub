@@ -214,6 +214,33 @@ class MinePage(BasePage):
     def click_mine_address_Cancel(self):
         return self.click(self.page_name, "mine_Address_input_Cancel")
 
+    """修改密码类操作封装"""
+    def click_mine_password(self):
+        """点击修改密码控件按钮"""
+        return self.click_by_coordinate(self.page_name, "mine_Change_Password")
+
+    def input_old_password(self,old_password):
+        """输入旧密码"""
+        self.set_text(self.page_name, "mine_old_Password_input", old_password)
+        print_info(f"输入密码: {old_password}")
+        return self
+
+    def input_new_password(self,new_password):
+        """输入新密码"""
+        self.set_text(self.page_name, "mine_new_Password_input", new_password)
+        print_info(f"输入密码: {new_password}")
+        return self
+
+    def input_again_new_password(self,again_new_password):
+        """再次输入新密码"""
+        self.set_text(self.page_name, "mine_again_new_Password_input", again_new_password)
+        print_info(f"输入密码: {again_new_password}")
+        return self
+
+    def click_mine_password_confirm(self):
+        """点击确认按钮"""
+        return self.click(self.page_name, "mine_Password_Confirm")
+
 
     #系统消息界面元素操作
     def click_Notifications_button(self):
@@ -345,10 +372,10 @@ class MinePage(BasePage):
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
-        print_info(f"执行输入身高操作: username={height}")
+        print_info(f"执行输入身高操作: height={height}")
         self.input_height(height)
         time.sleep(2)
-        print_info(f"执行确认输入身高操作: username={height}")
+        print_info(f"执行确认输入身高操作: height={height}")
         self.click_mine_height_confirm()
         return self
 
@@ -357,14 +384,14 @@ class MinePage(BasePage):
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
-        print_info(f"执行输入身高操作: username={height}")
+        print_info(f"执行输入身高操作: height={height}")
         self.input_height(height)
         time.sleep(2)
-        print_info(f"执行取消输入身高操作: username={height}")
+        print_info(f"执行取消输入身高操作: height={height}")
         self.click_mine_height_Cancel()
         return self
 
-    # 修改身高成功
+    # 修改体重成功
     def mine_weight_confirm(self, weight):
         # time.sleep(1)
         # self.click_skip_button()
@@ -375,10 +402,10 @@ class MinePage(BasePage):
         # time.sleep(2)
         self.click_mine_weight()
         time.sleep(2)
-        print_info(f"执行输入身高操作: username={weight}")
+        print_info(f"执行输入身高操作: weight={weight}")
         self.input_weight(weight)
         time.sleep(2)
-        print_info(f"执行确认输入身高操作: username={weight}")
+        print_info(f"执行确认输入身高操作: weight={weight}")
         self.click_mine_weight_confirm()
         return self
 
@@ -428,19 +455,19 @@ class MinePage(BasePage):
 
     # 修改地址成功
     def mine_Address_Confirm(self, address):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
-        time.sleep(1)
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(1)
         self.click_mine_address()
         time.sleep(1)
-        print_info(f"执行输入地址操作: username={address}")
+        print_info(f"执行输入地址操作: address={address}")
         self.input_address(address)
         time.sleep(1)
-        print_info(f"执行确认输入地址操作: username={address}")
+        print_info(f"执行确认输入地址操作: address={address}")
         self.click_mine_address_confirm()
         return self
 
@@ -449,9 +476,56 @@ class MinePage(BasePage):
         time.sleep(1)
         self.click_mine_address()
         time.sleep(1)
-        print_info(f"执行输入地址操作: username={address}")
+        print_info(f"执行输入地址操作: address={address}")
         self.input_address(address)
         time.sleep(1)
-        print_info(f"执行确认输入地址操作: username={address}")
+        print_info(f"执行确认输入地址操作: address={address}")
         self.click_mine_address_Cancel()
+        return self
+
+    #修改密码成功
+    def mine_Password_Confirm(self, old_password, new_password,again_new_password):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
+        self.click_mine_password()
+        time.sleep(1)
+        print_info(f"执行输入旧密码操作: oldpassword={old_password}")
+        self.input_old_password(old_password)
+        time.sleep(1)
+        print_info(f"执行输入新密码操作: newpassword={new_password}")
+        self.input_new_password(new_password)
+        time.sleep(1)
+        print_info(f"执行二次输入新密码操作: twicepassword={again_new_password}")
+        self.input_again_new_password(again_new_password)
+        time.sleep(1)
+        print_info(f"执行确认操作")
+        self.click_mine_password_confirm()
+        return self
+
+    def mine_Password_Confirm_fail(self, old_password, new_password,again_new_password):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_mine_password()
+        # time.sleep(1)
+        print_info(f"执行输入旧密码操作: oldpassword={old_password}")
+        self.input_old_password(old_password)
+        time.sleep(1)
+        print_info(f"执行输入新密码操作: newpassword={new_password}")
+        self.input_new_password(new_password)
+        time.sleep(1)
+        print_info(f"执行二次输入新密码操作: twicepassword={again_new_password}")
+        self.input_again_new_password(again_new_password)
+        time.sleep(1)
+        print_info(f"执行确认操作")
+        self.click_mine_password_confirm()
         return self

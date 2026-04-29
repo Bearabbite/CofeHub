@@ -1,75 +1,24 @@
-import time
-import uiautomator2 as u2
-from loguru import logger
+# 定义密码列表（保留你提供的原始数据，修正new/again列表中缺失的逗号）
+old_password = ["mm7777mmmm", "m7777mmmm", "m7777mmmm", "m7777mmmm", "m7777mmmm", ]
+new_password = ["mm7777mmmm", "m7777mmmm", "m7777mmmm", "7777mmmm", "mm7777mmmm", ]  # 修正：补充第4个元素后的逗号
+again_new_password = ["mm7777mmmm", "mm7777mmmm", "m7777mmmm", "7777mmmm", "mm7777mmmm", ]  # 修正：补充第4个元素后的逗号
 
-DEVICE_SERIAL = "10AECY00PJ008K9"
+# 循环取值：按顺序遍历，每次取三个列表对应索引的元素
+# 方法1：用range遍历索引（推荐，适配所有Python版本，逻辑清晰）
+for i in range(len(old_password)):
+    # 每次循环取对应索引的密码，一一对应
+    current_old = old_password[i]
+    current_new = new_password[i]
+    current_again = again_new_password[i]
 
-# 你的坐标（完全不变）
-TOP_Y = 1290
-BOTTOM_Y = 1410
+    # 此处可添加你的业务逻辑（比如密码修改操作、断言等）
+    print(f"循环第{i + 1}次：")
+    print(f"  old_password = {current_old}")
+    print(f"  new_password = {current_new}")
+    print(f"  again_new_password = {current_again}")
+    print("-" * 50)  # 分隔线，便于查看日志
 
-PICKER_CONFIG = {
-    "year":  {"x": 120, "min_y": 1340, "max_y": 1420},
-    "month": {"x": 360, "min_y": 1340, "max_y": 1420},
-    "day":   {"x": 600, "min_y": 1340, "max_y": 1420},
-}
-
-# 正常滑动
-def _swipe_dir(d, x, direction):
-    if direction == "up":
-        d.swipe(x, BOTTOM_Y, x, TOP_Y+30, 0.2)
-    else:
-        d.swipe(x, TOP_Y, x, BOTTOM_Y-30, 0.2)
-
-# ==============================================
-# 🔥 终极方案：不查找文字，纯滑动选择（你这种机型唯一能用）
-# ==============================================
-def scroll_picker(d, pick_type, target_value, current_value):
-    cfg = PICKER_CONFIG[pick_type]
-    x = cfg["x"]
-
-    target_num = int(target_value)
-    current_num = int(current_value)
-
-    logger.info(f"========================================")
-    logger.info(f"🎯 选择 {pick_type} | 当前: {current_num} → 目标: {target_num}")
-    logger.info(f"========================================")
-
-    # 计算需要滑动多少次
-    diff = abs(target_num - current_num)
-
-    # 判断方向
-    if target_num < current_num:
-        direction = "down"
-        logger.info("🧭 方向：向下滑动")
-    else:
-        direction = "up"
-        logger.info("🧭 方向：向上滑动")
-
-    logger.info(f"🔢 需要滑动 {diff} 次")
-
-    # 直接滑动固定次数
-    for i in range(diff):
-        logger.info(f"▶ 第 {i+1}/{diff} 次滑动")
-        _swipe_dir(d, x, direction)
-        time.sleep(0.2)
-
-    logger.success(f"✅ 选择完成：{target_num}")
-    time.sleep(0.5)
-
-# ==============================================
-# 运行（你只需要填写 当前是几 → 目标是几）
-# ==============================================
-if __name__ == "__main__":
-    d = u2.connect(DEVICE_SERIAL)
-
-    # ==========================
-    # 重要：你自己看屏幕填！
-    # 当前年份是几 → 目标年份是几
-    # ==========================
-    scroll_picker(
-        d,
-        pick_type="year",
-        current_value=2011,  # 👈 看屏幕！现在高亮的年份是多少就填多少
-        target_value=2025    # 👈 你想要的年份
-    )
+# 方法2：用zip函数（简洁，需确保三个列表长度一致）
+# for current_old, current_new, current_again in zip(old_password, new_password, again_new_password):
+#     print(f"old_password = {current_old}, new_password = {current_new}, again_new_password = {current_again}")
+#     # 此处添加业务逻辑
