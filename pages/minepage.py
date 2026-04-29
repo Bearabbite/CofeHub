@@ -241,6 +241,16 @@ class MinePage(BasePage):
         """点击确认按钮"""
         return self.click(self.page_name, "mine_Password_Confirm")
 
+    """退出登录类操作封装"""
+    def click_mine_login_out_button(self):
+        return self.click(self.page_name, "mine_Login_Out_button")
+
+    #确认
+    def click_mine_login_out_confirm(self):
+        return self.click(self.page_name, "mine_Login_Out_Confirm")
+    #取消
+    def click_mine_login_out_Cancel(self):
+        return self.click(self.page_name, "mine_Login_Out_Cancel")
 
     #系统消息界面元素操作
     def click_Notifications_button(self):
@@ -304,12 +314,12 @@ class MinePage(BasePage):
     #修改性别男
     def change_gender_man(self):
         time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
-        # time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
         time.sleep(1)
         self.click_Gender_button()
         time.sleep(2)
@@ -337,13 +347,13 @@ class MinePage(BasePage):
 
     # 完整业务流程：修改生日（成功）
     def change_birth_success(self, curr_year, target_year, curr_month, target_month, curr_day, target_day):
-        # time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
-        # time.sleep(1)
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
         self.click_mine_Birth()
         time.sleep(1)
         self.set_birthday(curr_year, target_year, curr_month, target_month, curr_day, target_day)
@@ -363,12 +373,12 @@ class MinePage(BasePage):
 
     # 修改身高成功
     def mine_height_confirm(self, height):
-        # time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
@@ -393,13 +403,13 @@ class MinePage(BasePage):
 
     # 修改体重成功
     def mine_weight_confirm(self, weight):
-        # time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
-        # time.sleep(2)
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(2)
         self.click_mine_weight()
         time.sleep(2)
         print_info(f"执行输入身高操作: weight={weight}")
@@ -426,13 +436,13 @@ class MinePage(BasePage):
     # ======================================================
     def change_disease_success(self, current_disease, target_disease):
         """完整流程：修改疾病类型（成功）"""
-        # time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
-        # time.sleep(2)
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(2)
         time.sleep(1)
         self.click_mine_disease()
         time.sleep(1)
@@ -455,13 +465,13 @@ class MinePage(BasePage):
 
     # 修改地址成功
     def mine_Address_Confirm(self, address):
-        # time.sleep(1)
-        # self.click_skip_button()
-        # time.sleep(2)
-        # self.click_mine_button()
-        # time.sleep(1)
-        # self.click_Profile_button()
-        # time.sleep(1)
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
         self.click_mine_address()
         time.sleep(1)
         print_info(f"执行输入地址操作: address={address}")
@@ -528,4 +538,44 @@ class MinePage(BasePage):
         time.sleep(1)
         print_info(f"执行确认操作")
         self.click_mine_password_confirm()
+        return self
+
+    # 退出登录成功
+    def mine_Login_Out_sucess(self):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
+        print_info(f"执行退出登录操作")
+        self.click_mine_login_out_button()
+        time.sleep(1)
+        assert self.assert_text("assert_page", "tip_text", "温馨提示", timeout=10)
+        time.sleep(1)
+        assert self.assert_text("assert_page", "tip2_text", "是否退出登录?", timeout=10)
+        time.sleep(1)
+        print_info(f"执行确认操作")
+        self.click_mine_login_out_confirm()
+        return self
+
+    # 退出登录取消
+    def mine_Login_Out_Cancel(self):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Profile_button()
+        time.sleep(1)
+        print_info(f"执行退出登录操作")
+        self.click_mine_login_out_button()
+        time.sleep(1)
+        assert self.assert_text("assert_page", "tip_text", "温馨提示", timeout=10)
+        time.sleep(1)
+        assert self.assert_text("assert_page", "tip2_text", "是否退出登录?", timeout=10)
+        time.sleep(1)
+        print_info(f"执行确认操作")
+        self.click_mine_login_out_Cancel()
         return self

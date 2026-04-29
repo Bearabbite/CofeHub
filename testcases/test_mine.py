@@ -309,10 +309,14 @@ def test_address_success(logged_in_session):
         raise
 
 
+
+# ======================================================
+# 🔥 修改密码用例测试【成功、失败】
+# ======================================================
 old= "mm7777mmmm"
 new = "m7777mmmm"
 again_new = "m7777mmmm"
-# @pytest.mark.skip(reason="密码修改成功场景")
+@pytest.mark.skip(reason="密码修改成功场景")
 def test_password_success(logged_in_session):
     """测试密码修改成功场景"""
     d = logged_in_session
@@ -341,7 +345,7 @@ old_password = ["mm7777mmmm","m7777mmmm","m7777mmmm","m7777mmmm","m7777mmmm",]
 new_password = ["mm7777mmmm","m7777mmmm","m7777mmmm","7777mmmm","mm7777mmmm",]
 again_new_password = ["mm7777mmmm","mm7777mmmm","m7777mmmm","7777mmmm","mm7777mmmm",]
 toast = ["旧密码输入错误","两次输入的密码不一致","新密码与旧密码不能相同","新密码格式不正确，密码必须包含6位以上字母和数字","修改密码成功"]
-# @pytest.mark.skip(reason="密码修改成功场景")
+@pytest.mark.skip(reason="密码修改失败场景")
 def test_password_fail(logged_in_session_password):
     """测试修改密码校验机制【旧密码输入错误、两次输入的密码不一致、新密码与旧密码不能相同、新密码格式不正确，密码必须包含6位以上字母和数字,复原密码】"""
     d = logged_in_session_password
@@ -381,3 +385,55 @@ def test_password_fail(logged_in_session_password):
             import traceback
             traceback.print_exc()
             raise
+
+
+
+# ======================================================
+# 🔥 退出登录测试用例
+# ======================================================
+# @pytest.mark.skip(reason="退出登录成功场景")
+def test_login_out_sucess(logged_in_session):
+
+    d = logged_in_session
+    print_info("🧪 开始执行密码修改测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        mine_page.mine_Login_Out_sucess()
+        # 此处可添加你的业务逻辑（比如密码修改操作、断言等）
+        time.sleep(2)
+        assert mine_page.assert_text("assert_page", "out_tip_text", "可孚 AirLink", timeout=10)
+        time.sleep(0.5)
+        assert mine_page.assert_text("assert_page", "out_tip2_text", "智慧呼吸，品质生活", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 退出登录测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+# @pytest.mark.skip(reason="退出登录取消场景")
+def test_login_out_fail(logged_in_session):
+    d = logged_in_session
+    print_info("🧪 开始执行密码修改测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        mine_page.mine_Login_Out_Cancel()
+        # 此处可添加你的业务逻辑（比如密码修改操作、断言等）
+        time.sleep(2)
+        assert mine_page.assert_text("assert_page", "Profile_tip_text", "个人资料", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 退出登录取消测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise

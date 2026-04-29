@@ -238,6 +238,19 @@ mine_page:
     type: XPATH
     value: '//*[@text="确认"]'
 
+  #退出登录按钮
+  mine_Login_Out_button:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[24,1242][698,1322]']"
+  #确认按钮
+  mine_Login_Out_Confirm:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[390,872][584,950]']"
+  #取消按钮
+  mine_Login_Out_Cancel:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[138,872][332,950]']"
+
 
 
 
@@ -337,6 +350,24 @@ assert_page:
   password_text_toast:
     type: XPATH
     value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  #退出登录类断言
+
+  #温馨提示
+  tip_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[72,622][650,718]']"
+  tip2_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[72,754][650,788]']"
+  out_tip_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[230,342][492,398]']"
+  out_tip2_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[240,402][482,436]']"
+  Profile_tip_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[292,80][428,120]']"
 
   #制氧机断言
   poc_alert:
