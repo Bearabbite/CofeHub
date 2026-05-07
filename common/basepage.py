@@ -189,89 +189,47 @@ class BasePage:
         time.sleep(FINAL_WAIT)
         print_success(f"✅ {pick_type} 滑动完成：从{start_text}→{target_text}（实际滑了{diff}次）")
         return self
-        """
-        通用滚轮滑动方法（兼顾两种场景，100%通用）
-        :param pick_type: 滚轮类型（disease/height/weight等）
-        :param pick_config: 滚轮坐标配置
-        :param current_text: 预期初始值（页面上的当前值）
-        :param target_text: 目标值
-        :param is_reset_initial: 是否重置初始值（True=控件打开后重置为索引0，False=保留当前值）
-        """
-        x = pick_config["x"]
-        TOP_Y = pick_config.get("top_y", 1290)
-        BOTTOM_Y = pick_config.get("bottom_y", 1410)
 
-        # 读取选项列表
+    """左滑操作封装"""
+
+    def swipe_left_switch(self, page_name, element_key, filename="test_app.yaml", swipe_duration=0.3):
+        """
+        🔥 条目水平左滑（图一 滑到 图二 切换界面/状态）
+        从条目区域右侧向左水平滑动，只做滑动，无任何点击删除
+        YAML配置格式：
+        item_switch_area:
+          left_x: xx
+          top_y: xx
+          right_x: xx
+          bottom_y: xx
+        """
         try:
-            yaml_data = self.file_loader.load_yaml("test_app.yaml")
-            options = yaml_data["picker_options"][pick_type]
-        except KeyError:
-            # 不同滚轮的默认列表（可扩展）
-            DEFAULT_OPTIONS = {
-                "disease": ["睡眠呼吸暂停综合症", "COPD", "神经肌肉疾病", "肥胖低通气", "心功能不全", "其他"],
-                "height": [f"{i}cm" for i in range(150, 190)],
-                "weight": [f"{i}kg" for i in range(40, 130)]
-            }
-            options = DEFAULT_OPTIONS.get(pick_type, [])
-            logger.warning(f"⚠️ 未从YAML读取{pick_type}选项列表，使用默认列表")
+            # 读取YAML中条目区域坐标
+            yaml_data = self.file_loader.load_yaml(filename)
+            area = yaml_data[page_name][element_key]
 
-        # 严格校验参数
-        current_text = str(current_text).strip()
-        target_text = str(target_text).strip()
-        if target_text not in options:
-            raise ValueError(f"❌ 目标值{target_text}不在{pick_type}选项列表中！列表：{options}")
-        if not is_reset_initial and current_text not in options:
-            raise ValueError(f"❌ 当前值{current_text}不在{pick_type}选项列表中！列表：{options}")
+            left_x = area["left_x"]
+            top_y = area["top_y"]
+            right_x = area["right_x"]
+            bottom_y = area["bottom_y"]
 
-        # 【核心：根据is_reset_initial选择初始索引】
-        if is_reset_initial:
-            # 场景1：控件打开后重置为索引0（疾病滚轮）
-            start_idx = 0
-            start_text = options[start_idx]
-            print_info(f"📌 {pick_type}滑动逻辑（重置初始值）：")
-            print_info(f"   - 控件打开后默认值：{start_text}（索引{start_idx}）")
-            print_info(f"   - 页面预期初始值：{current_text}（仅参考）")
-        else:
-            # 场景2：控件打开后保留当前值（身高/体重等通用场景）
-            start_idx = options.index(current_text)
-            start_text = current_text
-            print_info(f"📌 {pick_type}滑动逻辑（保留初始值）：")
-            print_info(f"   - 控件初始值：{start_text}（索引{start_idx}）")
+            # 计算垂直中点，水平左滑
+            center_y = (top_y + bottom_y) // 2
+            # 起点：条目右侧区域
+            start_x = right_x - 50
+            # 终点：条目左侧区域，实现左滑切换
+            end_x = left_x + 50
 
-        target_idx = options.index(target_text)
-        diff = abs(target_idx - start_idx)
-        print_info(f"   - 目标值：{target_text}（索引{target_idx}）")
-        print_info(f"   - 需要滑动次数：{diff}次")
+            # 执行水平左滑
+            self.driver.swipe(start_x, center_y, end_x, center_y, swipe_duration)
+            print_debug(f"✅ 条目左滑切换完成: {page_name}.{element_key} | "
+                        f"滑行动作 ({start_x},{center_y}) → ({end_x},{center_y})")
+            time.sleep(0.5)
+            return self
 
-        # 确定滑动方向
-        direction = "up" if target_idx > start_idx else "down"
-        print_info(f"🧭 滑动方向：{direction}（从{start_text}→{target_text}）")
-
-        # 通用滑动参数（可按滚轮类型微调）
-        swipe_params = {
-            "disease": {"offset": 30, "duration": 0.6, "interval": 0.8},
-            # "height": {"offset": 50, "duration": 0.3, "interval": 0.3},
-            # "weight": {"offset": 50, "duration": 0.3, "interval": 0.3},
-            "default": {"offset": 30, "duration": 0.4, "interval": 0.5}
-        }
-        params = swipe_params.get(pick_type, swipe_params["default"])
-        swipe_offset = params["offset"]
-        swipe_duration = params["duration"]
-        sleep_interval = params["interval"]
-
-        # 执行滑动
-        for i in range(diff):
-            print_info(f"▶ 第 {i + 1}/{diff} 次滑动 | 方向={direction} | X={x} | 时长={swipe_duration}秒")
-            if direction == "up":
-                self.driver.swipe(x, BOTTOM_Y, x, TOP_Y - swipe_offset, swipe_duration)
-            else:
-                self.driver.swipe(x, TOP_Y, x, BOTTOM_Y + swipe_offset, swipe_duration)
-            time.sleep(sleep_interval)
-
-        # 滑动后等待稳定
-        time.sleep(1.0 if pick_type == "disease" else 0.5)
-        print_success(f"✅ {pick_type} 滑动完成：从{start_text}→{target_text}（实际滑了{diff}次）")
-        return self
+        except Exception as e:
+            print_error(f"❌ 条目左滑切换失败: {page_name}.{element_key}, 错误: {str(e)}")
+            raise
 
     def get_text_by_yaml_coordinate(self, page_name, element_key, filename="test_app.yaml") -> str:
         """

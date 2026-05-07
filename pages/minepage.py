@@ -243,13 +243,16 @@ class MinePage(BasePage):
 
     """退出登录类操作封装"""
     def click_mine_login_out_button(self):
+        """点击退出登录按钮"""
         return self.click(self.page_name, "mine_Login_Out_button")
 
     #确认
     def click_mine_login_out_confirm(self):
+        """点击确认按钮"""
         return self.click(self.page_name, "mine_Login_Out_Confirm")
     #取消
     def click_mine_login_out_Cancel(self):
+        """点击取消按钮"""
         return self.click(self.page_name, "mine_Login_Out_Cancel")
 
     #系统消息界面元素操作
@@ -257,9 +260,41 @@ class MinePage(BasePage):
         """点击系统消息按钮"""
         return self.click(self.page_name, "mine_Notifications")
 
+    def click_Back_button(self):
+        """点击返回控件"""
+        return self.click_by_coordinate(self.page_name, "mine_back")
+
+    """被关注人控件操作封装"""
     def click_Following_button(self):
         """点击被关注人控件"""
-        return self.click(self.page_name, "mine_Following")
+        return self.click_by_coordinate(self.page_name, "mine_Following")
+    def click_mine_Add_Following_button(self):
+        """点击添加被关注人按钮"""
+        return self.click_by_coordinate(self.page_name, "mine_Add_Following")
+    def input_Following(self,following_id):
+        """输入被关注人账号"""
+        self.set_text(self.page_name, "mine_Following_input", following_id)
+        print_info(f"输入账号: {following_id}")
+        return self
+    def click_Following_Search_button(self):
+        """点击搜索控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Following_Search")
+    def click_Following_Grant_button(self):
+        """点击授权控件"""
+        return self.click(self.page_name, "mine_Following_Grant")
+    def swipe_Left_Switch(self):
+        """左滑操作"""
+        return self.swipe_left_switch(self.page_name, "member_item_area")
+    def delete_Following(self):
+        """点击删除"""
+        return self.click_by_coordinate(self.page_name, "mine_Following_Delete")
+    def delete_Following_confirm(self):
+        """删除后确认"""
+        return self.click(self.page_name, "mine_Following_Delete_Confirm")
+    def delete_Following_Cancel(self):
+        """删除后取消"""
+        return self.click(self.page_name, "mine_Following_Delete_Cancel")
+
 
     def click_Settings_button(self):
         """点击系统设置控件"""
@@ -313,12 +348,12 @@ class MinePage(BasePage):
 
     #修改性别男
     def change_gender_man(self):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(1)
         time.sleep(1)
         self.click_Gender_button()
@@ -347,12 +382,12 @@ class MinePage(BasePage):
 
     # 完整业务流程：修改生日（成功）
     def change_birth_success(self, curr_year, target_year, curr_month, target_month, curr_day, target_day):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(1)
         self.click_mine_Birth()
         time.sleep(1)
@@ -373,12 +408,12 @@ class MinePage(BasePage):
 
     # 修改身高成功
     def mine_height_confirm(self, height):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(2)
         self.click_mine_height()
         time.sleep(2)
@@ -403,12 +438,12 @@ class MinePage(BasePage):
 
     # 修改体重成功
     def mine_weight_confirm(self, weight):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(2)
         self.click_mine_weight()
         time.sleep(2)
@@ -436,12 +471,12 @@ class MinePage(BasePage):
     # ======================================================
     def change_disease_success(self, current_disease, target_disease):
         """完整流程：修改疾病类型（成功）"""
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(2)
         time.sleep(1)
         self.click_mine_disease()
@@ -465,12 +500,12 @@ class MinePage(BasePage):
 
     # 修改地址成功
     def mine_Address_Confirm(self, address):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(1)
         self.click_mine_address()
         time.sleep(1)
@@ -495,12 +530,12 @@ class MinePage(BasePage):
 
     #修改密码成功
     def mine_Password_Confirm(self, old_password, new_password,again_new_password):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
         time.sleep(1)
         self.click_mine_password()
         time.sleep(1)
@@ -542,13 +577,13 @@ class MinePage(BasePage):
 
     # 退出登录成功
     def mine_Login_Out_sucess(self):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
-        self.click_Profile_button()
-        time.sleep(1)
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Profile_button()
+        # time.sleep(1)
         print_info(f"执行退出登录操作")
         self.click_mine_login_out_button()
         time.sleep(1)
@@ -578,4 +613,76 @@ class MinePage(BasePage):
         time.sleep(1)
         print_info(f"执行确认操作")
         self.click_mine_login_out_Cancel()
+        return self
+
+
+    #添加被关注人
+    def mine_Following_sucess(self, following_id):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        time.sleep(2)
+        self.click_Back_button()
+        time.sleep(2)
+        self.click_Following_button()
+        time.sleep(1)
+        self.assert_text("assert_page", "mine_Following_tip", "被关注人", timeout=10)
+        time.sleep(1)
+        self.click_mine_Add_Following_button()
+        time.sleep(1)
+        self.click_Back_button()
+        time.sleep(1)
+        self.click_mine_Add_Following_button()
+        time.sleep(1)
+        self.assert_text("assert_page", "mine_Following_people", "关注人", timeout=10)
+        time.sleep(2)
+        print_info(f"执行添加被关注人操作: address={following_id}")
+        self.input_Following(following_id)
+        time.sleep(1)
+        self.click_Following_Search_button()
+        time.sleep(2)
+        self.click_Following_Grant_button()
+        return self
+
+    #取消删除被关注人
+    def mine_Following_delete_cancel(self):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Following_button()
+        time.sleep(1)
+        self.assert_text("assert_page", "mine_Following_tip", "被关注人", timeout=10)
+        self.swipe_Left_Switch()
+        time.sleep(1)
+        self.delete_Following()
+        time.sleep(1)
+        self.assert_text("assert_page", "delete_Following_tip", "温馨提示", timeout=10)
+        time.sleep(1)
+        self.assert_text("assert_page", "delete_Following_tip2", "是否确认移除该家庭账号？", timeout=10)
+        time.sleep(1)
+        self.delete_Following_Cancel()
+        return self
+
+    #删除被关注人
+    def mine_Following_delete_success(self):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Following_button()
+        time.sleep(1)
+        self.assert_text("assert_page", "mine_Following_tip", "被关注人", timeout=10)
+        self.swipe_Left_Switch()
+        time.sleep(1)
+        self.delete_Following()
+        time.sleep(1)
+        self.assert_text("assert_page", "delete_Following_tip", "温馨提示", timeout=10)
+        time.sleep(1)
+        self.assert_text("assert_page", "delete_Following_tip2", "是否确认移除该家庭账号？", timeout=10)
+        time.sleep(1)
+        self.delete_Following_confirm()
         return self

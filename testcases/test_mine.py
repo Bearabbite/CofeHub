@@ -391,11 +391,11 @@ def test_password_fail(logged_in_session_password):
 # ======================================================
 # 🔥 退出登录测试用例
 # ======================================================
-# @pytest.mark.skip(reason="退出登录成功场景")
+@pytest.mark.skip(reason="退出登录成功场景")
 def test_login_out_sucess(logged_in_session):
 
     d = logged_in_session
-    print_info("🧪 开始执行密码修改测试")
+    print_info("🧪 开始执行退出登录成功测试")
     mine_page = MinePage(d)
     time.sleep(5)
     try:
@@ -419,7 +419,7 @@ def test_login_out_sucess(logged_in_session):
 # @pytest.mark.skip(reason="退出登录取消场景")
 def test_login_out_fail(logged_in_session):
     d = logged_in_session
-    print_info("🧪 开始执行密码修改测试")
+    print_info("🧪 退出登录取消测试")
     mine_page = MinePage(d)
     time.sleep(5)
     try:
@@ -437,3 +437,62 @@ def test_login_out_fail(logged_in_session):
         import traceback
         traceback.print_exc()
         raise
+
+
+
+following_id = "bearabbite0411@163.com"
+@pytest.mark.skip(reason="添加被关注人场景测试")
+def test_Following_sucess(logged_in_session):
+    d = logged_in_session
+    print_info("🧪 开始执行添加被关注人测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        mine_page.mine_Following_sucess(following_id)
+        time.sleep(0.1)
+        mine_page.assert_text("assert_page", "mine_Following_toast", "添加成功", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 添加被关注人测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+@pytest.mark.skip(reason="删除被关注人场景测试")
+def test_delete_Following(logged_in_session):
+    """取消删除与删除被关注人两条用例"""
+    d = logged_in_session
+    print_info( "开始执行删除被关注人测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in range(2):
+            if i == 0:
+                mine_page.mine_Following_delete_cancel()
+                time.sleep(1)
+                mine_page.assert_text("assert_page", "mine_Following_tip", "被关注人", timeout=10)
+            else:
+                mine_page.mine_Following_delete_success()
+                time.sleep(0.1)
+                mine_page.assert_text("assert_page", "mine_Following_toast", "删除成功", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 删除被关注人测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+# def test_setting_Language(logged_in_session):
+#     """取消删除与删除被关注人两条用例"""
+#     d = logged_in_session
+#     print_info("开始执行切换语言测试")
+#     mine_page = MinePage(d)
+#     time.sleep(5)

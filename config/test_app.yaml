@@ -193,6 +193,8 @@ mine_page:
   disease_confirm: {"x":640,"y":1091}  # 疾病确认按钮坐标
   disease_cancel: {"x":93,"y":1099}  # 疾病取消按钮坐标
 
+
+
   #个人地址类控件
   #个人地址控件
   mine_Address: {"x":264,"y":918}
@@ -269,10 +271,40 @@ mine_page:
   mine_Notifications:
     type: XPATH
     value: '(//android.view.View)[29]'
+
+  #返回
+  mine_back: {"x":42,"y":102}
+
+
   #被关注人控件
-  mine_Following:
+  mine_Following: {"x":179,"y":679}
+  #添加被关注人
+  mine_Add_Following: {"x":355,"y":1491}
+  #输入账号
+  mine_Following_input:
     type: XPATH
-    value: '(//android.view.View)[62]'
+    value: '//android.widget.EditText'
+  #搜索
+  mine_Following_Search: {"x":652,"y":216}
+  #授予
+  mine_Following_Grant:
+    type: XPATH
+    value: '//*[@text="授予"]'
+  #左滑控件坐标
+  member_item_area:
+    left_x: 30
+    top_y: 180
+    right_x: 680
+    bottom_y: 330
+  #删除控件
+  mine_Following_Delete: {"x":631,"y":247}
+  mine_Following_Delete_Confirm:
+    type: XPATH
+    value: '//*[@text="确定"]'
+  mine_Following_Delete_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
   #系统设置控件
   mine_Settings:
     type: XPATH
@@ -368,6 +400,30 @@ assert_page:
   Profile_tip_text:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[292,80][428,120]']"
+
+
+  #被关注人测试类 断言
+  #toast断言
+  mine_Following_toast:
+    type: XPATH
+    value: '//*[@resource-id="ke.fu:id/dcloud_tv_loading"]'
+  #被关注人界面标题断言
+  mine_Following_tip:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[292,80][428,120]']"
+  #添加界面断言
+  mine_Following_people:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[22,192][166,226]']"
+  mine_Add_Following_search:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[616,192][672,226]']"
+  delete_Following_tip:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[72,622][650,718]']"
+  delete_Following_tip2:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[72,754][650,788]']"
 
   #制氧机断言
   poc_alert:
