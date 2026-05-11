@@ -1,0 +1,1706 @@
+2026-05-11 15:58:46 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_155846
+2026-05-11 15:58:46 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_155846
+2026-05-11 15:58:46 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_155846
+2026-05-11 15:58:46 | INFO     | 开始执行测试...
+2026-05-11 15:58:49 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 15:58:49 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 15:58:51 | INFO     | ✅ 设备已就绪
+2026-05-11 15:58:51 | INFO     | 🔐 执行会话级登录...
+2026-05-11 15:58:57 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 15:58:57 | DEBUG    | BasePage初始化完成
+2026-05-11 15:58:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:58:59 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 15:58:59 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 15:59:02 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 15:59:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:59:02 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 15:59:07 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 15:59:07 | INFO     | 输入用户名: 15675196053
+2026-05-11 15:59:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:59:09 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 15:59:13 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 15:59:13 | INFO     | 🔄 重试输入一次...
+2026-05-11 15:59:17 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 15:59:17 | INFO     | 输入密码: **********
+2026-05-11 15:59:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:59:19 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 15:59:19 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 15:59:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:59:21 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 15:59:22 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 15:59:25 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 15:59:25 | INFO     | 开始执行切换语言测试
+2026-05-11 15:59:25 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 15:59:25 | DEBUG    | BasePage初始化完成
+2026-05-11 15:59:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 15:59:31 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 15:59:51 | ERROR    | ❌ 测试执行失败: #(XPath('//*[@text="跳过"]'))
+2026-05-11 15:59:51 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 15:59:53 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 15:59:53 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 15:59:53 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 15:59:53 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:00:06 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:00:06 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:00:06 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_155846\测试报告_20260511_155846.html
+2026-05-11 16:00:06 | INFO     | 📁 文件大小: 34.7 KB
+2026-05-11 16:00:06 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_155846\测试报告_20260511_155846.html
+2026-05-11 16:00:06 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:00:06 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:00:06 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_155846\测试报告_20260511_155846.html
+2026-05-11 16:00:06 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:00:06 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_155846
+2026-05-11 16:00:33 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_160033
+2026-05-11 16:00:33 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_160033
+2026-05-11 16:00:33 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_160033
+2026-05-11 16:00:33 | INFO     | 开始执行测试...
+2026-05-11 16:00:33 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:00:34 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:00:36 | INFO     | ✅ 设备已就绪
+2026-05-11 16:00:36 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:00:40 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:00:40 | DEBUG    | BasePage初始化完成
+2026-05-11 16:00:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:00:42 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:00:42 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:00:45 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:00:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:00:45 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:00:50 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:00:50 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:00:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:00:52 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:00:56 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:00:56 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:01:00 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:01:00 | INFO     | 输入密码: **********
+2026-05-11 16:01:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:01:02 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:01:02 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:01:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:01:04 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:01:05 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:01:08 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:01:08 | INFO     | 开始执行切换语言测试
+2026-05-11 16:01:08 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:01:08 | DEBUG    | BasePage初始化完成
+2026-05-11 16:01:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:01:14 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:01:34 | ERROR    | ❌ 测试执行失败: #(XPath('//*[@text="跳过"]'))
+2026-05-11 16:01:34 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:01:36 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:01:36 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:01:36 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:01:36 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:01:48 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:01:48 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:01:48 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_160033\测试报告_20260511_160033.html
+2026-05-11 16:01:48 | INFO     | 📁 文件大小: 34.7 KB
+2026-05-11 16:01:48 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_160033\测试报告_20260511_160033.html
+2026-05-11 16:01:48 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:01:48 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:01:48 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_160033\测试报告_20260511_160033.html
+2026-05-11 16:01:48 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:01:48 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_160033
+2026-05-11 16:04:07 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_160407
+2026-05-11 16:04:07 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_160407
+2026-05-11 16:04:07 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_160407
+2026-05-11 16:04:07 | INFO     | 开始执行测试...
+2026-05-11 16:04:07 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:04:08 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:04:10 | INFO     | ✅ 设备已就绪
+2026-05-11 16:04:10 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:04:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:04:15 | DEBUG    | BasePage初始化完成
+2026-05-11 16:04:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:16 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:04:16 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:04:19 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:04:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:19 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:04:24 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:04:24 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:04:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:26 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:04:31 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:04:31 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:04:34 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:04:34 | INFO     | 输入密码: **********
+2026-05-11 16:04:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:36 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:04:37 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:04:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:39 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:04:39 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:04:42 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:04:42 | INFO     | 开始执行切换语言测试
+2026-05-11 16:04:42 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:04:42 | DEBUG    | BasePage初始化完成
+2026-05-11 16:04:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:48 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:04:49 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:04:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:52 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:04:52 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:04:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:54 | DEBUG    | ✅ 坐标点击: mine_page.mine_Following → (179, 679)
+2026-05-11 16:04:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:56 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (166, 787)
+2026-05-11 16:04:58 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:04:58 | DEBUG    | BasePage初始化完成
+2026-05-11 16:04:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:04:58 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:04:59 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:00 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:01 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:02 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:02 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:03 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:04 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:05 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:05 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:06 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:07 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:08 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:05:08 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:05:09 | ERROR    | ❌ 文本断言失败: 期望 '系统设置'，实际 '被关注人'
+2026-05-11 16:05:10 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:05:10 | DEBUG    | BasePage初始化完成
+2026-05-11 16:05:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:10 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:12 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:13 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:14 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:15 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:17 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:18 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:19 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:05:20 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-11 16:05:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:22 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (276, 785)
+2026-05-11 16:05:23 | INFO     | 🔧 开始设置 language | 当前值=简体中文 → 目标值=English
+2026-05-11 16:05:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:05:23 | ERROR    | ❌ 测试执行失败: list indices must be integers or slices, not str
+2026-05-11 16:05:23 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:05:25 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:05:25 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:05:25 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:05:25 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:05:37 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:05:37 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:05:37 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_160407\测试报告_20260511_160407.html
+2026-05-11 16:05:37 | INFO     | 📁 文件大小: 34.6 KB
+2026-05-11 16:05:37 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_160407\测试报告_20260511_160407.html
+2026-05-11 16:05:37 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:05:37 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:05:37 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_160407\测试报告_20260511_160407.html
+2026-05-11 16:05:37 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:05:37 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_160407
+2026-05-11 16:28:40 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_162840
+2026-05-11 16:28:40 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_162840
+2026-05-11 16:28:40 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_162840
+2026-05-11 16:28:40 | INFO     | 开始执行测试...
+2026-05-11 16:28:41 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:28:41 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:28:43 | INFO     | ✅ 设备已就绪
+2026-05-11 16:28:43 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:28:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:28:48 | DEBUG    | BasePage初始化完成
+2026-05-11 16:28:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:28:49 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:28:50 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:28:53 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:28:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:28:53 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:28:58 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:28:58 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:29:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:00 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:29:04 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:29:04 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:29:08 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:29:08 | INFO     | 输入密码: **********
+2026-05-11 16:29:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:10 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:29:10 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:29:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:12 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:29:13 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:29:16 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:29:16 | INFO     | 开始执行切换语言测试
+2026-05-11 16:29:16 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:29:16 | DEBUG    | BasePage初始化完成
+2026-05-11 16:29:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:21 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:29:21 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:29:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:23 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:29:24 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:29:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:26 | DEBUG    | ✅ 坐标点击: mine_page.mine_Profile → (283, 233)
+2026-05-11 16:29:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:28 | DEBUG    | ✅ 坐标点击: mine_page.mine_back → (42, 102)
+2026-05-11 16:29:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:29 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (166, 787)
+2026-05-11 16:29:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:29:33 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:29:53 | ERROR    | ❌ 测试执行失败: #(XPath('//*[@text="跳过"]'))
+2026-05-11 16:29:53 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:29:55 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:29:55 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:29:55 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:29:55 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:29:57 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:29:57 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:29:57 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_162840\测试报告_20260511_162840.html
+2026-05-11 16:29:57 | INFO     | 📁 文件大小: 34.7 KB
+2026-05-11 16:29:57 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_162840\测试报告_20260511_162840.html
+2026-05-11 16:29:57 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:29:57 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:29:57 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_162840\测试报告_20260511_162840.html
+2026-05-11 16:29:57 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:29:57 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_162840
+2026-05-11 16:31:27 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163127
+2026-05-11 16:31:27 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163127
+2026-05-11 16:31:27 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163127
+2026-05-11 16:31:27 | INFO     | 开始执行测试...
+2026-05-11 16:31:27 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:31:28 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:31:30 | INFO     | ✅ 设备已就绪
+2026-05-11 16:31:30 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:31:35 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:31:35 | DEBUG    | BasePage初始化完成
+2026-05-11 16:31:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:31:36 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:31:36 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:31:39 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:31:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:31:39 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:31:44 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:31:44 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:31:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:31:46 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:31:51 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:31:51 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:31:55 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:31:55 | INFO     | 输入密码: **********
+2026-05-11 16:31:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:31:57 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:31:57 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:31:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:31:59 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:31:59 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:32:02 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:32:02 | INFO     | 开始执行切换语言测试
+2026-05-11 16:32:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:32:02 | DEBUG    | BasePage初始化完成
+2026-05-11 16:32:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:08 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:32:09 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:32:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:12 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:32:12 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:32:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:14 | DEBUG    | ✅ 坐标点击: mine_page.mine_Following → (179, 679)
+2026-05-11 16:32:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:16 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (166, 787)
+2026-05-11 16:32:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:32:18 | DEBUG    | BasePage初始化完成
+2026-05-11 16:32:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:18 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:19 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:20 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:21 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:22 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:22 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:23 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:24 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:25 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:25 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:26 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:27 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:28 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:32:28 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:32:29 | ERROR    | ❌ 文本断言失败: 期望 '系统设置'，实际 '被关注人'
+2026-05-11 16:32:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:32:30 | DEBUG    | BasePage初始化完成
+2026-05-11 16:32:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:30 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:31 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:33 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:34 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:35 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:36 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:38 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:39 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:32:44 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163244
+2026-05-11 16:32:44 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163244
+2026-05-11 16:32:44 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163244
+2026-05-11 16:32:44 | INFO     | 开始执行测试...
+2026-05-11 16:32:45 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:32:45 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:32:47 | INFO     | ✅ 设备已就绪
+2026-05-11 16:32:47 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:32:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:32:52 | DEBUG    | BasePage初始化完成
+2026-05-11 16:32:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:53 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:32:54 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:32:57 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:32:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:32:57 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:33:02 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:33:02 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:33:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:04 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:33:08 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:33:08 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:33:12 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:33:12 | INFO     | 输入密码: **********
+2026-05-11 16:33:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:14 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:33:15 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:33:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:17 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:33:17 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:33:20 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:33:20 | INFO     | 开始执行切换语言测试
+2026-05-11 16:33:20 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:33:20 | DEBUG    | BasePage初始化完成
+2026-05-11 16:33:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:26 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:33:26 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:33:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:29 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:33:30 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:33:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:32 | DEBUG    | ✅ 坐标点击: mine_page.mine_Following → (179, 679)
+2026-05-11 16:33:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:34 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (166, 787)
+2026-05-11 16:33:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:33:36 | DEBUG    | BasePage初始化完成
+2026-05-11 16:33:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:36 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:37 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:38 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:38 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:39 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:40 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:41 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:41 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:42 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:43 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:44 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:44 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:45 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:33:46 | DEBUG    | 文本不匹配: '被关注人' != '系统设置'，继续等待...
+2026-05-11 16:33:47 | ERROR    | ❌ 文本断言失败: 期望 '系统设置'，实际 '被关注人'
+2026-05-11 16:33:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:33:48 | DEBUG    | BasePage初始化完成
+2026-05-11 16:33:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:33:48 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:34:19 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163419
+2026-05-11 16:34:19 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163419
+2026-05-11 16:34:19 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163419
+2026-05-11 16:34:19 | INFO     | 开始执行测试...
+2026-05-11 16:34:20 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:34:20 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:34:22 | INFO     | ✅ 设备已就绪
+2026-05-11 16:34:22 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:34:28 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:34:28 | DEBUG    | BasePage初始化完成
+2026-05-11 16:34:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:34:29 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:34:29 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:34:32 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:34:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:34:32 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:34:37 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:34:37 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:34:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:34:39 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:34:44 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:34:44 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:34:48 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:34:48 | INFO     | 输入密码: **********
+2026-05-11 16:34:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:34:50 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:34:50 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:34:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:34:52 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:34:52 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:34:55 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:34:55 | INFO     | 开始执行切换语言测试
+2026-05-11 16:34:55 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:34:55 | DEBUG    | BasePage初始化完成
+2026-05-11 16:35:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:35:01 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:35:02 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:35:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:35:05 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:35:05 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:35:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:35:07 | DEBUG    | ✅ 坐标点击: mine_page.mine_Following → (179, 679)
+2026-05-11 16:35:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:35:09 | ERROR    | ❌ 测试执行失败: 'NoneType' object is not subscriptable
+2026-05-11 16:35:09 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:35:11 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:35:11 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:35:11 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:35:11 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:35:13 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:35:13 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:35:13 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_163419\测试报告_20260511_163419.html
+2026-05-11 16:35:13 | INFO     | 📁 文件大小: 34.6 KB
+2026-05-11 16:35:13 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163419\测试报告_20260511_163419.html
+2026-05-11 16:35:13 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:35:13 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:35:13 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163419\测试报告_20260511_163419.html
+2026-05-11 16:35:13 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:35:13 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_163419
+2026-05-11 16:36:17 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163617
+2026-05-11 16:36:17 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163617
+2026-05-11 16:36:17 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163617
+2026-05-11 16:36:17 | INFO     | 开始执行测试...
+2026-05-11 16:36:18 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:36:18 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:36:20 | INFO     | ✅ 设备已就绪
+2026-05-11 16:36:20 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:36:25 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:36:25 | DEBUG    | BasePage初始化完成
+2026-05-11 16:36:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:26 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:36:27 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:36:30 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:36:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:30 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:36:34 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:36:34 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:36:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:36 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:36:41 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:36:41 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:36:45 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:36:45 | INFO     | 输入密码: **********
+2026-05-11 16:36:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:47 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:36:47 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:36:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:49 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:36:50 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:36:53 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:36:53 | INFO     | 开始执行切换语言测试
+2026-05-11 16:36:53 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:36:53 | DEBUG    | BasePage初始化完成
+2026-05-11 16:36:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:36:59 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:36:59 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:37:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:37:02 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:37:02 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:37:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:37:04 | ERROR    | ❌ 测试执行失败: 'NoneType' object is not subscriptable
+2026-05-11 16:37:05 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:37:07 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:37:07 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:37:07 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:37:07 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:37:08 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:37:08 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:37:08 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_163617\测试报告_20260511_163617.html
+2026-05-11 16:37:08 | INFO     | 📁 文件大小: 34.6 KB
+2026-05-11 16:37:09 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163617\测试报告_20260511_163617.html
+2026-05-11 16:37:09 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:37:09 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:37:09 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163617\测试报告_20260511_163617.html
+2026-05-11 16:37:09 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:37:09 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_163617
+2026-05-11 16:37:43 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163743
+2026-05-11 16:37:43 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163743
+2026-05-11 16:37:43 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163743
+2026-05-11 16:37:43 | INFO     | 开始执行测试...
+2026-05-11 16:37:44 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:37:44 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:37:46 | INFO     | ✅ 设备已就绪
+2026-05-11 16:37:46 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:37:51 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:37:51 | DEBUG    | BasePage初始化完成
+2026-05-11 16:37:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:37:52 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:37:53 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:37:56 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:37:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:37:56 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:38:01 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:38:01 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:38:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:03 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:38:07 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:38:07 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:38:11 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:38:11 | INFO     | 输入密码: **********
+2026-05-11 16:38:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:13 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:38:14 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:38:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:16 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:38:16 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:38:19 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:38:19 | INFO     | 开始执行切换语言测试
+2026-05-11 16:38:19 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:38:19 | DEBUG    | BasePage初始化完成
+2026-05-11 16:38:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:25 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:38:25 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:38:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:28 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:38:29 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:38:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:38:31 | ERROR    | ❌ 定位元素失败: mine_page.mine_Settings, 错误: 'NoneType' object has no attribute 'get'
+2026-05-11 16:38:31 | ERROR    | ❌ 测试执行失败: 'NoneType' object has no attribute 'get'
+2026-05-11 16:38:31 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:38:33 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:38:33 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:38:33 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:38:33 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:38:35 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:38:35 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:38:35 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_163743\测试报告_20260511_163743.html
+2026-05-11 16:38:35 | INFO     | 📁 文件大小: 34.6 KB
+2026-05-11 16:38:35 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163743\测试报告_20260511_163743.html
+2026-05-11 16:38:35 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:38:35 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:38:35 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_163743\测试报告_20260511_163743.html
+2026-05-11 16:38:35 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:38:35 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_163743
+2026-05-11 16:39:39 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_163939
+2026-05-11 16:39:39 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_163939
+2026-05-11 16:39:39 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_163939
+2026-05-11 16:39:39 | INFO     | 开始执行测试...
+2026-05-11 16:39:40 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:39:40 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:39:42 | INFO     | ✅ 设备已就绪
+2026-05-11 16:39:42 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:39:47 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:39:47 | DEBUG    | BasePage初始化完成
+2026-05-11 16:39:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:39:48 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:39:49 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:39:52 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:39:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:39:52 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:39:57 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:39:57 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:39:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:39:59 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:40:03 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:40:03 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:40:07 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:40:07 | INFO     | 输入密码: **********
+2026-05-11 16:40:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:09 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:40:09 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:40:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:11 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:40:12 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:40:15 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:40:15 | INFO     | 开始执行切换语言测试
+2026-05-11 16:40:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:40:15 | DEBUG    | BasePage初始化完成
+2026-05-11 16:40:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:21 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:40:21 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:40:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:24 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:40:25 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:40:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:27 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:40:29 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:40:29 | DEBUG    | BasePage初始化完成
+2026-05-11 16:40:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:29 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:40:30 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 16:40:31 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:40:31 | DEBUG    | BasePage初始化完成
+2026-05-11 16:40:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:31 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:32 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:33 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:35 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:36 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:37 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:39 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:40 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:40:41 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-11 16:40:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:42 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (276, 785)
+2026-05-11 16:40:44 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 16:40:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:40:44 | WARNING  | ⚠️ 未从YAML读取language选项列表，使用默认列表
+2026-05-11 16:40:44 | ERROR    | ❌ 测试执行失败: ❌ 目标值English不在language选项列表中！列表：[]
+2026-05-11 16:40:44 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:40:46 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:40:46 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:40:46 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:40:46 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:44:27 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_164427
+2026-05-11 16:44:27 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_164427
+2026-05-11 16:44:27 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_164427
+2026-05-11 16:44:27 | INFO     | 开始执行测试...
+2026-05-11 16:44:28 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:44:28 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:44:30 | INFO     | ✅ 设备已就绪
+2026-05-11 16:44:30 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:44:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:44:36 | DEBUG    | BasePage初始化完成
+2026-05-11 16:44:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:44:37 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:44:37 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:44:40 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:44:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:44:40 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:44:45 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:44:45 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:44:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:44:47 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:44:52 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:44:52 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:44:56 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:44:56 | INFO     | 输入密码: **********
+2026-05-11 16:44:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:44:58 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:44:58 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:45:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:00 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:45:00 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:45:03 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:45:03 | INFO     | 开始执行切换语言测试
+2026-05-11 16:45:03 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:45:03 | DEBUG    | BasePage初始化完成
+2026-05-11 16:45:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:09 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:45:10 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:45:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:13 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:45:13 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:45:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:15 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:45:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:17 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 16:45:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:19 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:45:21 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:45:21 | DEBUG    | BasePage初始化完成
+2026-05-11 16:45:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:21 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:45:22 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 16:45:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:45:23 | DEBUG    | BasePage初始化完成
+2026-05-11 16:45:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:23 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:45:23 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 16:45:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:25 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (276, 785)
+2026-05-11 16:45:26 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 16:45:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:45:26 | WARNING  | ⚠️ 未从YAML读取language选项列表，使用默认列表
+2026-05-11 16:45:26 | ERROR    | ❌ 测试执行失败: ❌ 目标值English不在language选项列表中！列表：[]
+2026-05-11 16:45:26 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:45:28 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:45:28 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:45:28 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:45:28 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:45:30 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:45:30 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:45:30 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_164427\测试报告_20260511_164427.html
+2026-05-11 16:45:30 | INFO     | 📁 文件大小: 34.7 KB
+2026-05-11 16:45:31 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_164427\测试报告_20260511_164427.html
+2026-05-11 16:45:31 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:45:31 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:45:31 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_164427\测试报告_20260511_164427.html
+2026-05-11 16:45:31 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:45:31 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_164427
+2026-05-11 16:50:54 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_165054
+2026-05-11 16:50:54 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_165054
+2026-05-11 16:50:54 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_165054
+2026-05-11 16:50:54 | INFO     | 开始执行测试...
+2026-05-11 16:50:54 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:50:55 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:50:57 | INFO     | ✅ 设备已就绪
+2026-05-11 16:50:57 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:51:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:51:02 | DEBUG    | BasePage初始化完成
+2026-05-11 16:51:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:03 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:51:03 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:51:06 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:51:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:06 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:51:11 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 16:51:11 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:51:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:13 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:51:18 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 16:51:18 | INFO     | 🔄 重试输入一次...
+2026-05-11 16:51:22 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 16:51:22 | INFO     | 输入密码: **********
+2026-05-11 16:51:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:24 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:51:24 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:51:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:26 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:51:27 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:51:30 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:51:30 | INFO     | 开始执行切换语言测试
+2026-05-11 16:51:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:51:30 | DEBUG    | BasePage初始化完成
+2026-05-11 16:51:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:36 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 16:51:36 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 16:51:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:39 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 16:51:40 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 16:51:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:42 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:51:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:43 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 16:51:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:45 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:51:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:51:48 | DEBUG    | BasePage初始化完成
+2026-05-11 16:51:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:48 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:51:48 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 16:51:49 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:51:49 | DEBUG    | BasePage初始化完成
+2026-05-11 16:51:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:49 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:51:50 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 16:51:51 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:51 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 16:51:52 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 16:51:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:52 | INFO     | 📌 language滑动逻辑（保留初始值）：
+2026-05-11 16:51:52 | INFO     |    - 控件初始值：简体中文（索引0）
+2026-05-11 16:51:52 | INFO     |    - 目标值：English（索引2）
+2026-05-11 16:51:52 | INFO     |    - 需要滑动次数：2次
+2026-05-11 16:51:52 | INFO     | 🧭 滑动方向：up（从简体中文→English）
+2026-05-11 16:51:52 | INFO     | ▶ 第 1/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 16:51:53 | INFO     | ▶ 第 2/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 16:51:55 | SUCCESS  | ✅ language 滑动完成：从简体中文→English（实际滑了2次）
+2026-05-11 16:51:55 | SUCCESS  | ✅ 语言滑动完成：English
+2026-05-11 16:51:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:56 | DEBUG    | ✅ 定位元素: mine_page.mine_Setting_Language_Cancel
+2026-05-11 16:51:56 | DEBUG    | ✅ 点击元素: mine_page.mine_Setting_Language_Cancel
+2026-05-11 16:51:58 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:51:58 | DEBUG    | BasePage初始化完成
+2026-05-11 16:51:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:51:58 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:51:59 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 16:52:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:00 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 16:52:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:02 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 16:52:04 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:04 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:04 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 16:52:05 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 16:52:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:06 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:06 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 16:52:06 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 16:52:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:08 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 16:52:09 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 16:52:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:09 | INFO     | 📌 language滑动逻辑（保留初始值）：
+2026-05-11 16:52:09 | INFO     |    - 控件初始值：简体中文（索引0）
+2026-05-11 16:52:09 | INFO     |    - 目标值：English（索引2）
+2026-05-11 16:52:09 | INFO     |    - 需要滑动次数：2次
+2026-05-11 16:52:09 | INFO     | 🧭 滑动方向：up（从简体中文→English）
+2026-05-11 16:52:09 | INFO     | ▶ 第 1/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 16:52:10 | INFO     | ▶ 第 2/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 16:52:12 | SUCCESS  | ✅ language 滑动完成：从简体中文→English（实际滑了2次）
+2026-05-11 16:52:12 | SUCCESS  | ✅ 语言滑动完成：English
+2026-05-11 16:52:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:13 | DEBUG    | ✅ 定位元素: mine_page.mine_Setting_Language_Confirm
+2026-05-11 16:52:13 | DEBUG    | ✅ 点击元素: mine_page.mine_Setting_Language_Confirm
+2026-05-11 16:52:19 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:19 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:19 | DEBUG    | ✅ 定位元素: assert_page.Language_mine_text
+2026-05-11 16:52:19 | DEBUG    | ✅ 文本断言成功: 'Mine' == 'Mine'
+2026-05-11 16:52:20 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:20 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:20 | DEBUG    | ✅ 定位元素: assert_page.Language_Machine_text
+2026-05-11 16:52:21 | DEBUG    | ✅ 文本断言成功: 'Machine' == 'Machine'
+2026-05-11 16:52:22 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:22 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:22 | DEBUG    | ✅ 定位元素: assert_page.Language_report_text
+2026-05-11 16:52:22 | DEBUG    | ✅ 文本断言成功: 'Report' == 'Report'
+2026-05-11 16:52:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:52:23 | DEBUG    | BasePage初始化完成
+2026-05-11 16:52:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:52:23 | DEBUG    | ✅ 定位元素: assert_page.Language_ai_text
+2026-05-11 16:52:23 | DEBUG    | ✅ 文本断言成功: 'AI' == 'AI'
+2026-05-11 16:52:25 | SUCCESS  | ✅ 语言切换测试通过
+2026-05-11 16:52:25 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:52:27 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:52:27 | SUCCESS  | ✅ 所有测试通过！
+2026-05-11 16:52:27 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:52:27 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:52:29 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:52:29 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:52:29 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_165054\测试报告_20260511_165054.html
+2026-05-11 16:52:29 | INFO     | 📁 文件大小: 33.8 KB
+2026-05-11 16:52:29 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_165054\测试报告_20260511_165054.html
+2026-05-11 16:52:29 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-05-11 16:52:29 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_165054\测试报告_20260511_165054.html
+2026-05-11 16:52:29 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:52:29 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_165054
+2026-05-11 16:57:57 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_165757
+2026-05-11 16:57:57 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_165757
+2026-05-11 16:57:57 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_165757
+2026-05-11 16:57:57 | INFO     | 开始执行测试...
+2026-05-11 16:57:58 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 16:57:58 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 16:58:00 | INFO     | ✅ 设备已就绪
+2026-05-11 16:58:00 | INFO     | 🔐 执行会话级登录...
+2026-05-11 16:58:05 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:58:05 | DEBUG    | BasePage初始化完成
+2026-05-11 16:58:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:58:06 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 16:58:07 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 16:58:10 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 16:58:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:58:10 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 16:58:15 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 16:58:15 | INFO     | 输入用户名: 15675196053
+2026-05-11 16:58:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:58:17 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 16:58:21 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 16:58:24 | INFO     | 输入密码: **********
+2026-05-11 16:58:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:58:26 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 16:58:27 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 16:58:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 16:58:29 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 16:58:29 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 16:58:32 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 16:58:32 | INFO     | 开始执行切换语言测试
+2026-05-11 16:58:32 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 16:58:32 | DEBUG    | BasePage初始化完成
+2026-05-11 16:58:37 | ERROR    | ❌ 测试执行失败: 'MinePage' object has no attribute 'mine_Setting_Language_Cancel'
+2026-05-11 16:58:37 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 16:58:39 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 16:58:39 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 16:58:39 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 16:58:39 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 16:58:41 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 16:58:41 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 16:58:41 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_165757\测试报告_20260511_165757.html
+2026-05-11 16:58:41 | INFO     | 📁 文件大小: 34.5 KB
+2026-05-11 16:58:42 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_165757\测试报告_20260511_165757.html
+2026-05-11 16:58:42 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 16:58:42 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 16:58:42 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_165757\测试报告_20260511_165757.html
+2026-05-11 16:58:42 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 16:58:42 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_165757
+2026-05-11 17:03:10 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_170310
+2026-05-11 17:03:10 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_170310
+2026-05-11 17:03:10 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_170310
+2026-05-11 17:03:10 | INFO     | 开始执行测试...
+2026-05-11 17:03:11 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:03:11 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:03:13 | INFO     | ✅ 设备已就绪
+2026-05-11 17:03:13 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:03:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:03:18 | DEBUG    | BasePage初始化完成
+2026-05-11 17:03:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:19 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:03:20 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:03:23 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:03:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:23 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:03:27 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:03:28 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:03:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:30 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:03:34 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:03:37 | INFO     | 输入密码: **********
+2026-05-11 17:03:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:39 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:03:39 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:03:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:41 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:03:42 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:03:45 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:03:45 | INFO     | 开始执行切换语言测试
+2026-05-11 17:03:45 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:03:45 | DEBUG    | BasePage初始化完成
+2026-05-11 17:03:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:50 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:03:50 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:03:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:53 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:03:54 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:03:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:56 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:03:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:57 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:03:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:03:59 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:04:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:04:02 | DEBUG    | BasePage初始化完成
+2026-05-11 17:04:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:02 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:04:02 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:04:02 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:04:02 | DEBUG    | BasePage初始化完成
+2026-05-11 17:04:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:02 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:04 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:05 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:06 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:07 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:09 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:10 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:11 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:04:12 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-11 17:04:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:13 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:04:14 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:04:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:04:14 | ERROR    | ❌ 测试执行失败: list.index(x): x not in list
+2026-05-11 17:04:14 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:04:16 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:04:16 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:04:16 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:04:16 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:04:18 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:04:18 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:04:18 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_170310\测试报告_20260511_170310.html
+2026-05-11 17:04:18 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:04:18 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_170310\测试报告_20260511_170310.html
+2026-05-11 17:04:18 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:04:18 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:04:18 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_170310\测试报告_20260511_170310.html
+2026-05-11 17:04:18 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:04:18 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_170310
+2026-05-11 17:06:14 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_170614
+2026-05-11 17:06:14 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_170614
+2026-05-11 17:06:14 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_170614
+2026-05-11 17:06:14 | INFO     | 开始执行测试...
+2026-05-11 17:06:14 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:06:15 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:06:17 | INFO     | ✅ 设备已就绪
+2026-05-11 17:06:17 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:06:22 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:06:22 | DEBUG    | BasePage初始化完成
+2026-05-11 17:06:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:23 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:06:23 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:06:26 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:06:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:26 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:06:31 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:06:31 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:06:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:33 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:06:38 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:06:40 | INFO     | 输入密码: **********
+2026-05-11 17:06:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:42 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:06:43 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:06:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:45 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:06:45 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:06:48 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:06:48 | INFO     | 开始执行切换语言测试
+2026-05-11 17:06:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:06:48 | DEBUG    | BasePage初始化完成
+2026-05-11 17:06:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:53 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:06:54 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:06:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:57 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:06:57 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:06:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:06:59 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:07:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:01 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:07:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:03 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:07:05 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:07:05 | DEBUG    | BasePage初始化完成
+2026-05-11 17:07:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:05 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:07:06 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:07:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:07:06 | DEBUG    | BasePage初始化完成
+2026-05-11 17:07:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:06 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:07:06 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:07:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:06 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:07:08 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:07:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:07:08 | ERROR    | ❌ 测试执行失败: list.index(x): x not in list
+2026-05-11 17:07:08 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:07:10 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:07:10 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:07:10 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:07:10 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:07:12 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:07:12 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:07:12 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_170614\测试报告_20260511_170614.html
+2026-05-11 17:07:12 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:07:12 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_170614\测试报告_20260511_170614.html
+2026-05-11 17:07:12 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:07:12 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:07:12 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_170614\测试报告_20260511_170614.html
+2026-05-11 17:07:12 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:07:12 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_170614
+2026-05-11 17:12:46 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_171246
+2026-05-11 17:12:46 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_171246
+2026-05-11 17:12:46 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_171246
+2026-05-11 17:12:46 | INFO     | 开始执行测试...
+2026-05-11 17:12:47 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:12:47 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:12:49 | INFO     | ✅ 设备已就绪
+2026-05-11 17:12:49 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:12:54 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:12:54 | DEBUG    | BasePage初始化完成
+2026-05-11 17:12:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:12:55 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:12:55 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:12:58 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:12:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:12:58 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:13:03 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:13:03 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:13:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:05 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:13:10 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:13:13 | INFO     | 输入密码: **********
+2026-05-11 17:13:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:15 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:13:15 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:13:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:17 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:13:17 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:13:20 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:13:20 | INFO     | 开始执行切换语言测试
+2026-05-11 17:13:20 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:13:20 | DEBUG    | BasePage初始化完成
+2026-05-11 17:13:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:26 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:13:26 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:13:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:29 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:13:29 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:13:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:32 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:13:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:33 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:13:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:35 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:13:37 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:13:37 | DEBUG    | BasePage初始化完成
+2026-05-11 17:13:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:37 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:13:38 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:13:38 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:13:38 | DEBUG    | BasePage初始化完成
+2026-05-11 17:13:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:38 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:13:38 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:13:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:39 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:13:40 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:13:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:13:40 | ERROR    | ❌ 测试执行失败: BasePage.scroll_general_picker() got an unexpected keyword argument 'options'
+2026-05-11 17:13:40 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:13:42 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:13:42 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:13:42 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:13:42 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:13:44 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:13:44 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:13:44 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_171246\测试报告_20260511_171246.html
+2026-05-11 17:13:44 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:13:44 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_171246\测试报告_20260511_171246.html
+2026-05-11 17:13:44 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:13:44 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:13:44 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_171246\测试报告_20260511_171246.html
+2026-05-11 17:13:44 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:13:44 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_171246
+2026-05-11 17:14:32 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_171432
+2026-05-11 17:14:32 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_171432
+2026-05-11 17:14:32 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_171432
+2026-05-11 17:14:32 | INFO     | 开始执行测试...
+2026-05-11 17:14:32 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:14:33 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:14:35 | INFO     | ✅ 设备已就绪
+2026-05-11 17:14:35 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:14:40 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:14:40 | DEBUG    | BasePage初始化完成
+2026-05-11 17:14:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:14:41 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:14:41 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:14:44 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:14:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:14:44 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:14:49 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:14:49 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:14:51 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:14:51 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:14:56 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:14:58 | INFO     | 输入密码: **********
+2026-05-11 17:15:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:00 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:15:01 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:15:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:03 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:15:03 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:15:06 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:15:06 | INFO     | 开始执行切换语言测试
+2026-05-11 17:15:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:15:06 | DEBUG    | BasePage初始化完成
+2026-05-11 17:15:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:11 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:15:12 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:15:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:15 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:15:15 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:15:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:17 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:15:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:19 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:15:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:21 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:15:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:15:23 | DEBUG    | BasePage初始化完成
+2026-05-11 17:15:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:23 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:15:24 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:15:24 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:15:24 | DEBUG    | BasePage初始化完成
+2026-05-11 17:15:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:24 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:15:24 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:15:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:24 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:15:26 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:15:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:15:26 | ERROR    | ❌ 测试执行失败: list.index(x): x not in list
+2026-05-11 17:15:26 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:15:28 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:15:28 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:15:28 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:15:28 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:15:30 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:15:30 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:15:30 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_171432\测试报告_20260511_171432.html
+2026-05-11 17:15:30 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:15:30 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_171432\测试报告_20260511_171432.html
+2026-05-11 17:15:30 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:15:30 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:15:30 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_171432\测试报告_20260511_171432.html
+2026-05-11 17:15:30 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:15:30 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_171432
+2026-05-11 17:20:15 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_172015
+2026-05-11 17:20:15 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_172015
+2026-05-11 17:20:15 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_172015
+2026-05-11 17:20:15 | INFO     | 开始执行测试...
+2026-05-11 17:20:15 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:20:16 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:20:18 | INFO     | ✅ 设备已就绪
+2026-05-11 17:20:18 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:20:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:20:23 | DEBUG    | BasePage初始化完成
+2026-05-11 17:20:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:24 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:20:24 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:20:27 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:20:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:27 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:20:32 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:20:32 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:20:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:34 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:20:39 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:20:41 | INFO     | 输入密码: **********
+2026-05-11 17:20:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:43 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:20:44 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:20:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:46 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:20:46 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:20:49 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:20:49 | INFO     | 开始执行切换语言测试
+2026-05-11 17:20:49 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:20:49 | DEBUG    | BasePage初始化完成
+2026-05-11 17:20:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:54 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:20:55 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:20:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:20:58 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:20:58 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:21:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:00 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:21:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:02 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:21:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:04 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:21:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:21:06 | DEBUG    | BasePage初始化完成
+2026-05-11 17:21:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:06 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:21:07 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:21:07 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:21:07 | DEBUG    | BasePage初始化完成
+2026-05-11 17:21:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:07 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:21:07 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:21:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:07 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:21:09 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:21:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:21:09 | ERROR    | ❌ 测试执行失败: list.index(x): x not in list
+2026-05-11 17:21:09 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:21:11 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:21:11 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:21:11 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:21:11 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:21:13 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:21:13 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:21:13 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_172015\测试报告_20260511_172015.html
+2026-05-11 17:21:13 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:21:13 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172015\测试报告_20260511_172015.html
+2026-05-11 17:21:13 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:21:13 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:21:13 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172015\测试报告_20260511_172015.html
+2026-05-11 17:21:13 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:21:13 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_172015
+2026-05-11 17:22:48 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_172248
+2026-05-11 17:22:48 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_172248
+2026-05-11 17:22:48 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_172248
+2026-05-11 17:22:48 | INFO     | 开始执行测试...
+2026-05-11 17:22:48 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:22:49 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:22:51 | INFO     | ✅ 设备已就绪
+2026-05-11 17:22:51 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:22:56 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:22:56 | DEBUG    | BasePage初始化完成
+2026-05-11 17:22:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:22:57 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:22:57 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:23:00 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:23:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:00 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:23:05 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:23:05 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:23:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:07 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:23:12 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:23:14 | INFO     | 输入密码: **********
+2026-05-11 17:23:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:16 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:23:17 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:23:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:19 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:23:19 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:23:22 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:23:22 | INFO     | 开始执行切换语言测试
+2026-05-11 17:23:22 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:23:22 | DEBUG    | BasePage初始化完成
+2026-05-11 17:23:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:27 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:23:27 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:23:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:30 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:23:31 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:23:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:33 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:23:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:35 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:23:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:36 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:23:39 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:23:39 | DEBUG    | BasePage初始化完成
+2026-05-11 17:23:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:39 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:23:40 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:23:40 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:23:40 | DEBUG    | BasePage初始化完成
+2026-05-11 17:23:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:40 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:23:40 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:23:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:40 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:23:42 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:23:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:23:42 | ERROR    | ❌ 测试执行失败: list.index(x): x not in list
+2026-05-11 17:23:42 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:23:44 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:23:44 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:23:44 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:23:44 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:23:46 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:23:46 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:23:46 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_172248\测试报告_20260511_172248.html
+2026-05-11 17:23:46 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:23:46 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172248\测试报告_20260511_172248.html
+2026-05-11 17:23:46 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:23:46 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:23:46 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172248\测试报告_20260511_172248.html
+2026-05-11 17:23:46 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:23:46 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_172248
+2026-05-11 17:26:44 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_172644
+2026-05-11 17:26:44 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_172644
+2026-05-11 17:26:44 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_172644
+2026-05-11 17:26:44 | INFO     | 开始执行测试...
+2026-05-11 17:26:45 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:26:45 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:26:47 | INFO     | ✅ 设备已就绪
+2026-05-11 17:26:47 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:26:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:26:52 | DEBUG    | BasePage初始化完成
+2026-05-11 17:26:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:26:53 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:26:54 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:26:57 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:26:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:26:57 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:27:01 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:27:01 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:27:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:03 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:27:08 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:27:11 | INFO     | 输入密码: **********
+2026-05-11 17:27:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:13 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:27:13 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:27:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:15 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:27:16 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:27:19 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:27:19 | INFO     | 开始执行切换语言测试
+2026-05-11 17:27:19 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:27:19 | DEBUG    | BasePage初始化完成
+2026-05-11 17:27:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:24 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:27:24 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:27:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:27 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:27:27 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:27:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:30 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:27:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:31 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:27:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:33 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:27:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:27:36 | DEBUG    | BasePage初始化完成
+2026-05-11 17:27:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:36 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:27:36 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:27:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:27:36 | DEBUG    | BasePage初始化完成
+2026-05-11 17:27:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:36 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:27:37 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:27:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:37 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:27:38 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:27:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:27:38 | ERROR    | ❌ 测试执行失败: BasePage.scroll_general_picker() got an unexpected keyword argument 'pick_config'
+2026-05-11 17:27:39 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:27:41 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:27:41 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:27:41 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:27:41 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:27:42 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:27:42 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:27:42 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_172644\测试报告_20260511_172644.html
+2026-05-11 17:27:42 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:27:43 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172644\测试报告_20260511_172644.html
+2026-05-11 17:27:43 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:27:43 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:27:43 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172644\测试报告_20260511_172644.html
+2026-05-11 17:27:43 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:27:43 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_172644
+2026-05-11 17:29:44 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_172944
+2026-05-11 17:29:44 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_172944
+2026-05-11 17:29:44 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_172944
+2026-05-11 17:29:44 | INFO     | 开始执行测试...
+2026-05-11 17:29:45 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:29:45 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:29:47 | INFO     | ✅ 设备已就绪
+2026-05-11 17:29:47 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:29:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:29:52 | DEBUG    | BasePage初始化完成
+2026-05-11 17:29:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:29:53 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:29:53 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:29:56 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:29:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:29:56 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:30:01 | DEBUG    | ✅ 输入成功: 15675196053
+2026-05-11 17:30:01 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:30:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:03 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:30:08 | WARNING  | ⚠️ 输入不一致，重试一次
+2026-05-11 17:30:10 | INFO     | 输入密码: **********
+2026-05-11 17:30:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:12 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:30:13 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:30:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:15 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:30:15 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:30:18 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:30:18 | INFO     | 开始执行切换语言测试
+2026-05-11 17:30:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:30:18 | DEBUG    | BasePage初始化完成
+2026-05-11 17:30:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:23 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:30:24 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:30:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:27 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:30:27 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:30:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:29 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:30:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:31 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:30:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:33 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:30:35 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:30:35 | DEBUG    | BasePage初始化完成
+2026-05-11 17:30:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:35 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:30:36 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:30:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:30:36 | DEBUG    | BasePage初始化完成
+2026-05-11 17:30:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:36 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:30:36 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:30:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:36 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:30:38 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:30:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:30:38 | INFO     | ✅ 滚轮定位：当前=0 | 目标=2
+2026-05-11 17:30:38 | ERROR    | ❌ 测试执行失败: 'MinePage' object has no attribute 'swipe_up_picker'
+2026-05-11 17:30:38 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:30:40 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:30:40 | ERROR    | 测试执行异常: name 'print_warning' is not defined
+2026-05-11 17:30:40 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-11 17:30:40 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:30:45 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:30:45 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:30:45 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_172944\测试报告_20260511_172944.html
+2026-05-11 17:30:45 | INFO     | 📁 文件大小: 35.4 KB
+2026-05-11 17:30:46 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172944\测试报告_20260511_172944.html
+2026-05-11 17:30:46 | WARNING  | ⚠️ 测试执行完成 - 有失败的用例
+2026-05-11 17:30:46 | INFO     | 💡 请查看报告中的失败详情
+2026-05-11 17:30:46 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_172944\测试报告_20260511_172944.html
+2026-05-11 17:30:46 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:30:46 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_172944
+2026-05-11 17:34:26 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260511_173426
+2026-05-11 17:34:26 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260511_173426
+2026-05-11 17:34:26 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260511_173426
+2026-05-11 17:34:26 | INFO     | 开始执行测试...
+2026-05-11 17:34:26 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-11 17:34:27 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-11 17:34:29 | INFO     | ✅ 设备已就绪
+2026-05-11 17:34:29 | INFO     | 🔐 执行会话级登录...
+2026-05-11 17:34:34 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:34:34 | DEBUG    | BasePage初始化完成
+2026-05-11 17:34:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:34:35 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-11 17:34:35 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-11 17:34:38 | INFO     | 执行登录操作: username=15675196053
+2026-05-11 17:34:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:34:38 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-11 17:34:43 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-11 17:34:43 | INFO     | 输入用户名: 15675196053
+2026-05-11 17:34:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:34:45 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-11 17:34:50 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-11 17:34:50 | INFO     | 🔄 重试输入一次...
+2026-05-11 17:34:53 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-11 17:34:53 | INFO     | 输入密码: **********
+2026-05-11 17:34:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:34:55 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-11 17:34:56 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-11 17:34:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:34:58 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-11 17:34:58 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-11 17:35:01 | SUCCESS  | ✅ 会话登录完成
+2026-05-11 17:35:01 | INFO     | 开始执行切换语言测试
+2026-05-11 17:35:01 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:01 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:07 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-11 17:35:08 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-11 17:35:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:11 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-11 17:35:11 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-11 17:35:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:13 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:35:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:15 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:35:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:17 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:35:19 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:19 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:19 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:35:20 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:35:21 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:21 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:21 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:35:21 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:35:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:22 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:35:24 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:35:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:24 | INFO     | 📌 language滑动逻辑（保留初始值）：
+2026-05-11 17:35:24 | INFO     |    - 控件初始值：简体中文（索引0）
+2026-05-11 17:35:24 | INFO     |    - 目标值：English（索引2）
+2026-05-11 17:35:24 | INFO     |    - 需要滑动次数：2次
+2026-05-11 17:35:24 | INFO     | 🧭 滑动方向：up（从简体中文→English）
+2026-05-11 17:35:24 | INFO     | ▶ 第 1/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 17:35:25 | INFO     | ▶ 第 2/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 17:35:26 | SUCCESS  | ✅ language 滑动完成：从简体中文→English（实际滑了2次）
+2026-05-11 17:35:26 | SUCCESS  | ✅ 语言滑动完成：English
+2026-05-11 17:35:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:27 | DEBUG    | ✅ 定位元素: mine_page.mine_Setting_Language_Cancel
+2026-05-11 17:35:28 | DEBUG    | ✅ 点击元素: mine_page.mine_Setting_Language_Cancel
+2026-05-11 17:35:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:30 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:30 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:35:30 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:35:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:32 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-11 17:35:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:33 | DEBUG    | ✅ 坐标点击: mine_page.mine_Settings → (174, 791)
+2026-05-11 17:35:36 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:36 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:36 | DEBUG    | ✅ 定位元素: assert_page.Language_tip_text
+2026-05-11 17:35:36 | DEBUG    | ✅ 文本断言成功: '系统设置' == '系统设置'
+2026-05-11 17:35:37 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:37 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:37 | DEBUG    | ✅ 定位元素: assert_page.Language_setting_text
+2026-05-11 17:35:38 | DEBUG    | ✅ 文本断言成功: '语言设置' == '语言设置'
+2026-05-11 17:35:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:39 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language → (582, 237)
+2026-05-11 17:35:41 | INFO     | 🔤 开始设置语言 | 当前=简体中文 → 目标=English
+2026-05-11 17:35:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:41 | INFO     | 📌 language滑动逻辑（保留初始值）：
+2026-05-11 17:35:41 | INFO     |    - 控件初始值：简体中文（索引0）
+2026-05-11 17:35:41 | INFO     |    - 目标值：English（索引2）
+2026-05-11 17:35:41 | INFO     |    - 需要滑动次数：2次
+2026-05-11 17:35:41 | INFO     | 🧭 滑动方向：up（从简体中文→English）
+2026-05-11 17:35:41 | INFO     | ▶ 第 1/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 17:35:42 | INFO     | ▶ 第 2/2 次滑动 | 方向=up | X=351 | 时长=0.2秒
+2026-05-11 17:35:43 | SUCCESS  | ✅ language 滑动完成：从简体中文→English（实际滑了2次）
+2026-05-11 17:35:43 | SUCCESS  | ✅ 语言滑动完成：English
+2026-05-11 17:35:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:44 | DEBUG    | ✅ 定位元素: mine_page.mine_Setting_Language_Confirm
+2026-05-11 17:35:45 | DEBUG    | ✅ 点击元素: mine_page.mine_Setting_Language_Confirm
+2026-05-11 17:35:51 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:51 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:51 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:51 | DEBUG    | ✅ 定位元素: assert_page.Language_mine_text
+2026-05-11 17:35:51 | DEBUG    | ✅ 文本断言成功: 'Mine' == 'Mine'
+2026-05-11 17:35:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:52 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:52 | DEBUG    | ✅ 定位元素: assert_page.Language_Machine_text
+2026-05-11 17:35:52 | DEBUG    | ✅ 文本断言成功: 'Machine' == 'Machine'
+2026-05-11 17:35:53 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:53 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:53 | DEBUG    | ✅ 定位元素: assert_page.Language_report_text
+2026-05-11 17:35:54 | DEBUG    | ✅ 文本断言成功: 'Report' == 'Report'
+2026-05-11 17:35:55 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-11 17:35:55 | DEBUG    | BasePage初始化完成
+2026-05-11 17:35:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-11 17:35:55 | DEBUG    | ✅ 定位元素: assert_page.Language_ai_text
+2026-05-11 17:35:55 | DEBUG    | ✅ 文本断言成功: 'AI' == 'AI'
+2026-05-11 17:35:57 | SUCCESS  | ✅ 语言切换测试通过
+2026-05-11 17:35:57 | INFO     | 🧹 正在清理设备连接...
+2026-05-11 17:35:59 | SUCCESS  | ✅ 设备清理完成
+2026-05-11 17:35:59 | SUCCESS  | ✅ 所有测试通过！
+2026-05-11 17:35:59 | INFO     | 📁 生成的 JSON 文件数: 29
+2026-05-11 17:35:59 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-11 17:36:01 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-11 17:36:01 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-11 17:36:01 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260511_173426\测试报告_20260511_173426.html
+2026-05-11 17:36:01 | INFO     | 📁 文件大小: 33.8 KB
+2026-05-11 17:36:01 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_173426\测试报告_20260511_173426.html
+2026-05-11 17:36:01 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-05-11 17:36:01 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260511_173426\测试报告_20260511_173426.html
+2026-05-11 17:36:01 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-11 17:36:01 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260511_173426

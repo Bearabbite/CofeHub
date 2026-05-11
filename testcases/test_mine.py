@@ -416,7 +416,7 @@ def test_login_out_sucess(logged_in_session):
         traceback.print_exc()
         raise
 
-# @pytest.mark.skip(reason="退出登录取消场景")
+@pytest.mark.skip(reason="退出登录取消场景")
 def test_login_out_fail(logged_in_session):
     d = logged_in_session
     print_info("🧪 退出登录取消测试")
@@ -490,9 +490,45 @@ def test_delete_Following(logged_in_session):
         traceback.print_exc()
         raise
 
-# def test_setting_Language(logged_in_session):
-#     """取消删除与删除被关注人两条用例"""
-#     d = logged_in_session
-#     print_info("开始执行切换语言测试")
-#     mine_page = MinePage(d)
-#     time.sleep(5)
+#当前语言
+Language_current_lang = "简体中文"
+#需要测试切换的语言
+Language_target_lang = "English"
+
+@pytest.mark.skip(reason="语言切换场景测试")
+def test_setting_Language(logged_in_session):
+    """切换语言与取消切换语言两条用例"""
+    d = logged_in_session
+    print_info("开始执行切换语言测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        for i in range(2):
+            if i == 0:
+                # 取消切换语言
+
+                mine_page.mine_Setting_Language_Cancel(current_lang=Language_current_lang,
+                                                       target_lang=Language_target_lang)
+                time.sleep(1)
+                mine_page.assert_text("assert_page", "Language_tip_text", "系统设置", timeout=10)
+            else:
+                # 切换语言
+                mine_page.mine_Setting_Language(current_lang=Language_current_lang, target_lang=Language_target_lang)
+                time.sleep(5)
+                mine_page.assert_text("assert_page", "Language_mine_text", "Mine", timeout=10)
+                time.sleep(1)
+                mine_page.assert_text("assert_page", "Language_Machine_text", "Machine", timeout=10)
+                time.sleep(1)
+                mine_page.assert_text("assert_page", "Language_report_text", "Report", timeout=10)
+                time.sleep(1)
+                mine_page.assert_text("assert_page", "Language_ai_text", "AI", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 语言切换测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise

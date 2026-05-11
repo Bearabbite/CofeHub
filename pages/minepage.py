@@ -148,7 +148,7 @@ class MinePage(BasePage):
         return self.click(self.page_name, "Weight_Cancel")
 
     # ======================================================
-    # 🔥 新增：疾病类型滚轮操作（单个操作）
+    # 疾病类型滚轮操作（单个操作）
     # ======================================================
     def click_mine_disease(self):
         """点击疾病类型控件"""
@@ -197,6 +197,74 @@ class MinePage(BasePage):
     def click_disease_cancel(self):
         """点击疾病类型取消按钮"""
         return self.click_by_coordinate(self.page_name, "disease_cancel")
+
+    #通用文本滚轮选择方法
+    def get_text_by_area(self, area_name):
+        """
+        通用：获取任意文本控件的文本（从YAML读取坐标）
+        :param area_name: YAML 里的 text_area 节点名，例如 mine_Disease_text_area
+        """
+        text = self.get_text_by_yaml_coordinate(self.page_name, area_name)
+        if text:
+            return text
+        return ""
+
+    def get_general_text(self, area_name, xpath_pattern=None):
+        """
+        通用：获取任意文本（支持YAML + XPath兜底）
+        :param area_name: YAML text area 名称
+        :param xpath_pattern: 可选，自定义兜底 XPath，不传则不使用兜底
+        """
+        # 1. 优先从 YAML 坐标获取
+        text = self.get_text_by_area(area_name)
+        if text:
+            return text
+
+        # 2. 可选：XPath 兜底（自定义规则）
+        if xpath_pattern:
+            try:
+                element = self.driver.xpath(xpath_pattern)
+                return element.get_text().strip() if element.exists else ""
+            except:
+                logger.warning(f"⚠️ 未获取到 {area_name} 文本")
+                return ""
+
+        logger.warning(f"⚠️ 未获取到 {area_name} 文本")
+        return ""
+
+    def set_general_picker(
+            self,
+            pick_type,
+            yaml_key,
+            current_text,
+            target_text,
+            is_reset_initial=False
+    ):
+        """
+        通用：设置任意滚轮选择器（疾病/性别/年龄/职业等全部复用）
+        :param pick_type: 滚轮类型（用于日志/标记），如 disease、gender、age
+        :param yaml_key: YAML 里的配置节点，如 mine_Disease
+        :param current_text: 当前值
+        :param target_text: 目标值
+        :param is_reset_initial: 是否需要重置为初始值（仅疾病传 True）
+        """
+        print_info(f"🔧 开始设置 {pick_type} | 当前值={current_text} → 目标值={target_text}")
+
+        # 加载 YAML 配置
+        yaml_data = self.file_loader.load_yaml("test_app.yaml")
+        pick_config = yaml_data[self.page_name][yaml_key]
+
+        # 调用通用滚轮方法
+        self.scroll_general_picker(
+            pick_type=pick_type,
+            pick_config=pick_config,
+            current_text=current_text,
+            target_text=target_text,
+            is_reset_initial=is_reset_initial
+        )
+
+        print_success(f"✅ {pick_type} 滚轮滑动完成 | 目标值={target_text}")
+        return self
 
 
     def click_mine_address(self):
@@ -298,7 +366,44 @@ class MinePage(BasePage):
 
     def click_Settings_button(self):
         """点击系统设置控件"""
-        return self.click(self.page_name, "mine_Settings")
+        return self.click_by_coordinate(self.page_name, "mine_Settings")
+    def click_Settings_Language(self):
+        """点击语言设置控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Setting_Language")
+    def click_Settings_Language_confirm(self):
+        """语言切换确认"""
+        return self.click(self.page_name, "mine_Setting_Language_Confirm")
+    def click_Settings_Language_Cancel(self):
+        """语言切换取消"""
+        return self.click(self.page_name, "mine_Setting_Language_Cancel")
+
+    # ======================================================
+    # 🔥 其他需要此方法的用例，更改以下选择方法pick_type="gender",yaml_key="mine_Gender"就可以
+    # ======================================================
+    def set_Language(self, current_text, target_text):
+        """滚轮选择语言（专用版，不使用通用滚轮，避免类型错误）"""
+        print_info(f"🔤 开始设置语言 | 当前={current_text} → 目标={target_text}")
+
+        # 加载YAML
+        yaml_data = self.file_loader.load_yaml("test_app.yaml")
+        pick_config = yaml_data[self.page_name]["mine_Language_Picker"]
+
+        # 调用滑动（专用，不冲突）
+        self.scroll_general_picker(
+            pick_type="language",
+            pick_config=pick_config,
+            current_text=current_text,
+            target_text=target_text,
+            is_reset_initial=False
+        )
+
+        print_success(f"✅ 语言滑动完成：{target_text}")
+        return self
+
+
+    def click_Language_Back(self):
+        """点击返回控件"""
+        return self.click_by_coordinate(self.page_name, "mine_Setting_Language_back")
 
     def click_Help_button(self):
         """点击使用帮助控件"""
@@ -315,7 +420,7 @@ class MinePage(BasePage):
 
 
     # ======================================================
-    # 🔥 封装集成操作，方便调用整体页面操作流程
+    # 封装集成操作，方便调用整体页面操作流程
     # ======================================================
     #修改昵称成功
     def mine_Profile(self, nickname):
@@ -685,4 +790,52 @@ class MinePage(BasePage):
         self.assert_text("assert_page", "delete_Following_tip2", "是否确认移除该家庭账号？", timeout=10)
         time.sleep(1)
         self.delete_Following_confirm()
+        return self
+
+    #修改系统语言成功
+    def mine_Setting_Language(self, current_lang, target_lang):
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
+        # self.click_Settings_button()
+        time.sleep(1)
+        self.click_Language_Back()
+        time.sleep(1)
+        self.click_Settings_button()
+        time.sleep(2)
+        self.assert_text("assert_page", "Language_tip_text", "系统设置", timeout=10)
+        time.sleep(1)
+        self.assert_text("assert_page", "Language_setting_text", "语言设置", timeout=10)
+        time.sleep(1)
+        self.click_Settings_Language()
+        time.sleep(1)
+        self.set_Language(current_lang, target_lang)
+        time.sleep(1)
+        self.click_Settings_Language_confirm()
+        return self
+
+    # 修改系统语言取消
+    def mine_Setting_Language_Cancel(self, current_lang, target_lang):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Settings_button()
+        time.sleep(1)
+        self.click_Language_Back()
+        time.sleep(1)
+        self.click_Settings_button()
+        time.sleep(2)
+        self.assert_text("assert_page", "Language_tip_text", "系统设置", timeout=10)
+        time.sleep(1)
+        self.assert_text("assert_page", "Language_setting_text", "语言设置", timeout=10)
+        time.sleep(1)
+        self.click_Settings_Language()
+        time.sleep(1)
+        self.set_Language(current_lang, target_lang)
+        time.sleep(1)
+        self.click_Settings_Language_Cancel()
         return self

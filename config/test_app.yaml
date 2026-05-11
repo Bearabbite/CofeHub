@@ -305,10 +305,34 @@ mine_page:
     type: XPATH
     value: '//*[@text="取消"]'
 
+
   #系统设置控件
-  mine_Settings:
+  mine_Settings: {"x":174,"y":791}
+  # 语言选择控件
+  mine_Setting_Language: {"x":582,"y":237}
+  # 语言滚轮X坐标
+  mine_Language_Picker: {"x": 351}
+  # 语言滚轮高亮区域
+  mine_Language_area: { "left_x": 0, "top_y": 1312, "right_x": 720, "bottom_y": 1414 }
+#  # 语言列表
+#  mine_Language:
+#  - "简体中文"
+#  - "繁體中文"
+#  - "English"
+#  - "Español"
+#  - "ภาษาไทย"
+  #返回
+  mine_Setting_Language_back: {"x":39,"y":98}
+
+  #确定
+  mine_Setting_Language_Confirm:
     type: XPATH
-    value: '(//android.view.View)[70]'
+    value: '//*[@text="确定"]'
+  #取消
+  mine_Setting_Language_Cancel:
+    type: XPATH
+    value: '//*[@text="取消"]'
+
   #使用帮助控件
   mine_Help:
     type: XPATH
@@ -326,7 +350,7 @@ mine_page:
 # 新增：通用滚轮选项列表
 picker_options:
   disease: ["睡眠呼吸暂停综合症", "COPD", "神经肌肉疾病", "肥胖低通气", "心功能不全", "其他"]
-
+  language: ["简体中文", "繁體中文", "English", "Español", "ภาษาไทย"]
 
 
 
@@ -430,8 +454,29 @@ assert_page:
     type: XPATH
     value: '(//android.widget.TextView)[7]'
 
-
-
-
-
+  #系统设置
+  #标题断言“系统设置”
+  Language_tip_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[292,80][428,120]']"
+  #输入框文本断言“语言设置”
+  Language_setting_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[64,208][174,262]']"
+  #我的控件切换语言后英文断言"Mine"
+  Language_mine_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[607,1577][653,1601]']"
+  #设备控件切换语言后英文断言"Machine"
+  Language_Machine_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[50,1577][129,1601]']"
+  #报告控件切换语言后英文断言"Report"
+  Language_report_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[237,1577][303,1601]']"
+    #AI控件切换语言后英文断言"AI"
+  Language_ai_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[440,1577][460,1601]']"
 
