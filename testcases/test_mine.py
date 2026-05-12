@@ -495,6 +495,10 @@ Language_current_lang = "简体中文"
 #需要测试切换的语言
 Language_target_lang = "English"
 
+#复原
+Language_new_current_lang = "English"
+Language_new_target_lang = "简体中文"
+
 @pytest.mark.skip(reason="语言切换场景测试")
 def test_setting_Language(logged_in_session):
     """切换语言与取消切换语言两条用例"""
@@ -503,7 +507,7 @@ def test_setting_Language(logged_in_session):
     mine_page = MinePage(d)
     time.sleep(5)
     try:
-        for i in range(2):
+        for i in range(3):
             if i == 0:
                 # 取消切换语言
 
@@ -511,7 +515,7 @@ def test_setting_Language(logged_in_session):
                                                        target_lang=Language_target_lang)
                 time.sleep(1)
                 mine_page.assert_text("assert_page", "Language_tip_text", "系统设置", timeout=10)
-            else:
+            elif i == 1:
                 # 切换语言
                 mine_page.mine_Setting_Language(current_lang=Language_current_lang, target_lang=Language_target_lang)
                 time.sleep(5)
@@ -522,8 +526,63 @@ def test_setting_Language(logged_in_session):
                 mine_page.assert_text("assert_page", "Language_report_text", "Report", timeout=10)
                 time.sleep(1)
                 mine_page.assert_text("assert_page", "Language_ai_text", "AI", timeout=10)
+            else:
+                mine_page.mine_Setting_Language(current_lang=Language_new_current_lang, target_lang=Language_new_target_lang)
         time.sleep(2)
         print_success(f"✅ 语言切换测试通过")
+    except AssertionError as e:
+        print_error(f"❌ 断言失败: {e}")
+        raise
+    except Exception as e:
+        print_error(f"❌ 测试执行失败: {e}")
+        import traceback
+        traceback.print_exc()
+        raise
+
+# @pytest.mark.skip(reason="使用帮助场景测试")
+def test_Help(logged_in_session):
+    d = logged_in_session
+    print_info("开始执行切换语言测试")
+    mine_page = MinePage(d)
+    time.sleep(5)
+    try:
+        mine_page.mine_Help_Pages()
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip", "使用帮助", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note", "使用说明", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note1", "Mini便携式呼吸机使用说明", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note2", "APP使用说明", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note3", "C11单水平", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note4", "C11双水平", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_note5", "Mini制氧机", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain", "名词解释", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain1", "AHI", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain2", "呼吸机的作用", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain3", "呼吸机的通气模式介绍", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain4", "睡眠呼吸暂停", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain5", "潮气量", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain6", "吸呼比", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain7", "呼吸频率", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain8", "分钟通气量", timeout=10)
+        time.sleep(1)
+        mine_page.assert_text("assert_page", "Help_tip_explain9", "吸气时间", timeout=10)
+        time.sleep(2)
+        print_success(f"✅ 使用帮助界面显示测试通过")
     except AssertionError as e:
         print_error(f"❌ 断言失败: {e}")
         raise

@@ -405,9 +405,10 @@ class MinePage(BasePage):
         """点击返回控件"""
         return self.click_by_coordinate(self.page_name, "mine_Setting_Language_back")
 
+
     def click_Help_button(self):
         """点击使用帮助控件"""
-        return self.click(self.page_name, "mine_Help")
+        return self.click_by_coordinate(self.page_name, "mine_Help")
 
     def click_Video_button(self):
         """点击视频指导控件"""
@@ -818,11 +819,11 @@ class MinePage(BasePage):
 
     # 修改系统语言取消
     def mine_Setting_Language_Cancel(self, current_lang, target_lang):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
-        time.sleep(1)
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
+        # time.sleep(1)
         self.click_Settings_button()
         time.sleep(1)
         self.click_Language_Back()
@@ -839,3 +840,16 @@ class MinePage(BasePage):
         time.sleep(1)
         self.click_Settings_Language_Cancel()
         return self
+
+    # 修改系统语言取消
+    def mine_Help_Pages(self):
+        time.sleep(1)
+        self.click_skip_button()
+        time.sleep(2)
+        self.click_mine_button()
+        time.sleep(1)
+        self.click_Help_button()
+        time.sleep(1)
+        self.click_Language_Back()
+        time.sleep(1)
+        self.click_Help_button()

@@ -334,9 +334,12 @@ mine_page:
     value: '//*[@text="取消"]'
 
   #使用帮助控件
-  mine_Help:
-    type: XPATH
-    value: '(//android.view.View)[78]'
+  mine_Help: {"x":195,"y":902}
+
+
+
+
+
   #视频指导控件
   mine_Video:
     type: XPATH
@@ -480,3 +483,74 @@ assert_page:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[440,1577][460,1601]']"
 
+  #使用帮助测试用例断言元素
+  #使用帮助
+  Help_tip:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[292,80][428,120]']"
+  #使用说明
+  Help_tip_note:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[30,172][690,210]']"
+  #Mini便携式呼吸机使用说明
+  Help_tip_note1:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,256][376,290]']"
+  #APP使用说明
+  Help_tip_note2:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,346][214,380]']"
+  #C11单水平
+  Help_tip_note3:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,436][178,470]']"
+  #C11双水平
+  Help_tip_note4:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,528][178,562]']"
+  #Mini制氧机
+  Help_tip_note5:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,618][188,652]']"
+
+  #名词解释
+  #名词解释
+  Help_tip_explain:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[30,718][690,756]']"
+  #AHI
+  Help_tip_explain1:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,802][102,836]']"
+  #呼吸机的作用
+  Help_tip_explain2:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,892][216,926]']"
+  #呼吸机的通气模式介绍
+  Help_tip_explain3:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,982][324,1016]']"
+  #睡眠呼吸暂停
+  Help_tip_explain4:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1074][216,1108]']"
+  #潮气量
+  Help_tip_explain5:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1164][136,1198]']"
+  #吸呼比
+  Help_tip_explain6:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1254][136,1288]']"
+  #呼吸频率
+  Help_tip_explain7:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1344][162,1378]']"
+  #分钟通气量
+  Help_tip_explain8:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1436][190,1470]']"
+  #吸气时间
+  Help_tip_explain9:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[52,1526][162,1560]']"

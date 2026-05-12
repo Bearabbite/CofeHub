@@ -1,0 +1,495 @@
+2026-05-12 09:58:39 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260512_095839
+2026-05-12 09:58:39 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260512_095839
+2026-05-12 09:58:39 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260512_095839
+2026-05-12 09:58:39 | INFO     | 开始执行测试...
+2026-05-12 09:58:40 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-12 09:58:41 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-12 09:58:43 | INFO     | ✅ 设备已就绪
+2026-05-12 09:58:43 | INFO     | 🔐 执行会话级登录...
+2026-05-12 09:58:48 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 09:58:48 | DEBUG    | BasePage初始化完成
+2026-05-12 09:58:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:58:49 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-12 09:58:50 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-12 09:58:53 | INFO     | 执行登录操作: username=15675196053
+2026-05-12 09:58:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:58:53 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-12 09:58:57 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-12 09:58:57 | INFO     | 输入用户名: 15675196053
+2026-05-12 09:58:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:58:59 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-12 09:59:04 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-12 09:59:04 | INFO     | 🔄 重试输入一次...
+2026-05-12 09:59:08 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-12 09:59:08 | INFO     | 输入密码: **********
+2026-05-12 09:59:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:10 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-12 09:59:10 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-12 09:59:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:12 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-12 09:59:13 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-12 09:59:16 | SUCCESS  | ✅ 会话登录完成
+2026-05-12 09:59:16 | INFO     | 开始执行切换语言测试
+2026-05-12 09:59:16 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 09:59:16 | DEBUG    | BasePage初始化完成
+2026-05-12 09:59:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:22 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-12 09:59:22 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-12 09:59:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:25 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-12 09:59:25 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-12 09:59:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:28 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (175, 856)
+2026-05-12 09:59:30 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 09:59:30 | DEBUG    | BasePage初始化完成
+2026-05-12 09:59:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:30 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:31 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:33 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:34 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:35 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:36 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:36 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:38 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:39 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 09:59:40 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 09:59:41 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 09:59:41 | DEBUG    | BasePage初始化完成
+2026-05-12 09:59:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:41 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:42 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:42 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:44 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:45 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:46 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:48 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:49 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:50 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 09:59:51 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 09:59:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 09:59:52 | DEBUG    | BasePage初始化完成
+2026-05-12 09:59:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:52 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 09:59:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:54 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 09:59:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:55 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 09:59:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:56 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 09:59:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:57 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 09:59:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 09:59:59 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:00:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:00 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:00:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:01 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:00:02 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:00:03 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:00:03 | DEBUG    | BasePage初始化完成
+2026-05-12 10:00:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:03 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:05 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:06 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:07 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:08 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:10 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:10 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:11 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:12 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:00:13 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:00:14 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:00:14 | DEBUG    | BasePage初始化完成
+2026-05-12 10:00:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:14 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:16 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:17 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:18 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:20 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:21 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:22 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:23 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:00:25 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:00:26 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:00:26 | DEBUG    | BasePage初始化完成
+2026-05-12 10:00:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:26 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:27 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:28 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:30 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:31 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:32 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:32 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:33 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:00:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:00:35 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:01:15 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260512_100115
+2026-05-12 10:01:15 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260512_100115
+2026-05-12 10:01:15 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260512_100115
+2026-05-12 10:01:15 | INFO     | 开始执行测试...
+2026-05-12 10:01:15 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-12 10:01:16 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-12 10:01:18 | INFO     | ✅ 设备已就绪
+2026-05-12 10:01:18 | INFO     | 🔐 执行会话级登录...
+2026-05-12 10:01:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:01:23 | DEBUG    | BasePage初始化完成
+2026-05-12 10:01:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:24 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-12 10:01:24 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-12 10:01:27 | INFO     | 执行登录操作: username=15675196053
+2026-05-12 10:01:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:27 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-12 10:01:32 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-12 10:01:32 | INFO     | 输入用户名: 15675196053
+2026-05-12 10:01:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:34 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-12 10:01:38 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-12 10:01:38 | INFO     | 🔄 重试输入一次...
+2026-05-12 10:01:42 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-12 10:01:42 | INFO     | 输入密码: **********
+2026-05-12 10:01:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:44 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-12 10:01:44 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-12 10:01:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:46 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-12 10:01:47 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-12 10:01:50 | SUCCESS  | ✅ 会话登录完成
+2026-05-12 10:01:50 | INFO     | 开始执行切换语言测试
+2026-05-12 10:01:50 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:01:50 | DEBUG    | BasePage初始化完成
+2026-05-12 10:01:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:56 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-12 10:01:56 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-12 10:01:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:01:59 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-12 10:02:00 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-12 10:02:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:02 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (175, 856)
+2026-05-12 10:02:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:04 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-12 10:02:05 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:05 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (175, 856)
+2026-05-12 10:02:07 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:02:07 | DEBUG    | BasePage初始化完成
+2026-05-12 10:02:07 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:07 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:08 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:09 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:11 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:12 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:13 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:13 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:14 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:16 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:02:17 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:02:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:02:18 | DEBUG    | BasePage初始化完成
+2026-05-12 10:02:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:18 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:19 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:20 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:22 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:22 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:23 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:24 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:25 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:25 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:27 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:02:28 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:02:29 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:02:29 | DEBUG    | BasePage初始化完成
+2026-05-12 10:02:29 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:29 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:30 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:30 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:31 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:33 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:33 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:34 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:34 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:35 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:35 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:37 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:38 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:38 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:02:39 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:02:40 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:02:40 | DEBUG    | BasePage初始化完成
+2026-05-12 10:02:40 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:40 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:41 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:43 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:43 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:44 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:45 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:45 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:46 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:46 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:47 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:47 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:49 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:49 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:50 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:50 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:02:51 | ERROR    | ❌ 断言异常: cannot access local variable 'actual_text' where it is not associated with a value
+2026-05-12 10:02:52 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:02:52 | DEBUG    | BasePage初始化完成
+2026-05-12 10:02:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:52 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:02:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:53 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:02:55 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:55 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:02:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:56 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:02:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:57 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:02:58 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:02:58 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:03:00 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:00 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:03:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:01 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:03:02 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:02 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:03:07 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260512_100307
+2026-05-12 10:03:07 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260512_100307
+2026-05-12 10:03:07 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260512_100307
+2026-05-12 10:03:07 | INFO     | 开始执行测试...
+2026-05-12 10:03:08 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-12 10:03:08 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-12 10:03:10 | INFO     | ✅ 设备已就绪
+2026-05-12 10:03:10 | INFO     | 🔐 执行会话级登录...
+2026-05-12 10:03:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:03:15 | DEBUG    | BasePage初始化完成
+2026-05-12 10:03:16 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:16 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-12 10:03:16 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-12 10:03:19 | INFO     | 执行登录操作: username=15675196053
+2026-05-12 10:03:19 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:19 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-12 10:03:24 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-12 10:03:24 | INFO     | 输入用户名: 15675196053
+2026-05-12 10:03:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:26 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-12 10:03:31 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-12 10:03:31 | INFO     | 🔄 重试输入一次...
+2026-05-12 10:03:35 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-12 10:03:35 | INFO     | 输入密码: **********
+2026-05-12 10:03:37 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:37 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-12 10:03:37 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-12 10:03:39 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:39 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-12 10:03:39 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-12 10:03:42 | SUCCESS  | ✅ 会话登录完成
+2026-05-12 10:03:42 | INFO     | 开始执行切换语言测试
+2026-05-12 10:03:42 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:03:42 | DEBUG    | BasePage初始化完成
+2026-05-12 10:03:48 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:48 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-12 10:03:49 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-12 10:03:52 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:52 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-12 10:03:52 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-12 10:03:54 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:54 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (175, 856)
+2026-05-12 10:03:56 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:56 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-12 10:03:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:58 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (175, 856)
+2026-05-12 10:03:59 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:03:59 | DEBUG    | BasePage初始化完成
+2026-05-12 10:03:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:03:59 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:05:12 | INFO     | JSON 报告路径: D:\PythonProject2\reports\json\20260512_100512
+2026-05-12 10:05:12 | INFO     | HTML 报告路径: D:\PythonProject2\reports\html\20260512_100512
+2026-05-12 10:05:12 | INFO     | 简单报告路径: D:\PythonProject2\reports\simple_html\20260512_100512
+2026-05-12 10:05:12 | INFO     | 开始执行测试...
+2026-05-12 10:05:12 | INFO     | 🔗 正在连接设备: 10AECY00PJ008K9
+2026-05-12 10:05:13 | SUCCESS  | ✅ 设备连接成功: {'serial': '10AECY00PJ008K9', 'sdk': 34, 'brand': 'vivo', 'model': 'V2357A', 'arch': 'arm64-v8a', 'version': 14}
+2026-05-12 10:05:15 | INFO     | ✅ 设备已就绪
+2026-05-12 10:05:15 | INFO     | 🔐 执行会话级登录...
+2026-05-12 10:05:20 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:05:20 | DEBUG    | BasePage初始化完成
+2026-05-12 10:05:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:21 | DEBUG    | ✅ 定位元素: login_page.pass_anniu
+2026-05-12 10:05:21 | DEBUG    | ✅ 点击元素: login_page.pass_anniu
+2026-05-12 10:05:24 | INFO     | 执行登录操作: username=15675196053
+2026-05-12 10:05:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:24 | DEBUG    | ✅ 定位元素: login_page.username_input
+2026-05-12 10:05:29 | DEBUG    | ✅ 输入并校验成功: 期望『15675196053』= 实际『15675196053』
+2026-05-12 10:05:29 | INFO     | 输入用户名: 15675196053
+2026-05-12 10:05:31 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:31 | DEBUG    | ✅ 定位元素: login_page.password_input
+2026-05-12 10:05:36 | WARNING  | ⚠️ 输入内容可能未生效: 期望『mm7777mmmm』≠ 实际『••••••••••』
+2026-05-12 10:05:36 | INFO     | 🔄 重试输入一次...
+2026-05-12 10:05:39 | ERROR    | ❌ 重试仍不一致: 期望『mm7777mmmm』≠ 重试后『••••••••••』
+2026-05-12 10:05:39 | INFO     | 输入密码: **********
+2026-05-12 10:05:41 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:41 | DEBUG    | ✅ 定位元素: login_page.yinsi_anniu
+2026-05-12 10:05:42 | DEBUG    | ✅ 点击元素: login_page.yinsi_anniu
+2026-05-12 10:05:44 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:44 | DEBUG    | ✅ 定位元素: login_page.denglu_anniu
+2026-05-12 10:05:44 | DEBUG    | ✅ 点击元素: login_page.denglu_anniu
+2026-05-12 10:05:47 | SUCCESS  | ✅ 会话登录完成
+2026-05-12 10:05:47 | INFO     | 开始执行切换语言测试
+2026-05-12 10:05:47 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:05:47 | DEBUG    | BasePage初始化完成
+2026-05-12 10:05:53 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:53 | DEBUG    | ✅ 定位元素: mine_page.mine_skip
+2026-05-12 10:05:54 | DEBUG    | ✅ 点击元素: mine_page.mine_skip
+2026-05-12 10:05:57 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:57 | DEBUG    | ✅ 定位元素: mine_page.mine_my
+2026-05-12 10:05:57 | DEBUG    | ✅ 点击元素: mine_page.mine_my
+2026-05-12 10:05:59 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:05:59 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (195, 902)
+2026-05-12 10:06:01 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:01 | DEBUG    | ✅ 坐标点击: mine_page.mine_Setting_Language_back → (39, 98)
+2026-05-12 10:06:03 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:03 | DEBUG    | ✅ 坐标点击: mine_page.mine_Help → (195, 902)
+2026-05-12 10:06:04 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:04 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:04 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:04 | DEBUG    | ✅ 定位元素: assert_page.Help_tip
+2026-05-12 10:06:05 | DEBUG    | ✅ 文本断言成功: '使用帮助' == '使用帮助'
+2026-05-12 10:06:06 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:06 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:06 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:06 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note
+2026-05-12 10:06:07 | DEBUG    | ✅ 文本断言成功: '使用说明' == '使用说明'
+2026-05-12 10:06:08 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:08 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:08 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:08 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note1
+2026-05-12 10:06:08 | DEBUG    | ✅ 文本断言成功: 'Mini便携式呼吸机使用说明' == 'Mini便携式呼吸机使用说明'
+2026-05-12 10:06:09 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:09 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:09 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:09 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note2
+2026-05-12 10:06:10 | DEBUG    | ✅ 文本断言成功: 'APP使用说明' == 'APP使用说明'
+2026-05-12 10:06:11 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:11 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:11 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:11 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note3
+2026-05-12 10:06:11 | DEBUG    | ✅ 文本断言成功: 'C11单水平' == 'C11单水平'
+2026-05-12 10:06:12 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:12 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:12 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:12 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note4
+2026-05-12 10:06:13 | DEBUG    | ✅ 文本断言成功: 'C11双水平' == 'C11双水平'
+2026-05-12 10:06:14 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:14 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:14 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:14 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_note5
+2026-05-12 10:06:14 | DEBUG    | ✅ 文本断言成功: 'Mini制氧机' == 'Mini制氧机'
+2026-05-12 10:06:15 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:15 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:15 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:15 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain
+2026-05-12 10:06:16 | DEBUG    | ✅ 文本断言成功: '名词解释' == '名词解释'
+2026-05-12 10:06:17 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:17 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:17 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:17 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain1
+2026-05-12 10:06:17 | DEBUG    | ✅ 文本断言成功: 'AHI' == 'AHI'
+2026-05-12 10:06:18 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:18 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:18 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:18 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain2
+2026-05-12 10:06:19 | DEBUG    | ✅ 文本断言成功: '呼吸机的作用' == '呼吸机的作用'
+2026-05-12 10:06:20 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:20 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:20 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:20 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain3
+2026-05-12 10:06:20 | DEBUG    | ✅ 文本断言成功: '呼吸机的通气模式介绍' == '呼吸机的通气模式介绍'
+2026-05-12 10:06:21 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:21 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:21 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:21 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain4
+2026-05-12 10:06:22 | DEBUG    | ✅ 文本断言成功: '睡眠呼吸暂停' == '睡眠呼吸暂停'
+2026-05-12 10:06:23 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:23 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:23 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:23 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain5
+2026-05-12 10:06:23 | DEBUG    | ✅ 文本断言成功: '潮气量' == '潮气量'
+2026-05-12 10:06:24 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:24 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:24 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:24 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain6
+2026-05-12 10:06:25 | DEBUG    | ✅ 文本断言成功: '吸呼比' == '吸呼比'
+2026-05-12 10:06:26 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:26 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:26 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:26 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain7
+2026-05-12 10:06:26 | DEBUG    | ✅ 文本断言成功: '呼吸频率' == '呼吸频率'
+2026-05-12 10:06:27 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:27 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:27 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:27 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain8
+2026-05-12 10:06:27 | DEBUG    | ✅ 文本断言成功: '分钟通气量' == '分钟通气量'
+2026-05-12 10:06:28 | DEBUG    | 配置文件目录: D:\PythonProject2\config
+2026-05-12 10:06:28 | DEBUG    | BasePage初始化完成
+2026-05-12 10:06:28 | DEBUG    | ✅ 成功加载配置文件: D:\PythonProject2\config\test_app.yaml
+2026-05-12 10:06:28 | DEBUG    | ✅ 定位元素: assert_page.Help_tip_explain9
+2026-05-12 10:06:29 | DEBUG    | ✅ 文本断言成功: '吸气时间' == '吸气时间'
+2026-05-12 10:06:31 | SUCCESS  | ✅ 使用帮助界面显示测试通过
+2026-05-12 10:06:31 | INFO     | 🧹 正在清理设备连接...
+2026-05-12 10:06:33 | SUCCESS  | ✅ 设备清理完成
+2026-05-12 10:06:33 | SUCCESS  | ✅ 所有测试通过！
+2026-05-12 10:06:33 | INFO     | 📁 生成的 JSON 文件数: 30
+2026-05-12 10:06:33 | INFO     | 开始生成 Allure HTML 报告...
+2026-05-12 10:06:47 | SUCCESS  | ✅ Allure 报告生成成功！
+2026-05-12 10:06:47 | INFO     | 📦 生成美观 HTML 报告...
+2026-05-12 10:06:47 | SUCCESS  | ✅ 美观 HTML 报告已生成: D:\PythonProject2\reports\simple_html\20260512_100512\测试报告_20260512_100512.html
+2026-05-12 10:06:47 | INFO     | 📁 文件大小: 34.6 KB
+2026-05-12 10:06:47 | SUCCESS  | ✅ 已打开 HTML 报告: D:\PythonProject2\reports\simple_html\20260512_100512\测试报告_20260512_100512.html
+2026-05-12 10:06:47 | SUCCESS  | 🎉 测试执行完成 - 全部通过！
+2026-05-12 10:06:47 | INFO     | 📄 美观 HTML 报告: D:\PythonProject2\reports\simple_html\20260512_100512\测试报告_20260512_100512.html
+2026-05-12 10:06:47 | INFO     | 💡 双击此文件即可查看，无需任何依赖
+2026-05-12 10:06:47 | INFO     | 📁 Allure 报告目录: D:\PythonProject2\reports\html\20260512_100512
