@@ -841,15 +841,20 @@ class MinePage(BasePage):
         self.click_Settings_Language_Cancel()
         return self
 
-    # 修改系统语言取消
+    # 使用帮助界面显示测试流程
     def mine_Help_Pages(self):
-        time.sleep(1)
-        self.click_skip_button()
-        time.sleep(2)
-        self.click_mine_button()
+        # time.sleep(1)
+        # self.click_skip_button()
+        # time.sleep(2)
+        # self.click_mine_button()
         time.sleep(1)
         self.click_Help_button()
         time.sleep(1)
         self.click_Language_Back()
         time.sleep(1)
         self.click_Help_button()
+
+    # 使用帮助界面显示测试流程
+    def mine_Help_Pages_back(self):
+        time.sleep(1)
+        self.click_Language_Back()

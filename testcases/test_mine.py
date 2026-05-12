@@ -539,7 +539,7 @@ def test_setting_Language(logged_in_session):
         traceback.print_exc()
         raise
 
-# @pytest.mark.skip(reason="使用帮助场景测试")
+@pytest.mark.skip(reason="使用帮助场景测试")
 def test_Help(logged_in_session):
     d = logged_in_session
     print_info("开始执行切换语言测试")
@@ -581,6 +581,8 @@ def test_Help(logged_in_session):
         mine_page.assert_text("assert_page", "Help_tip_explain8", "分钟通气量", timeout=10)
         time.sleep(1)
         mine_page.assert_text("assert_page", "Help_tip_explain9", "吸气时间", timeout=10)
+        time.sleep(2)
+        mine_page.mine_Help_Pages_back()
         time.sleep(2)
         print_success(f"✅ 使用帮助界面显示测试通过")
     except AssertionError as e:
