@@ -341,9 +341,55 @@ mine_page:
 
 
   #视频指导控件
-  mine_Video:
+  mine_Video: {"x":158,"y":1020}
+  #Mini系列控件
+  mine_Video_Mini:
     type: XPATH
-    value: '(//android.view.View)[86]'
+    value: "//android.widget.TextView[@bounds='[160,376][674,416]']"
+  #专业型呼吸机控件
+  mine_Video_Ventilator :
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[160,538][674,578]']"
+  #辅品器材控件
+  mine_Video_Equipment:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[160,702][674,742]']"
+  #通用指南控件
+  mine_Video_Guide:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[160,864][674,904]']"
+
+  #### mini系列界面下按钮控件 ####
+  #全部 按钮
+  Video_Mini_button_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[26,178][172,248]']"
+  #Mini呼吸机 按钮
+  Video_Mini_button2_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[188,178][370,248]']"
+  #Mini制氧机 按钮
+  Video_Mini_button3_text:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[386,178][570,248]']"
+
+  #### 专业型呼吸机界面下按钮控件 ####
+  #全部 按钮
+  Video_ventilator_button:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[26,178][172,248]']"
+  #单水平 按钮
+  Video_ventilator_button2:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[188,178][334,248]']"
+  #双水平 按钮
+  Video_ventilator_button3:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[348,178][494,248]']"
+
+
+
+
   #关于控件
   mine_About:
     type: XPATH
@@ -554,3 +600,34 @@ assert_page:
   Help_tip_explain9:
     type: XPATH
     value: "//android.widget.TextView[@bounds='[52,1526][162,1560]']"
+
+
+  #视频指导界面断言元素
+  ######视频指导界面首页断言元素 ######
+  #视频指导目录
+  Video_tips:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[94,88][696,130]']"
+  #设备目录
+  Video_tips2:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[26,212][696,262]']"
+
+  ######视频指导界面 mini系列 界面中断言元素 ######
+  #Mini系列
+  Video_Mini_tips:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[94,88][696,130]']"
+
+  #可孚Mini呼吸机操作方法视频
+  Video_Mini:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[290,316][680,398]']"
+
+  ######视频指导界面 专业型呼吸机 界面中断言元素 ######
+  #专业型呼吸机
+  Video_ventilator_tips:
+    type: XPATH
+    value: "//android.widget.TextView[@bounds='[94,88][304,130]']"
+
+

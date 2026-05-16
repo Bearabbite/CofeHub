@@ -405,14 +405,36 @@ class MinePage(BasePage):
         """点击返回控件"""
         return self.click_by_coordinate(self.page_name, "mine_Setting_Language_back")
 
-
     def click_Help_button(self):
         """点击使用帮助控件"""
         return self.click_by_coordinate(self.page_name, "mine_Help")
 
     def click_Video_button(self):
-        """点击视频指导控件"""
-        return self.click(self.page_name, "mine_Video")
+        """点击视频指导按钮"""
+        return self.click_by_coordinate(self.page_name, "mine_Video")
+
+    def click_Video_Mini_button(self):
+        """点击Mini系列控件按钮"""
+        return self.click(self.page_name, "mine_Video_Mini")
+
+    def click_Video_Ventilator_button(self):
+        """点击专业型呼吸机控件按钮"""
+        return self.click(self.page_name, "mine_Video_Ventilator")
+
+    def click_Video_Equipment_button(self):
+        """点击辅品器材控件按钮"""
+        return self.click(self.page_name, "mine_Video_Equipment")
+
+    def click_Video_Guide_button(self):
+        """点击通用指南控件按钮"""
+        return self.click(self.page_name, "mine_Video_Guide")
+
+
+
+
+
+
+
 
     def click_About_button(self):
         """点击关于控件"""
